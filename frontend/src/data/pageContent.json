@@ -1,1 +1,98 @@
-{}
+{
+  "/services/industrial-seo/": {
+    "title": "Industrial SEO for Manufacturers in India | Errorr",
+    "description": "Industrial SEO that brings RFQs, not vanity traffic. One manufacturer got 300+ enquiries worth ₹2L+ each in 2 years. Book a free 30-min audit.",
+    "intro": "Industrial SEO is the work of getting your products in front of engineers, purchase managers and distributors at the exact moment they search for them on Google. For a manufacturer, the goal is not traffic; it is qualified enquiries for orders worth lakhs. This page explains how we do it, what it involves month to month, and the results one of our manufacturing clients has seen: more than 300 enquiries in two years, with an average order value above ₹2 lakh.",
+    "sections": [
+      {
+        "heading": "Why generic SEO rarely works for manufacturers",
+        "body": [
+          "Most SEO agencies are built for e-commerce, restaurants or local services. They chase high-volume keywords, publish generic blog posts and report on traffic. For a manufacturer, almost none of that matters. A search like \"flow meter\" might get thousands of searches a month, but most of it comes from students, job seekers and people comparing cheap imports. The searches that bring orders are narrower and far more specific: a product type, a size, a material, an application, a certification, or a city.",
+          "Industrial buyers also behave differently. They rarely buy on the first visit. They compare specifications, download datasheets, check whether you can meet their tolerances and volumes, and often involve two or three people before sending an RFQ. A page that only says \"we are a leading manufacturer of high-quality products\" gives them nothing to work with, so they go back to Google, or to IndiaMART, and contact someone else.",
+          "Industrial SEO starts from the buyer's questions and the product's technical details, not from keyword volume. That is the difference between a website that ranks and a website that gets enquiries."
+        ]
+      },
+      {
+        "heading": "What industrial SEO actually involves",
+        "body": [
+          "In practice, industrial SEO is four things done well and kept up month after month. First, product and category pages that a buyer can actually decide from: specifications, sizes, materials, standards, applications, photos and downloadable datasheets, with a clear way to ask for a quote. Second, content that answers the questions buyers ask before they buy, such as how to choose between two product types, which material suits a particular fluid or temperature, or what a standard means in practice. Third, technical health: a fast, mobile-friendly site that Google can crawl, with clean URLs, correct titles and structured data. Fourth, measurement: tracking enquiries, calls and WhatsApp messages back to the pages and searches that produced them.",
+          "None of this is glamorous, and none of it works as a one-off project. Rankings for industrial terms are earned through depth and consistency: the manufacturer whose website answers the most buyer questions, most clearly, tends to win the enquiry."
+        ]
+      },
+      {
+        "heading": "Our method: start with the questions buyers already ask",
+        "body": [
+          "The most valuable research data a manufacturer has is already sitting in Google Search Console: the exact searches people type before they land on your site. Most companies never look at it in detail. We do, and we go further than the standard reports.",
+          "We use custom regular-expression filters in Search Console to pull out every question-style search related to your products, the ones that start with words like how, what, which, why, can, does and best, or that include product sizes, materials and applications. That gives us a list of the real questions your buyers are asking, in their own words, often hundreds of them, grouped by product.",
+          "We then answer those questions properly. Some become sections on product pages, some become in-depth articles, and some become comparison or selection guides. We add the technical documents buyers want, such as product PDFs, catalogues and datasheets, so the answer to their question and the proof that you can deliver sit on the same page. Every piece of content is written to help a buyer make a decision, and every page has a clear path to an enquiry."
+        ]
+      },
+      {
+        "heading": "Case study: 300+ enquiries for a flow meter manufacturer",
+        "body": [
+          "Iotaflow manufactures flow meters, a technical product with a long list of types, sizes and applications, sold to industrial buyers. We started working on their SEO two years ago, using the question-led method described above.",
+          "Instead of chasing broad terms, we mined their Search Console data for the specific questions buyers were asking about flow meters and built deep content around them, supported by product PDFs and technical documentation. Over time, the site began to appear for a wide range of specific, high-intent searches rather than a handful of generic ones.",
+          "The results over two years: more than 300 enquiries from organic search, with an average order value above ₹2 lakh. In a typical year the site now earns around 70,000 impressions and 4,000 to 5,000 clicks from Google. Those numbers would look small for a consumer brand. For a manufacturer selling high-value industrial equipment, that level of targeted traffic translates into a steady stream of qualified buyers and significant business across the year.",
+          "The lesson for other manufacturers is simple: you do not need millions of visitors. You need the right few thousand, arriving on pages that answer their questions and make it easy to ask for a quote."
+        ]
+      },
+      {
+        "heading": "What we do every month",
+        "body": [
+          "Every engagement starts with an audit of your website, your Search Console data and your current enquiry sources, so we know where leads come from today and where the biggest gaps are. From there, the monthly work follows the same rhythm: question research from your search data, new and improved product and content pages, technical fixes, and reporting on what changed.",
+          "We also set up proper tracking for form submissions, phone calls and WhatsApp clicks, because the only number that ultimately matters is how many genuine enquiries the website produces. You get a clear report every month showing rankings, clicks and, most importantly, enquiries, along with what we plan to do next and why."
+        ]
+      },
+      {
+        "heading": "How we measure success: enquiries, not traffic",
+        "body": [
+          "Traffic and rankings are useful signals, but they are not the goal. We report on them because they show whether the work is moving in the right direction, and we judge ourselves on enquiries and the quality of those enquiries. A page that ranks first for a term nobody buys from is worth less than a page on the second page of results for a term that brings one serious RFQ a month.",
+          "This also shapes which pages we work on first. We prioritise products with the highest order values and margins, and the searches closest to a purchase decision, so the results show up where they matter most to your business."
+        ]
+      },
+      {
+        "heading": "Is industrial SEO right for your business?",
+        "body": [
+          "Industrial SEO works best for manufacturers with products that buyers research before purchasing, order values high enough that a handful of extra enquiries a month makes a real difference, and the capacity to take on new customers in India or abroad. It is especially effective if you currently depend on B2B marketplaces for leads and want enquiries that come to you directly, without competing on the same listing page as dozens of other suppliers.",
+          "It is not a quick fix. SEO compounds over months, not days, so if you need enquiries next week, paid search is the better place to start, and we often run Google Ads alongside SEO for exactly that reason. If your product range is very small and buyers never search for it online, a different channel, such as LinkedIn outreach or trade-show follow-up, may serve you better. We will tell you honestly during the audit which applies to you."
+        ]
+      },
+      {
+        "heading": "Who you will work with",
+        "body": [
+          "Errorr is a six-person team led by founder Akshat Raj. Your engagement is run by a dedicated project manager, with SEO strategy and content from the founder's team, a paid-media specialist who manages Google Ads and Meta Ads where they make sense, and an in-house developer who implements technical and website changes directly, so fixes do not sit in a queue waiting for a third party.",
+          "Because the team is small, you speak to the people actually doing the work, not an account manager passing messages along."
+        ]
+      },
+      {
+        "heading": "Get a free industrial SEO audit",
+        "body": [
+          "Send us your website and the products you most want to sell. In a free 30-minute audit, we will show you which searches your buyers use, where your site is losing them today, and what a realistic first six months of work would look like. If SEO is not the right channel for you, we will say so.",
+          "You can also reach us directly on +91 62875 43232 (phone and WhatsApp) or at info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long does industrial SEO take to bring enquiries?",
+        "a": "SEO builds over months rather than weeks. Early movement in impressions and rankings usually appears first, followed by clicks and then enquiries as more pages rank for specific buyer searches. Our flow meter client's results, 300+ enquiries, came from two years of consistent work. If you need enquiries immediately, we recommend running Google Ads alongside SEO."
+      },
+      {
+        "q": "Is SEO better than IndiaMART for manufacturers?",
+        "a": "They do different jobs. Marketplaces can deliver leads quickly, but you compete on the same page as many other suppliers, often on price. SEO brings buyers directly to your own website, where they see only your products and proof. Many manufacturers use both, then shift budget towards SEO as their own website starts producing enquiries."
+      },
+      {
+        "q": "Do I need a new website before starting SEO?",
+        "a": "Not always. Many websites can be improved page by page. A rebuild only makes sense if the current site is very slow, cannot be edited, or cannot support proper product pages. We assess this in the free audit, and our in-house developer can handle either route."
+      },
+      {
+        "q": "Can industrial SEO help us find buyers outside India?",
+        "a": "Yes. The same question-led approach works for export markets, with content written for the standards, terminology and search behaviour of buyers in the target country. We cover this in more detail on our export marketing page."
+      },
+      {
+        "q": "How do you report results?",
+        "a": "You get a monthly report covering rankings, impressions and clicks from Google Search Console, and, most importantly, enquiries from forms, calls and WhatsApp, along with what we did that month and what we plan to do next."
+      }
+    ]
+  }
+}

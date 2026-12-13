@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { BUSINESS } from '../../seo/config';
 
 const Footer = () => (
     <footer className="bg-[#050505] text-white pt-16 pb-10 border-t border-white/5">
@@ -61,7 +62,12 @@ const Footer = () => (
 
             <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs">
                 <p>&copy; {new Date().getFullYear()} Errorr.in. Founded by Akshat Raj. All rights reserved.</p>
-                <p className="mt-4 md:mt-0 hover:text-white cursor-pointer transition-colors">errorr990551@gmail.com</p>
+                <p className="mt-4 md:mt-0 flex flex-wrap gap-x-5 gap-y-2">
+                    <a href={`mailto:${BUSINESS.email}`} className="hover:text-white transition-colors">{BUSINESS.email}</a>
+                    <a href={`tel:${BUSINESS.telephone.replace(/-/g, '')}`} className="hover:text-white transition-colors">{BUSINESS.telephone.replace('-', ' ')}</a>
+                    <a href={`https://wa.me/${BUSINESS.whatsapp}`} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">WhatsApp</a>
+                    <a href={BUSINESS.googleReviewsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Google reviews</a>
+                </p>
             </div>
         </div>
     </footer>

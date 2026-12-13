@@ -12,11 +12,15 @@ export const DEFAULT_OG_IMAGE = '/favicon.png';
 // Real business details. Leave a field null until you have the verified value:
 // anything null is left out of the structured data instead of being made up.
 export const BUSINESS = {
-  legalName: null, // e.g. 'Errorr Digital Pvt Ltd'
-  telephone: null, // e.g. '+91-80-XXXXXXXX'
-  email: null, // e.g. 'hello@errorr.in'
+  legalName: null, // registered company name, if different from the brand
+  telephone: '+91-6287543232',
+  whatsapp: '916287543232',
+  email: 'info@errorr.in',
+  founder: 'Akshat Raj',
+  numberOfEmployees: 6,
   address: null, // { streetAddress, addressLocality, addressRegion, postalCode, addressCountry: 'IN' }
-  // Only list profiles that actually exist and belong to the business.
+  googleReviewsUrl: 'https://share.google/T5CQy0WXcIUeZpARA',
+  // Only list profiles that actually exist and belong to the business (full canonical URLs).
   sameAs: [],
 };
 

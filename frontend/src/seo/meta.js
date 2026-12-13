@@ -72,6 +72,13 @@ const organization = () => {
   if (BUSINESS.legalName) org.legalName = BUSINESS.legalName;
   if (BUSINESS.telephone) org.telephone = BUSINESS.telephone;
   if (BUSINESS.email) org.email = BUSINESS.email;
+  if (BUSINESS.founder) org.founder = { '@type': 'Person', name: BUSINESS.founder };
+  if (BUSINESS.numberOfEmployees) org.numberOfEmployees = { '@type': 'QuantitativeValue', value: BUSINESS.numberOfEmployees };
+  if (BUSINESS.telephone || BUSINESS.email) {
+    org.contactPoint = { '@type': 'ContactPoint', contactType: 'sales', areaServed: 'IN', availableLanguage: ['en', 'hi'] };
+    if (BUSINESS.telephone) org.contactPoint.telephone = BUSINESS.telephone;
+    if (BUSINESS.email) org.contactPoint.email = BUSINESS.email;
+  }
   if (BUSINESS.address) org.address = { '@type': 'PostalAddress', ...BUSINESS.address };
   if (BUSINESS.sameAs.length) org.sameAs = BUSINESS.sameAs;
   return org;
