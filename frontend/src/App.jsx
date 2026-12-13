@@ -1,8 +1,10 @@
-import { Routes, Route, useLocation } from 'react-router-dom';
-import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
+import { useEffect, useMemo } from 'react';
 import Navbar from "./components/common/Navbar";
 import Footer from "./components/common/Footer";
 import AuditPopup from "./components/common/AuditPopup";
+import SEOHead from "./components/seo/SEOHead";
+import { resolveRoute } from "./seo/meta";
 
 // Static Pages
 import Home from "./pages/Home";
@@ -11,11 +13,21 @@ import Services from "./pages/Services";
 import About from "./pages/About";
 import CaseStudyIotaflow from "./pages/CaseStudyIotaflow";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
+import NotFound from "./pages/NotFound";
 
-// Dynamic Master Renderers
+// Data-driven renderers
 import MasterPageRenderer from "./pages/MasterPageRenderer";
 import HubPageRenderer from "./pages/HubPageRenderer";
 import InteractiveToolRenderer from "./pages/InteractiveToolRenderer";
+
+const STATIC_COMPONENTS = {
+  '/': Home,
+  '/about/': About,
+  '/services/': Services,
+  '/case-studies/iotaflow/': CaseStudyIotaflow,
+  '/free-audit/': FreeAudit,
+  '/privacy-policy/': PrivacyPolicy,
+};
 
 // Scroll to top on route change
 const ScrollToTop = () => {
@@ -26,43 +38,36 @@ const ScrollToTop = () => {
   return null;
 };
 
-// Route Selector component that inspects pathname
-const DynamicRouteHandler = () => {
-  const location = useLocation();
-  const rawPath = location.pathname;
-  const slug = rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
-
-  const hubs = ['/services/', '/industries/', '/locations/', '/export-markets/', '/compare/', '/case-studies/', '/pricing/', '/tools/'];
-
-  if (slug.startsWith('/tools/')) {
-    return <InteractiveToolRenderer />;
+const RouteView = ({ route }) => {
+  switch (route.kind) {
+    case 'static': {
+      const Page = STATIC_COMPONENTS[route.path];
+      return <Page />;
+    }
+    case 'hub':
+      return <HubPageRenderer route={route} />;
+    case 'tool':
+      return <InteractiveToolRenderer route={route} />;
+    case 'page':
+      return <MasterPageRenderer route={route} />;
+    default:
+      return <NotFound />;
   }
-
-  if (hubs.includes(slug)) {
-    return <HubPageRenderer />;
-  }
-
-  return <MasterPageRenderer />;
 };
 
 const App = () => {
+  const { pathname } = useLocation();
+  const route = useMemo(() => resolveRoute(pathname), [pathname]);
+
   return (
     <div className="min-h-screen bg-brand-offwhite font-sans text-brand-dark selection:bg-brand-orange/20 selection:text-brand-orange">
+      <SEOHead meta={route.meta} />
       <ScrollToTop />
       <Navbar />
       <AuditPopup />
-      <Routes>
-        {/* Main core static routes */}
-        <Route path="/" element={<Home />} />
-        <Route path="/services" element={<Services />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/case-studies/iotaflow" element={<CaseStudyIotaflow />} />
-        <Route path="/free-audit" element={<FreeAudit />} />
-        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-
-        {/* Catch-all for all 1,000 Excel SEO Master pages */}
-        <Route path="*" element={<DynamicRouteHandler />} />
-      </Routes>
+      <main>
+        <RouteView key={route.path} route={route} />
+      </main>
       <Footer />
     </div>
   );

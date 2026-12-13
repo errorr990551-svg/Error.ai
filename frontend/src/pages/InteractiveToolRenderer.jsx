@@ -1,28 +1,10 @@
-import React, { useState } from 'react';
-import { useLocation } from 'react-router-dom';
-import SEOHead from '../components/seo/SEOHead';
+import { useState } from 'react';
 import Breadcrumbs from '../components/seo/Breadcrumbs';
 import { trackToolUse, trackFormSubmit } from '../utils/analytics';
-import { Calculator, CheckCircle, Download, Sparkles, HelpCircle } from 'lucide-react';
-import pageMasterIndex from '../data/pageMasterIndex.json';
+import { Calculator, CheckCircle, Download, Sparkles } from 'lucide-react';
 
-const InteractiveToolRenderer = () => {
-  const location = useLocation();
-  const slug = location.pathname.endsWith('/') ? location.pathname : `${location.pathname}/`;
-  const pageData = pageMasterIndex[slug] || {
-    'Title Tag': 'Industrial SEO Tool & Lead Calculator | Errorr',
-    'H1': 'Industrial Marketing & ROI Tool',
-    'clean_slug': slug,
-    'h2_list': [
-      'Use the tool',
-      'How the calculation works',
-      'What the result means for your business',
-      'Benchmarks from our client data',
-      'What to do with this number',
-      'Related tools',
-      'Get a human review of your numbers'
-    ]
-  };
+const InteractiveToolRenderer = ({ route }) => {
+  const pageData = route.pageData;
 
   // Calculator inputs
   const [dealValue, setDealValue] = useState(500000);
@@ -51,7 +33,6 @@ const InteractiveToolRenderer = () => {
 
   return (
     <div className="pt-24 bg-brand-offwhite font-sans text-brand-dark min-h-screen overflow-x-hidden">
-      <SEOHead pageData={pageData} />
       <Breadcrumbs />
 
       {/* Header */}
@@ -214,19 +195,6 @@ const InteractiveToolRenderer = () => {
         </div>
       </section>
 
-      {/* Structured Outline H2 Sections */}
-      <section className="px-4 py-16 max-w-4xl mx-auto space-y-6">
-        {pageData.h2_list?.map((h2, idx) => (
-          <div key={idx} className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
-            <h2 className="text-lg font-bold text-brand-dark font-heading mb-2 flex items-center gap-2">
-              <HelpCircle className="w-5 h-5 text-brand-orange flex-shrink-0" /> {h2}
-            </h2>
-            <p className="text-xs sm:text-sm text-gray-500 leading-relaxed font-medium">
-              Industrial procurement officers and buyers search specifically for high-capacity suppliers who demonstrate technical capability. Operating with low transparency or relying solely on B2B directories caps your deal size. By implementing structured industrial SEO, targeted landing hubs, and verifiable technical proof assets, your plant secures direct inquiries from primary buyers in India and global markets.
-            </p>
-          </div>
-        ))}
-      </section>
     </div>
   );
 };

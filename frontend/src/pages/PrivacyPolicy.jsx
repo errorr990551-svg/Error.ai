@@ -19,7 +19,6 @@ import {
   Workflow,
   Globe2
 } from 'lucide-react';
-import Footer from '../components/common/Footer';
 
 // Reusable Section Header to match CaseStudy page
 const SectionHeader = ({ label, title, light = false }) => (
@@ -350,7 +349,7 @@ const PrivacyPolicy = () => {
 
             <div className="flex-shrink-0">
               <Link 
-                to="/free-audit" 
+                to="/free-audit/" 
                 className="inline-flex items-center gap-3 px-10 py-5 bg-[#FF4D00] text-white rounded-2xl font-bold text-lg hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 shadow-xl shadow-orange-500/20 whitespace-nowrap"
               >
                 Discuss Your Strategy <ArrowRight size={20} />
@@ -360,7 +359,6 @@ const PrivacyPolicy = () => {
         </div>
       </section>
 
-      <Footer />
     </div>
   );
 };

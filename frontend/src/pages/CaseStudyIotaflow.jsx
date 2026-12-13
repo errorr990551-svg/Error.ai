@@ -24,7 +24,6 @@ import {
   LineChart,
   HardDrive
 } from 'lucide-react';
-import Footer from '../components/common/Footer';
 
 const SectionHeader = ({ label, title, light = false }) => (
   <div className="mb-16">
@@ -658,10 +657,10 @@ const CaseStudyIotaflow = () => {
              <div className="space-y-4">
                 <h5 className="text-[10px] font-black uppercase tracking-[0.2em] text-[#FF4D00]">Internal Assets</h5>
                 <ul className="space-y-3 text-xs font-bold text-gray-400">
-                   <li><Link to="/services" className="hover:text-brand-dark transition-colors">Industrial SEO Services</Link></li>
-                   <li><Link to="/services" className="hover:text-brand-dark transition-colors">SEO for Manufacturers</Link></li>
-                   <li><Link to="/services" className="hover:text-brand-dark transition-colors">B2B Lead Generation</Link></li>
-                   <li><Link to="/services" className="hover:text-brand-dark transition-colors">Technical SEO Audit</Link></li>
+                   <li><Link to="/services/" className="hover:text-brand-dark transition-colors">Industrial SEO Services</Link></li>
+                   <li><Link to="/services/" className="hover:text-brand-dark transition-colors">SEO for Manufacturers</Link></li>
+                   <li><Link to="/services/" className="hover:text-brand-dark transition-colors">B2B Lead Generation</Link></li>
+                   <li><Link to="/services/" className="hover:text-brand-dark transition-colors">Technical SEO Audit</Link></li>
                 </ul>
              </div>
              <div className="space-y-4 text-center md:text-left lg:col-span-2">
@@ -694,7 +693,7 @@ const CaseStudyIotaflow = () => {
 
             <div className="flex-shrink-0">
               <Link 
-                to="/free-audit" 
+                to="/free-audit/" 
                 className="inline-flex items-center gap-3 px-10 py-5 bg-[#FF4D00] text-white rounded-2xl font-bold text-lg hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 shadow-xl shadow-orange-500/20 whitespace-nowrap"
               >
                 Discuss Your Strategy <ArrowRight size={20} />
@@ -704,7 +703,6 @@ const CaseStudyIotaflow = () => {
         </div>
       </section>
 
-      <Footer />
     </div>
   );
 };

@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Globe, Mail, MapPin } from 'lucide-react';
-import Footer from '../components/common/Footer';
 import AuditForm from '../components/common/AuditForm';
 
 const FreeAudit = () => {
@@ -61,7 +60,6 @@ const FreeAudit = () => {
           </div>
         </div>
       </div>
-      <Footer />
     </div>
   );
 };

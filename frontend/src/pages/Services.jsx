@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import Footer from '../components/common/Footer';
 import { 
   Search, BarChart2, Globe, Code, PenTool, Mail, 
   ShieldCheck, PieChart, Zap, Layers, CheckCircle2,
@@ -484,7 +483,6 @@ const Services = () => {
         </div>
       </section>
 
-      <Footer />
     </div>
   );
 };

@@ -1,21 +1,11 @@
-import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronRight, Home } from 'lucide-react';
+import { breadcrumbTrail, normalizePath } from '../../seo/meta';
 
-const Breadcrumbs = ({ customItems }) => {
-  const location = useLocation();
-  const pathnames = location.pathname.split('/').filter((x) => x);
-
-  if (pathnames.length === 0 && !customItems) return null;
-
-  const items = customItems || pathnames.map((value, index) => {
-    const to = `/${pathnames.slice(0, index + 1).join('/')}/`;
-    const label = value
-      .replace(/-/g, ' ')
-      .replace(/\b\w/g, (char) => char.toUpperCase());
-
-    return { label, to };
-  });
+const Breadcrumbs = () => {
+  const { pathname } = useLocation();
+  const items = breadcrumbTrail(normalizePath(pathname));
+  if (items.length === 0) return null;
 
   return (
     <nav aria-label="Breadcrumb" className="bg-gray-900/50 backdrop-blur border-b border-gray-800 text-sm py-3 px-4 sm:px-8">
@@ -35,10 +25,12 @@ const Breadcrumbs = ({ customItems }) => {
                 <span className="text-gray-200 font-medium truncate max-w-[250px] sm:max-w-md" aria-current="page">
                   {item.label}
                 </span>
-              ) : (
-                <Link to={item.to} className="text-gray-400 hover:text-brand-orange transition-colors truncate max-w-[180px]">
+              ) : item.path ? (
+                <Link to={item.path} className="text-gray-400 hover:text-brand-orange transition-colors truncate max-w-[180px]">
                   {item.label}
                 </Link>
+              ) : (
+                <span className="truncate max-w-[180px]">{item.label}</span>
               )}
             </li>
           );

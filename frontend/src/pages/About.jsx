@@ -15,7 +15,6 @@ import {
   Brain,
   ArrowRight
 } from 'lucide-react';
-import Footer from '../components/common/Footer';
 
 /* --- Founder Card Component --- */
 const FounderCard = () => (
@@ -76,7 +75,7 @@ const About = () => {
                 </p>
                 <div className="pt-6">
                   <Link 
-                    to="/services" 
+                    to="/services/" 
                     className="px-8 py-4 bg-[#FF4D00] text-white rounded-full font-bold text-base hover:bg-[#e64500] hover:scale-105 transition-all duration-300 shadow-lg shadow-orange-500/20 inline-block"
                   >
                     See Our Services
@@ -244,7 +243,7 @@ const About = () => {
 
             <div className="flex-shrink-0">
               <Link 
-                to="/free-audit" 
+                to="/free-audit/" 
                 className="inline-flex items-center gap-3 px-8 py-4 bg-[#FF4D00] text-white rounded-2xl font-bold text-base hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 shadow-xl shadow-orange-500/20 whitespace-nowrap"
               >
                 Start Your Free Audit <ArrowRight size={20} />
@@ -254,7 +253,6 @@ const About = () => {
         </div>
       </section>
 
-      <Footer />
     </div>
   );
 };

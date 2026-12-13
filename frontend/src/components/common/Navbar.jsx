@@ -50,7 +50,7 @@ const Navbar = () => {
     { title: "Testimonials", desc: "What our clients say" },
   ];
 
-  const isActive = (path) => location.pathname === path;
+  const isActive = (path) => location.pathname === path || `${location.pathname}/` === path;
 
   return (
     <nav className="fixed w-full z-50 bg-white border-b border-gray-100 py-4 shadow-sm">
@@ -76,22 +76,22 @@ const Navbar = () => {
             </Link>
 
             <Link 
-              to="/about" 
-              className={`font-bold transition-colors text-sm hover:text-[#FF4D00] ${isActive('/about') ? 'text-[#FF4D00]' : 'text-[#0A0A0A]'}`}
+              to="/about/" 
+              className={`font-bold transition-colors text-sm hover:text-[#FF4D00] ${isActive('/about/') ? 'text-[#FF4D00]' : 'text-[#0A0A0A]'}`}
             >
               About
             </Link>
 
             <Link 
-              to="/services" 
-              className={`font-bold transition-colors text-sm hover:text-[#FF4D00] ${isActive('/services') ? 'text-[#FF4D00]' : 'text-[#0A0A0A]'}`}
+              to="/services/" 
+              className={`font-bold transition-colors text-sm hover:text-[#FF4D00] ${isActive('/services/') ? 'text-[#FF4D00]' : 'text-[#0A0A0A]'}`}
             >
               Services
             </Link>
 
             <Link 
-              to="/case-studies/iotaflow" 
-              className={`font-bold transition-colors text-sm hover:text-[#FF4D00] ${isActive('/case-studies/iotaflow') ? 'text-[#FF4D00]' : 'text-[#0A0A0A]'}`}
+              to="/case-studies/iotaflow/" 
+              className={`font-bold transition-colors text-sm hover:text-[#FF4D00] ${isActive('/case-studies/iotaflow/') ? 'text-[#FF4D00]' : 'text-[#0A0A0A]'}`}
             >
               Case Studies
             </Link>
@@ -139,25 +139,25 @@ const Navbar = () => {
           </Link>
           
           <Link 
-            to="/about" 
+            to="/about/" 
             onClick={() => setIsOpen(false)}
-            className={`block px-4 py-4 text-lg font-bold rounded-xl transition-colors ${isActive('/about') ? 'text-brand-orange bg-brand-orange/5' : 'text-brand-dark hover:bg-gray-50'}`}
+            className={`block px-4 py-4 text-lg font-bold rounded-xl transition-colors ${isActive('/about/') ? 'text-brand-orange bg-brand-orange/5' : 'text-brand-dark hover:bg-gray-50'}`}
           >
             About
           </Link>
 
           <Link 
-            to="/services" 
+            to="/services/" 
             onClick={() => setIsOpen(false)}
-            className={`block px-4 py-4 text-lg font-bold rounded-xl transition-colors ${isActive('/services') ? 'text-brand-orange bg-brand-orange/5' : 'text-brand-dark hover:bg-gray-50'}`}
+            className={`block px-4 py-4 text-lg font-bold rounded-xl transition-colors ${isActive('/services/') ? 'text-brand-orange bg-brand-orange/5' : 'text-brand-dark hover:bg-gray-50'}`}
           >
             Services
           </Link>
 
           <Link 
-            to="/case-studies/iotaflow" 
+            to="/case-studies/iotaflow/" 
             onClick={() => setIsOpen(false)}
-            className={`block px-4 py-4 text-lg font-bold rounded-xl transition-colors ${isActive('/case-studies/iotaflow') ? 'text-brand-orange bg-brand-orange/5' : 'text-brand-dark hover:bg-gray-50'}`}
+            className={`block px-4 py-4 text-lg font-bold rounded-xl transition-colors ${isActive('/case-studies/iotaflow/') ? 'text-brand-orange bg-brand-orange/5' : 'text-brand-dark hover:bg-gray-50'}`}
           >
             Case Studies
           </Link>

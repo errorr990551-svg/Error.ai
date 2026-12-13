@@ -11,7 +11,7 @@ const Footer = () => (
                         </Link>
                     </div>
                     <p className="text-gray-400 text-sm leading-relaxed mb-8 pr-4">
-                        Performance-obsessed digital marketing for startups, local businesses, law firms, real estate, and manufacturers across India.
+                        Industrial SEO and B2B lead generation for manufacturers across India.
                     </p>
                     <div className="flex space-x-3">
                         {['in', 'ig', 'tw', 'yt'].map(icon => (
@@ -25,46 +25,42 @@ const Footer = () => (
                 <div>
                     <h4 className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Services</h4>
                     <ul className="space-y-4 text-gray-400 text-sm">
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">SEO</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">PPC Advertising</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Web Development</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Social Media Marketing</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Content Marketing</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Email Marketing</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">CRO</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Analytics</a></li>
+                        <li><Link to="/services/industrial-seo/" className="hover:text-[#FF4D00] transition-colors">Industrial SEO</Link></li>
+                        <li><Link to="/services/b2b-lead-generation/" className="hover:text-[#FF4D00] transition-colors">B2B Lead Generation</Link></li>
+                        <li><Link to="/services/google-ads/" className="hover:text-[#FF4D00] transition-colors">Google Ads</Link></li>
+                        <li><Link to="/services/website-design/" className="hover:text-[#FF4D00] transition-colors">Website Design</Link></li>
+                        <li><Link to="/services/export-marketing/" className="hover:text-[#FF4D00] transition-colors">Export Marketing</Link></li>
+                        <li><Link to="/services/linkedin-abm/" className="hover:text-[#FF4D00] transition-colors">LinkedIn ABM</Link></li>
                     </ul>
                 </div>
 
                 <div>
                     <h4 className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Industries</h4>
                     <ul className="space-y-4 text-gray-400 text-sm">
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Law Firms</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Real Estate</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Manufacturing</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Startups</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Local Businesses</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Healthcare</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">E-commerce</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">B2B Services</a></li>
+                        <li><Link to="/services/industrial-seo/for/cnc-machining/" className="hover:text-[#FF4D00] transition-colors">CNC Machining</Link></li>
+                        <li><Link to="/services/industrial-seo/for/injection-moulding/" className="hover:text-[#FF4D00] transition-colors">Injection Moulding</Link></li>
+                        <li><Link to="/services/industrial-seo/for/die-casting/" className="hover:text-[#FF4D00] transition-colors">Die Casting</Link></li>
+                        <li><Link to="/services/industrial-seo/for/forging/" className="hover:text-[#FF4D00] transition-colors">Forging</Link></li>
+                        <li><Link to="/services/industrial-seo/for/sheet-metal-fabrication/" className="hover:text-[#FF4D00] transition-colors">Sheet Metal Fabrication</Link></li>
+                        <li><Link to="/services/industrial-seo/for/auto-components/" className="hover:text-[#FF4D00] transition-colors">Auto Components</Link></li>
+                        <li><Link to="/services/industrial-seo/for/pumps/" className="hover:text-[#FF4D00] transition-colors">Pumps</Link></li>
+                        <li><Link to="/services/industrial-seo/for/valves/" className="hover:text-[#FF4D00] transition-colors">Valves</Link></li>
                     </ul>
                 </div>
 
                 <div>
                     <h4 className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Company</h4>
                     <ul className="space-y-4 text-gray-400 text-sm">
-                        <li><Link to="/about" className="hover:text-[#FF4D00] transition-colors">About Us</Link></li>
-                        <li><Link to="/free-audit" className="hover:text-[#FF4D00] transition-colors">Contact</Link></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Case Studies</a></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Blog</a></li>
-                        <li><Link to="/privacy-policy" className="hover:text-[#FF4D00] transition-colors">Privacy Policy</Link></li>
-                        <li><a href="#" className="hover:text-[#FF4D00] transition-colors">Terms of Service</a></li>
+                        <li><Link to="/about/" className="hover:text-[#FF4D00] transition-colors">About Us</Link></li>
+                        <li><Link to="/free-audit/" className="hover:text-[#FF4D00] transition-colors">Contact</Link></li>
+                        <li><Link to="/case-studies/iotaflow/" className="hover:text-[#FF4D00] transition-colors">Case Studies</Link></li>
+                        <li><Link to="/privacy-policy/" className="hover:text-[#FF4D00] transition-colors">Privacy Policy</Link></li>
                     </ul>
                 </div>
             </div>
 
             <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-xs">
-                <p>&copy; 2024 Errorr.in. Founded by Akshat Raj. All rights reserved.</p>
+                <p>&copy; {new Date().getFullYear()} Errorr.in. Founded by Akshat Raj. All rights reserved.</p>
                 <p className="mt-4 md:mt-0 hover:text-white cursor-pointer transition-colors">errorr990551@gmail.com</p>
             </div>
         </div>

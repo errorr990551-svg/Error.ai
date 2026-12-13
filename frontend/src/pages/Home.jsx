@@ -18,7 +18,6 @@ import {
   BarChart,
   Zap
 } from 'lucide-react';
-import Footer from '../components/common/Footer';
 
 /* --- Hero Section --- */
 const Hero = () => (
@@ -44,7 +43,7 @@ const Hero = () => (
           </p>
           <div className="flex flex-wrap gap-3">
             <Link 
-              to="/services" 
+              to="/services/" 
               className="px-8 py-3.5 bg-[#FF4D00] text-white rounded-xl font-bold text-base hover:bg-[#e64500] hover:scale-105 transition-all duration-300 shadow-lg shadow-orange-500/20 inline-block"
             >
               Explore Services
@@ -191,7 +190,7 @@ const Services = () => {
 
         <div className="mt-12">
           <Link 
-            to="/services" 
+            to="/services/" 
             className="px-8 py-4 bg-[#FF4D00] text-white rounded-full font-semibold hover:bg-[#e64500] hover:scale-105 transition-all duration-300 shadow-lg shadow-orange-500/20 inline-block"
           >
             View All Services &rarr;
@@ -387,7 +386,7 @@ const CTA = () => (
 
         <div className="flex-shrink-0">
           <Link 
-            to="/free-audit" 
+            to="/free-audit/" 
             className="px-8 py-3.5 bg-[#FF4D00] text-white rounded-2xl font-bold text-base hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 shadow-xl shadow-orange-500/20 whitespace-nowrap inline-block"
           >
             Book Free Call &rarr;
@@ -413,7 +412,6 @@ const Home = () => {
       <Stats />
       <Testimonials />
       <CTA />
-      <Footer />
     </div>
   );
 };
