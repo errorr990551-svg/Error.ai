@@ -3,9 +3,7 @@
 #   FTP_SERVER     e.g. ftp.errorr.in  (hPanel > Files > FTP Accounts)
 #   FTP_USERNAME   e.g. u123456789
 #   FTP_PASSWORD
-# Optional repository variable:
-#   FTP_SERVER_DIR folder of the site, relative to where the FTP account opens, ending in "/".
-#                  Default "./": Hostinger FTP accounts for the site already open in public_html.
+# The FTP account for errorr.in opens directly in public_html, so files go to "./".
 name: Deploy website to Hostinger
 
 on:
@@ -46,4 +44,4 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./frontend/dist/
-          server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
+          server-dir: ./
