@@ -48,6 +48,19 @@ for (const url of paths) {
   if (!route.meta.noindex) indexable.push(url);
 }
 
+// Redirected paths: .htaccess sends a 301 first. This page is only a fallback, and it
+// keeps the folder on the server so FTP sync never tries to delete it.
+for (const [from, to] of Object.entries(REDIRECTS)) {
+  const target = `${SITE_URL}${to}`;
+  write(
+    path.join(from, 'index.html'),
+    `<!DOCTYPE html><html lang="en-IN"><head><meta charset="utf-8"><title>Redirecting…</title>` +
+      `<meta name="robots" content="noindex"><link rel="canonical" href="${target}">` +
+      `<meta http-equiv="refresh" content="0; url=${to}"></head>` +
+      `<body><a href="${to}">Continue to ${target}</a></body></html>\n`,
+  );
+}
+
 // Served by the host (Cloudflare Pages, Netlify, etc.) with a real 404 status.
 write('404.html', renderPage('/__not-found__/').html);
 
