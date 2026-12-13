@@ -4,7 +4,8 @@
 #   FTP_USERNAME   e.g. u123456789
 #   FTP_PASSWORD
 # Optional repository variable:
-#   FTP_SERVER_DIR folder of the site on the FTP server, ending in "/" (default: public_html/)
+#   FTP_SERVER_DIR folder of the site, relative to where the FTP account opens, ending in "/".
+#                  Default "./": Hostinger FTP accounts for the site already open in public_html.
 name: Deploy website to Hostinger
 
 on:
@@ -45,4 +46,4 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./frontend/dist/
-          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/' }}
+          server-dir: ${{ vars.FTP_SERVER_DIR || './' }}
