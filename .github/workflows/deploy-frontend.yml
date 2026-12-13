@@ -1,0 +1,48 @@
+# Builds the website and uploads it to Hostinger on every push to main.
+# Needs these repository secrets (GitHub > Settings > Secrets and variables > Actions):
+#   FTP_SERVER     e.g. ftp.errorr.in  (hPanel > Files > FTP Accounts)
+#   FTP_USERNAME   e.g. u123456789
+#   FTP_PASSWORD
+# Optional repository variable:
+#   FTP_SERVER_DIR folder of the site on the FTP server, ending in "/" (default: public_html/)
+name: Deploy website to Hostinger
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/deploy-frontend.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-frontend
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Upload to Hostinger
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./frontend/dist/
+          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/' }}
