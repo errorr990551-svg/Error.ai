@@ -41,7 +41,7 @@ export const resolveInternalLinks = (raw, currentPath) =>
     .filter((s) => s.startsWith('/'))
     .map(normalizePath)
     .filter((p, i, all) => p !== currentPath && all.indexOf(p) === i)
-    .map((p) => ({ path: p, page: getPageData(p) }))
+    .map((p) => ({ path: p, page: getPageData(p) || (STATIC_PAGES[p] && { H1: STATIC_PAGES[p].title.replace(/ \| Errorr$/, '') }) }))
     .filter(({ page }) => page)
     .map(({ path, page }) => ({ path, label: page.H1 || page['Title Tag'] }));
 
@@ -143,7 +143,7 @@ export const resolveRoute = (pathname) => {
         description: s.description,
         ogType: s.ogType || 'website',
         noindex: false,
-        schema: buildSchemas({ path, title: s.title, description: s.description, types: s.schemaTypes || [] }),
+        schema: buildSchemas({ path, title: s.title, description: s.description, types: s.schemaTypes || [], content: s.faqs ? { faqs: s.faqs } : null }),
       },
     };
   }

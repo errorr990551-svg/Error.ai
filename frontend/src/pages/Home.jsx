@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { BUSINESS, STATIC_PAGES } from '../seo/config';
 import {
   ArrowRight,
   Search,
@@ -31,15 +32,15 @@ const Hero = () => (
         <div className="mb-12 lg:mb-0">
           <div className="flex items-center text-[#FF4D00] text-[10px] font-bold tracking-[0.2em] uppercase mb-6">
             <span className="w-8 h-[2px] bg-[#FF4D00] mr-3"></span>
-            Digital Growth Agency — Since 2023
+            Industrial SEO &amp; B2B Lead Generation — Since 2023
           </div>
           <h1 className="text-[42px] md:text-[5rem] font-[800] text-[#0A0A0A] tracking-[-0.05em] mb-6 leading-[0.9] font-heading">
-            We Turn <br />
-            <span className="whitespace-nowrap"><span className="text-[#FF4D00]">Clicks</span> Into</span> <br />
-            <span className="text-[#FF4D00]">Clients.</span>
+            Industrial SEO <br />
+            &amp; B2B Leads for <br />
+            <span className="text-[#FF4D00]">Manufacturers.</span>
           </h1>
           <p className="mt-4 max-w-md text-base text-gray-500 mb-8 leading-relaxed font-medium">
-            Errorr.in is the growth partner for startups, local businesses, manufacturers, and ambitious brands who want real results — not vanity metrics.
+            We help Indian manufacturers win enquiries from buyers in India and abroad, through industrial SEO, Google Ads, export marketing and LinkedIn. Measured in RFQs, not vanity traffic.
           </p>
           <div className="flex flex-wrap gap-3">
             <Link 
@@ -75,8 +76,8 @@ const Hero = () => (
                 <BarChart className="text-indigo-600" size={24} />
               </div>
               <div>
-                <h3 className="text-3xl font-black text-[#0A0A0A] font-heading tracking-tighter">3.8x</h3>
-                <p className="text-xs text-gray-400 font-medium mt-0.5">Average ROI increase</p>
+                <p className="text-3xl font-black text-[#0A0A0A] font-heading tracking-tighter">300+</p>
+                <p className="text-xs text-gray-400 font-medium mt-0.5">Enquiries for one manufacturer</p>
               </div>
             </motion.div>
 
@@ -90,8 +91,8 @@ const Hero = () => (
                 <Search className="text-pink-600" size={24} />
               </div>
               <div>
-                <h3 className="text-3xl font-black text-[#0A0A0A] font-heading tracking-tighter">150+</h3>
-                <p className="text-xs text-gray-400 font-medium mt-0.5">Campaigns launched</p>
+                <p className="text-3xl font-black text-[#0A0A0A] font-heading tracking-tighter">₹2L+</p>
+                <p className="text-xs text-gray-400 font-medium mt-0.5">Average order value</p>
               </div>
             </motion.div>
 
@@ -105,8 +106,8 @@ const Hero = () => (
                 <Zap className="text-yellow-600" size={24} />
               </div>
               <div>
-                <h3 className="text-3xl font-black text-[#0A0A0A] font-heading tracking-tighter">48h</h3>
-                <p className="text-xs text-gray-400 font-medium mt-0.5">Avg. campaign go-live</p>
+                <p className="text-3xl font-black text-[#0A0A0A] font-heading tracking-tighter">70k</p>
+                <p className="text-xs text-gray-400 font-medium mt-0.5">Google impressions a year</p>
               </div>
             </motion.div>
           </div>
@@ -121,8 +122,8 @@ const Hero = () => (
 /* --- Marquee Section --- */
 const Marquee = () => {
   const words = [
-    "OPTIMIZATION", "SEO & RANKING", "PPC ADVERTISING", "SOCIAL MEDIA GROWTH",
-    "WEBSITE DEVELOPMENT", "EMAIL MARKETING", "CONTENT STRATEGY", "ANALYTICS & TRACKING",
+    "INDUSTRIAL SEO", "B2B LEAD GENERATION", "GOOGLE ADS", "EXPORT MARKETING",
+    "LINKEDIN ABM", "INDUSTRIAL WEBSITES", "CONTENT STRATEGY", "ANALYTICS & TRACKING",
     "CONVERSION OPTIMIZATION"
   ];
 
@@ -154,12 +155,12 @@ const Marquee = () => {
 /* --- Services Section --- */
 const Services = () => {
   const serviceList = [
-    { num: "01", category: "SEO", title: "Search Engine\nOptimization", desc: "Dominate Google rankings with technical audits, on-page mastery, and link-building that lasts — not just quick fixes." },
-    { num: "02", category: "PPC", title: "Pay-Per-Click\nAdvertising", desc: "Every rupee tracked. Google Ads, Meta Ads, and YouTube campaigns optimized for conversions, not just clicks." },
-    { num: "03", category: "WEB", title: "Website\nDevelopment", desc: "Fast, conversion-optimized websites built to rank, convert, and represent your brand at its best." },
-    { num: "04", category: "SMM", title: "Social Media\nMarketing", desc: "Thumb-stopping content and community strategies that build brand love and drive measurable sales." },
-    { num: "05", category: "CRO", title: "Conversion Rate\nOptimization", desc: "We don't just bring traffic — we make sure it converts with A/B testing, UX audits, and funnel optimization." },
-    { num: "06", category: "DATA", title: "Analytics &\nTracking", desc: "Full-funnel attribution, GA4 setup, dashboards and reports that tell you exactly what's working and what isn't." },
+    { num: "01", category: "SEO", title: "Industrial\nSEO", to: "/services/industrial-seo/", desc: "Product and question-led content that ranks for the specific searches your buyers make, built from your own Search Console data." },
+    { num: "02", category: "LEADS", title: "B2B Lead\nGeneration", to: "/services/b2b-lead-generation/", desc: "A lead system across search, ads and LinkedIn, with every enquiry tracked back to the channel that produced it." },
+    { num: "03", category: "PPC", title: "Google &\nMeta Ads", to: "/services/google-ads/", desc: "Campaigns for buyers who are searching now, with every rupee tracked to enquiries, not just clicks." },
+    { num: "04", category: "WEB", title: "Industrial\nWebsites", to: "/services/website-design/", desc: "Fast websites with real product pages, datasheets and clear RFQ paths, built by our in-house developer." },
+    { num: "05", category: "EXPORT", title: "Export\nMarketing", to: "/services/export-marketing/", desc: "Content and campaigns for buyers in other countries, written for their standards, terms and search habits." },
+    { num: "06", category: "ABM", title: "LinkedIn\nABM", to: "/services/linkedin-abm/", desc: "Targeted outreach to named buyers and purchase heads at the companies you most want to sell to." },
   ];
 
   return (
@@ -172,19 +173,19 @@ const Services = () => {
             Marketing
           </h3>
           <p className="text-gray-500 text-base max-w-xl leading-relaxed font-medium opacity-80">
-            Every service we offer is connected — so your SEO informs your content, your PPC data improves your CRO, and everything compounds.
+            Every service is built around one number: qualified enquiries from buyers who can place real orders.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {serviceList.map((s, i) => (
-            <div key={i} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-transparent hover:border-[#FF4D00] group cursor-pointer flex flex-col h-full">
+            <Link key={i} to={s.to} className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-transparent hover:border-[#FF4D00] group flex flex-col h-full">
               <div className="text-[#FF4D00] font-bold text-xs tracking-widest uppercase mb-6 flex items-center">
                 {s.num} <span className="mx-2 text-gray-200">—</span> {s.category}
               </div>
               <h4 className="text-xl font-bold text-[#0A0A0A] mb-4 whitespace-pre-line leading-snug group-hover:text-[#FF4D00] transition-colors">{s.title}</h4>
               <p className="text-gray-500 text-sm leading-relaxed font-medium opacity-90">{s.desc}</p>
-            </div>
+            </Link>
           ))}
         </div>
 
@@ -244,16 +245,16 @@ const Stats = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="mb-16">
         <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">By The Numbers</h2>
-        <h3 className="text-4xl md:text-[4rem] font-bold text-brand-dark tracking-tight leading-[1.2] font-heading pb-2">Real Results We're Proud Of</h3>
+        <h3 className="text-4xl md:text-[4rem] font-bold text-brand-dark tracking-tight leading-[1.2] font-heading pb-2">Two Years of SEO for a Flow Meter Manufacturer</h3>
       </div>
 
       <div className="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-x-auto overflow-hidden">
         <div className="flex divide-x divide-gray-50 min-w-max">
           {[
-            { number: "150+", label: "Campaigns Managed" },
-            { number: "3.8x", label: "Average ROI Delivered", highlight: true },
-            { number: "94%", label: "Client Retention Rate" },
-            { number: "12+", label: "Industries Served" }
+            { number: "300+", label: "Enquiries for one manufacturer", highlight: true },
+            { number: "₹2L+", label: "Average order value" },
+            { number: "4–5k", label: "Clicks from Google a year" },
+            { number: "6", label: "Specialists on the team" }
           ].map((stat, i) => (
             <div key={i} className="flex-1 p-12 text-center min-w-[200px] hover:bg-gray-50/50 transition-colors duration-300">
               <div className={`text-5xl font-bold mb-4 tracking-tighter ${stat.highlight ? 'text-[#FF4D00]' : 'text-[#0A0A0A]'}`}>
@@ -272,18 +273,18 @@ const Stats = () => (
 /* --- Industries Section --- */
 const Industries = () => {
   const industries = [
-    { name: "Startups & Founders", icon: "🚀" },
-    { name: "Local Businesses", icon: "🏪" },
-    { name: "Law Firms & Lawyers", icon: "⚖️" },
-    { name: "Real Estate Agencies", icon: "🏠" },
     { name: "Manufacturers", icon: "🏭" },
-    { name: "E-commerce Brands", icon: "🛍️" },
-    { name: "Healthcare Clinics", icon: "🏥" },
-    { name: "EdTech & Coaching", icon: "🎓" },
-    { name: "Hospitality & Hotels", icon: "🏨" },
+    { name: "Exporters", icon: "🚢" },
+    { name: "Industrial Equipment", icon: "⚙️" },
+    { name: "Engineering & Fabrication", icon: "🔩" },
+    { name: "Industrial Suppliers", icon: "📦" },
     { name: "B2B Services", icon: "💼" },
     { name: "Construction Firms", icon: "🏗️" },
     { name: "SaaS Companies", icon: "💡" },
+    { name: "Startups & Founders", icon: "🚀" },
+    { name: "Law Firms & Lawyers", icon: "⚖️" },
+    { name: "Real Estate Agencies", icon: "🏠" },
+    { name: "Local Businesses", icon: "🏪" },
   ];
 
   return (
@@ -297,7 +298,7 @@ const Industries = () => {
             to Grow
           </h3>
           <p className="text-gray-500 text-base max-w-xl leading-relaxed font-medium opacity-80">
-            From lean startups to established manufacturers, we craft digital strategies specific to your industry and goals.
+            Most of our clients are manufacturers and exporters who need enquiries across India and abroad. We also work with startups, law firms and service businesses.
           </p>
         </div>
 
@@ -316,53 +317,70 @@ const Industries = () => {
 
 
 
-/* --- Testimonials Section --- */
-const Testimonials = () => (
+/* --- Case study + approach (real results only) --- */
+const CaseStudy = () => (
   <div className="py-24 bg-white border-t border-gray-100">
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="mb-16">
-        <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">Client Love</h2>
-        <h3 className="text-4xl md:text-6xl font-bold text-brand-dark tracking-tight leading-[1.2]">What Our Clients Say</h3>
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12">
+      <div>
+        <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">Case Study</h2>
+        <h3 className="text-4xl md:text-5xl font-bold text-brand-dark tracking-tight leading-[1.2] mb-6 font-heading">
+          300+ enquiries for a flow meter manufacturer
+        </h3>
+        <div className="space-y-4 text-gray-600 leading-relaxed">
+          <p>
+            Iotaflow manufactures flow meters, a technical product sold to industrial buyers. We started their SEO two years ago.
+            Since then their website has brought in more than 300 enquiries from Google, with an average order value above ₹2 lakh.
+          </p>
+          <p>
+            The site now earns around 70,000 impressions and 4,000 to 5,000 clicks from Google a year. That is small by consumer
+            standards, but it is the right traffic: engineers and buyers searching for specific products, sizes and applications.
+          </p>
+        </div>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link to="/case-studies/iotaflow/" className="px-6 py-3 bg-[#0A0A0A] text-white rounded-full font-semibold text-sm hover:bg-[#FF4D00] transition-colors">
+            Read the full case study &rarr;
+          </Link>
+          <a href={BUSINESS.googleReviewsUrl} target="_blank" rel="noopener noreferrer" className="px-6 py-3 bg-brand-offwhite border border-gray-200 rounded-full font-semibold text-sm hover:border-[#FF4D00] transition-colors">
+            Read our Google reviews
+          </a>
+        </div>
       </div>
+      <div className="bg-brand-offwhite rounded-3xl p-8 md:p-10 border border-gray-100">
+        <h3 className="text-2xl font-bold text-brand-dark mb-4 font-heading">How we did it</h3>
+        <ol className="space-y-4 text-gray-600 leading-relaxed list-decimal pl-5">
+          <li>
+            <strong className="text-brand-dark">Mine the questions buyers already ask.</strong> We use custom regex filters in Google Search Console
+            to pull every question-style search about the client&apos;s products: how, which, what size, which material.
+          </li>
+          <li>
+            <strong className="text-brand-dark">Answer them in depth.</strong> Each question becomes a section on a product page, a guide or an
+            article, written for engineers and purchase managers rather than for search engines.
+          </li>
+          <li>
+            <strong className="text-brand-dark">Put the proof next to the answer.</strong> Product PDFs, datasheets and specifications sit on the
+            same pages, so a buyer can go from question to RFQ without leaving the site.
+          </li>
+          <li>
+            <strong className="text-brand-dark">Track enquiries, not traffic.</strong> Forms, calls and WhatsApp messages are tracked back to the
+            searches and pages that produced them, and next month&apos;s work follows that data.
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+);
 
-      <div className="grid md:grid-cols-3 gap-8">
-        {[
-          {
-            quote: "Error.in completely transformed our online presence. Within 4 months, we went from page 5 on Google to ranking #1 for our main keywords. Our enquiries tripled.",
-            name: "Rohit Kapoor",
-            title: "Founder, Legal Ease Advocates",
-            initials: "RK",
-            color: "bg-blue-600"
-          },
-          {
-            quote: "Our manufacturing business had zero digital presence. Akshat's team built us a website, ran Google Ads, and we started getting B2B leads within the first month. Exceptional.",
-            name: "Sunita Agarwal",
-            title: "Director, PrecisionParts Pvt. Ltd.",
-            initials: "SA",
-            color: "bg-[#FF4D00]"
-          },
-          {
-            quote: "As a real estate broker, competition is brutal. Error.in's Meta Ads strategy brought in 40+ qualified leads in the first month at a fraction of what I was spending before.",
-            name: "Vikram Rathore",
-            title: "Principal, Rathore Properties",
-            initials: "VR",
-            color: "bg-emerald-600"
-          }
-        ].map((testimonial, i) => (
-          <div key={i} className="bg-brand-offwhite p-10 rounded-3xl shadow-sm border border-gray-50 flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
-            <div>
-              <div className="text-[#FF4D00] text-5xl font-serif leading-none mb-6 opacity-20 group-hover:opacity-100 transition-opacity">"</div>
-              <p className="text-gray-600 text-lg leading-relaxed font-medium mb-10 italic">{testimonial.quote}</p>
-            </div>
-            <div className="flex items-center gap-4">
-              <div className={`w-12 h-12 rounded-full ${testimonial.color} text-white flex items-center justify-center font-bold shadow-lg shadow-gray-200`}>
-                {testimonial.initials}
-              </div>
-              <div>
-                <h5 className="font-bold text-brand-dark">{testimonial.name}</h5>
-                <p className="text-xs text-gray-400 font-medium">{testimonial.title}</p>
-              </div>
-            </div>
+/* --- FAQ (shown on the page and used for FAQ structured data) --- */
+const HomeFaq = () => (
+  <div className="py-24 bg-brand-offwhite border-t border-gray-100">
+    <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">FAQ</h2>
+      <h3 className="text-4xl md:text-5xl font-bold text-brand-dark tracking-tight leading-[1.2] mb-10 font-heading">Questions manufacturers ask us</h3>
+      <div className="space-y-6">
+        {STATIC_PAGES['/'].faqs.map(({ q, a }) => (
+          <div key={q} className="bg-white rounded-2xl p-6 border border-gray-100">
+            <h4 className="font-bold text-brand-dark mb-2">{q}</h4>
+            <p className="text-gray-600 leading-relaxed text-sm sm:text-base">{a}</p>
           </div>
         ))}
       </div>
@@ -378,9 +396,9 @@ const CTA = () => (
       <div className="flex flex-col md:flex-row justify-between items-center gap-10">
         <div className="max-w-3xl text-center md:text-left">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-0 leading-[1.2]">
-            Ready to stop leaving money on the table?<br className="hidden lg:block" />
-            <span className="text-gray-400">Let's build your </span>
-            <span className="text-[#FF4D00]">unfair digital advantage.</span>
+            Find out where your website is losing buyers.<br className="hidden lg:block" />
+            <span className="text-gray-400">Get a </span>
+            <span className="text-[#FF4D00]">free 30-minute audit.</span>
           </h2>
         </div>
 
@@ -410,7 +428,8 @@ const Home = () => {
       <Services />
       <Process />
       <Stats />
-      <Testimonials />
+      <CaseStudy />
+      <HomeFaq />
       <CTA />
     </div>
   );

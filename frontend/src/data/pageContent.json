@@ -93,6 +93,755 @@
         "q": "How do you report results?",
         "a": "You get a monthly report covering rankings, impressions and clicks from Google Search Console, and, most importantly, enquiries from forms, calls and WhatsApp, along with what we did that month and what we plan to do next."
       }
+    ],
+    "links": [
+      "/services/b2b-lead-generation/",
+      "/services/industrial-seo/for/cnc-machining/",
+      "/pricing/service/industrial-seo/",
+      "/compare/indiamart-alternatives/",
+      "/tools/cost-per-enquiry-calculator/",
+      "/case-studies/iotaflow/"
+    ]
+  },
+  "/services/b2b-lead-generation/": {
+    "title": "B2B Lead Generation for Manufacturers in India | Errorr",
+    "description": "A lead system for manufacturers: SEO, Google Ads and LinkedIn, with every enquiry tracked. One client: 300+ enquiries at ₹2L+ average order value.",
+    "intro": "B2B lead generation for manufacturers is about one thing: a steady flow of enquiries from buyers who can actually place orders. Not form fills from students, not price-shoppers comparing twenty suppliers, and not traffic reports. This page explains how we build a lead system for manufacturing companies, which channels we use and when, how we track every enquiry, and what it has produced for one of our clients: more than 300 enquiries with an average order value above ₹2 lakh.",
+    "sections": [
+      {
+        "heading": "Why most manufacturers have a lead problem, not a marketing problem",
+        "body": [
+          "Most manufacturers we speak to are already doing some marketing. They have a website, a marketplace listing, maybe a few Google Ads campaigns or an agency posting on social media. The problem is not activity. The problem is that nobody can say, with confidence, which of those activities produced the last ten real orders.",
+          "Without that answer, budget decisions are guesswork. Spend goes to whichever channel shouts loudest, good channels get cut too early, and weak ones keep running because they produce a lot of enquiries, even if most of them go nowhere. A lead generation system fixes that by treating enquiries as the product: where they come from, how good they are, how fast they are answered and how many become orders."
+        ]
+      },
+      {
+        "heading": "The channels we use, and when each one makes sense",
+        "body": [
+          "Search engine optimisation is the long-term foundation. It brings buyers to your own website when they search for your products, sizes, materials and applications, and it keeps working without paying for every click. It takes months to build, which is why it rarely works alone at the start.",
+          "Google Ads fills the gap while SEO builds. Buyers searching for a specific product with words like manufacturer, supplier or price are often ready to talk, and paid search puts you in front of them from the first week. We keep campaigns tight, built around high-intent searches, and cut keywords that bring clicks but no enquiries.",
+          "LinkedIn account-based marketing works when you know exactly which companies you want to sell to: specific OEMs, EPC contractors or distributors. Instead of waiting for them to search, we reach purchase heads and engineers at those named accounts with relevant content and direct outreach.",
+          "Meta Ads (Facebook and Instagram) are rarely the main channel for industrial products, but they can work for some categories, for retargeting website visitors, and for businesses outside manufacturing. Marketplaces such as IndiaMART can also be part of the mix. We are not against them; we just want you to know what each enquiry from them really costs."
+        ]
+      },
+      {
+        "heading": "Tracking: knowing which channel produced which enquiry",
+        "body": [
+          "Before we spend a rupee on growth, we set up tracking for every way a buyer can reach you: website forms, phone calls, WhatsApp clicks and email. Each enquiry is tied to the channel, campaign and, where possible, the search or page that produced it.",
+          "This changes the conversation from \"how much traffic did we get?\" to \"how many real enquiries did each channel bring, and what did each one cost?\" It also shows you something most manufacturers never see clearly: which channels bring larger orders, and which bring mostly small or low-quality requests."
+        ]
+      },
+      {
+        "heading": "Case study: a flow meter manufacturer",
+        "body": [
+          "Iotaflow manufactures flow meters and sells to industrial buyers. For the last two years, we have run their SEO with a question-led method: we mine their Google Search Console data with custom regular-expression filters to find every question buyers ask about their products, then answer those questions in depth on product pages, guides and articles, supported by product PDFs and datasheets.",
+          "Over those two years, their website has generated more than 300 enquiries, with an average order value above ₹2 lakh. The site now earns around 70,000 impressions and 4,000 to 5,000 clicks from Google a year. For a business selling high-value industrial equipment, that is a meaningful pipeline coming directly to their own website, not shared with competitors on a marketplace page."
+        ]
+      },
+      {
+        "heading": "What makes an enquiry worth having",
+        "body": [
+          "Not every enquiry is equal. A good industrial enquiry usually names a specific product or requirement, comes from a business email or a company you can verify, includes some detail about quantity, application or timeline, and arrives on a page that already explained what you make and what you are good at.",
+          "That is why our content is detailed and technical rather than promotional. When a buyer has already read your specifications, seen your datasheets and understood your capabilities before contacting you, the conversation starts at a much more serious level, and your sales team spends less time on requests that were never going to convert."
+        ]
+      },
+      {
+        "heading": "Speed of response matters as much as the lead itself",
+        "body": [
+          "One of the most common leaks we see is not in marketing at all. It is in what happens after an enquiry arrives. If a buyer has contacted three suppliers, the first one to respond with a clear, useful answer has a real advantage.",
+          "As part of setting up your lead system, we look at how enquiries reach your team, who responds and how quickly. Simple fixes, such as routing form enquiries to WhatsApp and email at the same time, a short checklist for the first reply, or a shared sheet to track follow-ups, often improve results without any extra spend."
+        ]
+      },
+      {
+        "heading": "How an engagement runs",
+        "body": [
+          "We start with a free audit of your website, Search Console data and current enquiry sources, so we know where leads come from today. From there we agree on the channel mix: usually SEO as the foundation, Google Ads for faster results, and LinkedIn where you have a clear list of target accounts.",
+          "A dedicated project manager runs the work day to day. Our paid-media specialist manages Google Ads and Meta Ads, our in-house developer makes website and tracking changes directly, and strategy is led by our founder, Akshat Raj. Every month you get a report showing enquiries by channel, what they cost, and what we plan to change next."
+        ]
+      },
+      {
+        "heading": "Is this right for your business?",
+        "body": [
+          "This approach works best for manufacturers and B2B companies with order values high enough that each additional serious enquiry matters, and with the capacity to serve new customers. If your products are bought on price alone from a single marketplace, or you already have more enquiries than you can handle, the priority may be different, and we will tell you so in the audit."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which channel brings the best B2B leads for manufacturers?",
+        "a": "There is no single answer. SEO usually brings the best long-term value because buyers find you directly, Google Ads works fastest for high-intent searches, and LinkedIn suits a defined list of target companies. The right mix depends on your products, order values and how quickly you need results."
+      },
+      {
+        "q": "How quickly will we see leads?",
+        "a": "Google Ads can bring enquiries within the first weeks of a well-built campaign. SEO builds over months, and its results compound. Most clients start with both so there is a flow of enquiries while organic search grows."
+      },
+      {
+        "q": "Can you work alongside our IndiaMART or TradeIndia listing?",
+        "a": "Yes. Many clients keep their marketplace listing. We track enquiries from every channel so you can compare cost and quality side by side, and decide where to put more budget based on real data."
+      },
+      {
+        "q": "Do you guarantee a number of leads?",
+        "a": "No honest agency can guarantee a fixed number of leads, because results depend on your market, products, pricing and response speed. What we do commit to is transparent tracking, clear monthly reporting and changes driven by what the data shows."
+      },
+      {
+        "q": "How do we contact you?",
+        "a": "Book a free 30-minute audit through the form on this page, call or WhatsApp +91 62875 43232, or email info@errorr.in."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/google-ads/",
+      "/services/linkedin-abm/",
+      "/compare/indiamart-is-worth-it/",
+      "/tools/cost-per-enquiry-calculator/",
+      "/case-studies/iotaflow/"
+    ]
+  },
+  "/compare/indiamart-alternatives/": {
+    "title": "IndiaMART Alternatives for Manufacturers | Errorr",
+    "description": "Paying for IndiaMART but tired of shared, price-driven leads? Compare 7 alternatives, from your own SEO to LinkedIn, and when each one is worth it.",
+    "intro": "If you are a manufacturer looking for IndiaMART alternatives, you are probably not unhappy with the idea of online leads. You are unhappy with what you get for the money: enquiries shared with many other suppliers, buyers who only care about price, and little control over who sees your listing. This guide compares the main alternatives honestly, including where IndiaMART is still the right choice, so you can decide where your budget works hardest.",
+    "sections": [
+      {
+        "heading": "Why manufacturers look for IndiaMART alternatives",
+        "body": [
+          "IndiaMART is the largest B2B marketplace in India, and for many manufacturers it was the first place they ever received an online enquiry. It is easy to get listed, and buyers use it heavily. Those are real advantages.",
+          "The common frustrations are also real. The same buyer requirement is often sent to several suppliers, so you are competing on the same request from the first minute. Many enquiries are small, vague or purely price-driven. Your listing sits on a page next to competitors, and your brand is secondary to the platform's. And as you pay for a higher listing or more leads, the cost per useful enquiry is not always clear, because most manufacturers never track how many of those enquiries actually became orders.",
+          "None of this means IndiaMART is useless. It means it works best as one channel among several, measured against the others, rather than as the only source of leads."
+        ]
+      },
+      {
+        "heading": "Alternative 1: Your own website with industrial SEO",
+        "body": [
+          "The strongest long-term alternative is a website that ranks on Google for the specific products, sizes, materials and applications your buyers search for. When a buyer finds you this way, they land on your site, see only your products and proof, and contact you directly. The enquiry is not shared with anyone else.",
+          "The trade-off is time. SEO builds over months, not days. But it compounds: pages that rank keep bringing enquiries without paying for each one. For one of our clients, a flow meter manufacturer, two years of question-led SEO has produced more than 300 enquiries with an average order value above ₹2 lakh, arriving directly on their own website."
+        ]
+      },
+      {
+        "heading": "Alternative 2: Google Ads for high-intent searches",
+        "body": [
+          "Google Ads puts you at the top of search results for exactly the searches you choose, such as a product name plus manufacturer, supplier or price, from the first week. You pay per click, you control the budget, and the buyer lands on your website rather than a marketplace page.",
+          "Done badly, Google Ads burns money on broad searches. Done well, with tight keywords, negative keywords and proper conversion tracking, it is the fastest way to replace marketplace enquiries with direct ones while SEO builds."
+        ]
+      },
+      {
+        "heading": "Alternative 3: LinkedIn account-based marketing",
+        "body": [
+          "If you know the companies you want to supply, such as specific OEMs, EPC contractors, distributors or large plants, LinkedIn lets you reach their purchase and engineering teams directly. It is slower and more manual than a marketplace, but the conversations are with exactly the buyers you want, not whoever happened to post a requirement."
+        ]
+      },
+      {
+        "heading": "Alternative 4: Other Indian B2B marketplaces",
+        "body": [
+          "TradeIndia, ExportersIndia and Justdial work on broadly similar models to IndiaMART. Some manufacturers find them useful as additional sources, particularly in categories where IndiaMART is very crowded. Before paying for another marketplace, though, it is worth asking whether the same problems will simply repeat: shared enquiries, price competition and a listing that sits next to your competitors."
+        ]
+      },
+      {
+        "heading": "Alternative 5: International marketplaces and directories",
+        "body": [
+          "For exporters, platforms such as Alibaba, Global Sources and regional directories like ThomasNet in the United States or Europages in Europe can reach foreign buyers. They come with the same marketplace trade-offs, plus strong price competition from suppliers in other countries. For many Indian exporters, an export-focused website and search strategy is the better long-term asset."
+        ]
+      },
+      {
+        "heading": "Alternative 6: Trade shows and distributor networks",
+        "body": [
+          "Offline channels still matter in industrial sales. Trade shows put you face to face with serious buyers, and distributors give you reach you could not build alone. They work best when combined with a strong website, because almost every buyer you meet will look you up online before they place an order."
+        ]
+      },
+      {
+        "heading": "When IndiaMART is still the right choice",
+        "body": [
+          "To be fair, there are situations where we would tell a manufacturer to keep IndiaMART: when you are just starting and need enquiries immediately; when your products are standard, high-volume items that buyers genuinely compare on price; when your website is not ready yet; or when IndiaMART is already producing orders at a cost you are happy with.",
+          "The smarter question is not \"IndiaMART or something else?\" but \"what does each channel cost per real enquiry and per order?\" Once you know that, the decision usually makes itself."
+        ]
+      },
+      {
+        "heading": "How to move away from IndiaMART without losing leads",
+        "body": [
+          "We never recommend switching off a working channel overnight. The safer path is to keep your listing, start tracking cost per enquiry and order for each channel, build your own website's search presence and run focused Google Ads, and then reduce marketplace spend gradually as your own channels prove they can carry the load.",
+          "Our free cost per enquiry calculator is a good first step: enter what you spend and how many enquiries each channel brings, and you will see the real cost of each lead."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best alternative to IndiaMART for manufacturers?",
+        "a": "For most manufacturers, the best long-term alternative is their own website ranking on Google through industrial SEO, supported by Google Ads for faster results. Enquiries come directly to you instead of being shared with other suppliers."
+      },
+      {
+        "q": "Is SEO cheaper than IndiaMART?",
+        "a": "It depends on your category and how much you pay today. SEO has an upfront investment and takes months, but well-ranking pages keep producing enquiries without paying per lead. Compare both on cost per real order, not on monthly fees."
+      },
+      {
+        "q": "Should I stop my IndiaMART subscription?",
+        "a": "Not straight away. Keep it while your own website and ads start producing enquiries, track cost per enquiry and per order for each channel, and reduce marketplace spend once your own channels prove themselves."
+      },
+      {
+        "q": "Are TradeIndia or ExportersIndia better than IndiaMART?",
+        "a": "They use similar marketplace models, so the core trade-offs, shared enquiries and price competition, are similar. They can work as extra sources in some categories, but they are not a fundamentally different approach."
+      },
+      {
+        "q": "How can I compare the cost of each lead source?",
+        "a": "Divide what you spend on each channel, including subscription, ad spend and staff time, by the enquiries it brings, then by the orders. Our free cost per enquiry calculator does this for you."
+      }
+    ],
+    "links": [
+      "/compare/indiamart-is-worth-it/",
+      "/services/industrial-seo/",
+      "/services/b2b-lead-generation/",
+      "/compare/alibaba-alternatives/",
+      "/tools/cost-per-enquiry-calculator/"
+    ]
+  },
+  "/compare/indiamart-is-worth-it/": {
+    "title": "Is IndiaMART Worth It for Manufacturers? | Errorr",
+    "description": "Is IndiaMART worth paying for? How to work out your real cost per enquiry and per order, when it pays off, when it doesn't, and what to do instead.",
+    "intro": "Is IndiaMART worth it for manufacturers? For some, yes. For many others, it is worth less than they think, simply because they have never measured it. This page gives you a straightforward way to answer the question for your own business, using your own numbers: what IndiaMART really costs per enquiry and per order, the situations where it clearly pays off, the warning signs that it does not, and what the alternatives look like.",
+    "sections": [
+      {
+        "heading": "The short answer",
+        "body": [
+          "IndiaMART is worth it if it produces orders at a cost you are comfortable with, and if no other channel can produce the same orders more cheaply. That sounds obvious, but most manufacturers we speak to judge IndiaMART by the number of enquiries it brings, not by the orders. A channel that brings a hundred enquiries and three small orders can be worse value than one that brings ten enquiries and four large orders.",
+          "So the real question is not whether IndiaMART is good or bad. It is what IndiaMART costs you per order compared with every other way you could win that order."
+        ]
+      },
+      {
+        "heading": "How to work out what IndiaMART really costs you",
+        "body": [
+          "Start with the full annual cost: your subscription or package, any extra lead credits, and the staff time spent responding to and following up enquiries. Staff time is the cost most people forget, and with a high volume of low-quality enquiries it can be significant.",
+          "Then count, for the last six to twelve months, how many enquiries came from IndiaMART, how many became serious quotations, and how many became orders. Divide the total cost by each of those numbers. You now have cost per enquiry, cost per quotation and cost per order.",
+          "Here is a simple worked example with round numbers. If a manufacturer spends ₹1,00,000 a year in total on a marketplace, receives 400 enquiries and wins 8 orders, the cost per enquiry is ₹250, which looks cheap, but the cost per order is ₹12,500. Whether that is good depends entirely on the order value and margin. Our free cost per enquiry calculator does this arithmetic for every channel side by side."
+        ]
+      },
+      {
+        "heading": "When IndiaMART is clearly worth it",
+        "body": [
+          "IndiaMART tends to pay off when you sell standard products that many buyers search for on the platform, when you can respond quickly and quote competitively, when you are a newer business without a strong website or search presence yet, and when the orders it brings have healthy margins. In these situations, the volume of enquiries and the speed of getting started are real advantages."
+        ]
+      },
+      {
+        "heading": "Warning signs that it is not",
+        "body": [
+          "The warning signs are usually visible in the enquiries themselves: requirements that are vague or very small, buyers who disappear after receiving a price, the same requirement clearly sent to many suppliers, a sales team that spends hours a day filtering enquiries, and few orders above your typical order value.",
+          "Another sign is dependence. If almost all your enquiries come from one marketplace, your sales pipeline is controlled by that platform's pricing and rules. Building at least one channel you own, such as your website's search presence, reduces that risk."
+        ]
+      },
+      {
+        "heading": "How to get more from IndiaMART if you keep it",
+        "body": [
+          "If your numbers show IndiaMART is worth keeping, a few habits make it work harder. Respond to enquiries quickly, because buyers often contact several suppliers at once and the first useful reply has an advantage. Ask one or two qualifying questions early, about quantity, application and timeline, so your team does not spend hours on requests that will never convert. And keep your product listings detailed and accurate, with specifications and photos, so buyers who contact you already know what you offer.",
+          "Most importantly, record the source of every enquiry and what happened to it. Within a few months you will know exactly what IndiaMART is worth to your business, rather than relying on a general impression."
+        ]
+      },
+      {
+        "heading": "What the alternative looks like: enquiries on your own website",
+        "body": [
+          "The main alternative is a website that ranks on Google for the exact products and questions your buyers search for, with Google Ads covering the most valuable searches while organic rankings build. Enquiries arrive directly, are not shared with competitors, and come from buyers who have already read your specifications.",
+          "One of our clients, a flow meter manufacturer, has received more than 300 enquiries through their own website over two years of SEO, with an average order value above ₹2 lakh. That did not happen overnight, but it is an asset they own, and it keeps producing enquiries without paying per lead."
+        ]
+      },
+      {
+        "heading": "A sensible way to decide",
+        "body": [
+          "If you are unsure, do not cancel anything yet. For the next three months, track every enquiry by source and record which ones become quotations and orders. At the same time, start building your own channel with focused SEO and a small Google Ads budget. At the end of three months, compare cost per order across channels. Keep what works, reduce what does not, and repeat.",
+          "If you would like help, we can review your numbers and your website in a free 30-minute audit and tell you honestly whether IndiaMART is pulling its weight."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is IndiaMART worth it for small manufacturers?",
+        "a": "It can be, especially when starting out, because it brings enquiries quickly without needing your own search presence. Track cost per order from the start, so you know when building your own channel would be better value."
+      },
+      {
+        "q": "Why do I get so many fake or irrelevant leads on IndiaMART?",
+        "a": "Marketplace enquiries are easy to send, and many buyers post the same requirement to multiple suppliers to compare prices. That creates volume, but a lower share of serious buyers. Filtering quickly and tracking which enquiries become orders helps."
+      },
+      {
+        "q": "How do I calculate IndiaMART ROI?",
+        "a": "Add up your full annual cost, including subscription, extra credits and staff time. Divide by the number of orders it produced to get cost per order, then compare that with the gross profit on those orders and with your other channels."
+      },
+      {
+        "q": "What is better than IndiaMART for getting B2B leads?",
+        "a": "For many manufacturers, their own website ranking on Google through industrial SEO, supported by Google Ads, produces better-quality enquiries that are not shared with competitors. Most businesses run both for a while before shifting budget."
+      },
+      {
+        "q": "Can you help me reduce dependence on IndiaMART?",
+        "a": "Yes. We build your own search and ads channels while you keep your listing, track cost per enquiry and order for each source, and help you shift budget as your own channels prove themselves. Call or WhatsApp +91 62875 43232 to start."
+      }
+    ],
+    "links": [
+      "/compare/indiamart-alternatives/",
+      "/tools/cost-per-enquiry-calculator/",
+      "/services/industrial-seo/",
+      "/services/b2b-lead-generation/"
+    ]
+  },
+  "/compare/alibaba-alternatives/": {
+    "title": "Alibaba Alternatives for Indian Exporters | Errorr",
+    "description": "Selling on Alibaba but losing on price? Compare alternatives for Indian exporters, from your own export SEO to regional directories and LinkedIn.",
+    "intro": "Alibaba.com is one of the largest B2B marketplaces in the world, and for many Indian exporters it was the first way they reached foreign buyers. But on Alibaba you compete on the same page as thousands of suppliers, many of them offering very low prices. If you are looking for Alibaba alternatives, this guide compares the main options for Indian manufacturers and exporters, including when Alibaba still makes sense.",
+    "sections": [
+      {
+        "heading": "Why Indian exporters look beyond Alibaba",
+        "body": [
+          "The biggest challenge for Indian manufacturers on Alibaba is positioning. Buyers browsing the platform often compare suppliers on price first, and Indian suppliers are frequently listed alongside very large numbers of competitors from other countries. Unless your product is genuinely price-competitive, it is hard to stand out.",
+          "There are other frustrations too: paid membership and promotion costs, enquiries from buyers who are only collecting quotes, and a listing that builds the platform's brand more than yours. For exporters with specialised products, quality certifications or engineering capability, those strengths are hard to show in a marketplace listing."
+        ]
+      },
+      {
+        "heading": "What Alibaba really costs an exporter",
+        "body": [
+          "When comparing Alibaba with other channels, include more than the membership fee. Add any paid promotion or keyword advertising on the platform, the staff time spent answering enquiries and preparing samples, and the discounts you have to offer to compete. Then count the enquiries, the serious negotiations and the orders over the last six to twelve months.",
+          "Dividing the full cost by the number of orders gives you a cost per order you can compare with any other channel. Many exporters find that a large share of marketplace enquiries are quote collection exercises, which pushes the real cost per order much higher than the membership fee suggests. Our free cost per enquiry calculator can help you do this comparison across channels."
+        ]
+      },
+      {
+        "heading": "Alternative 1: An export-focused website with SEO",
+        "body": [
+          "The strongest long-term alternative is your own website, built for buyers in your target countries and ranking on Google for the products, standards and applications they search for. A buyer in Germany or the United States looking for a specific component wants to see specifications, certifications, capacity and evidence of export experience. A well-built website shows all of that, and enquiries come to you directly.",
+          "The method we use is the same one that has produced more than 300 enquiries for a flow meter manufacturer over two years: find the exact questions buyers ask about your products, answer them in depth, and put datasheets and proof right next to the answer. For export markets, we write for the terminology, standards and units buyers in each country use."
+        ]
+      },
+      {
+        "heading": "Alternative 2: Google Ads targeted by country",
+        "body": [
+          "Google Ads lets you appear for high-intent searches in specific countries from the first week. Because you choose the countries, searches and budget, you can test markets before committing to them. The buyer lands on your website, not on a page full of competitors."
+        ]
+      },
+      {
+        "heading": "Alternative 3: LinkedIn outreach to named buyers",
+        "body": [
+          "For export markets where you know the type of company you want to supply, such as distributors, OEMs or project contractors, LinkedIn lets you reach purchasing and engineering teams directly. It takes more effort than a marketplace, but you choose who you talk to."
+        ]
+      },
+      {
+        "heading": "Alternative 4: Other global marketplaces",
+        "body": [
+          "Global Sources and Made-in-China.com follow broadly similar marketplace models to Alibaba, so many of the same trade-offs apply. Indian platforms with export sections, such as ExportersIndia and IndiaMART, can bring some international enquiries, but they are not built specifically for foreign buyers."
+        ]
+      },
+      {
+        "heading": "Alternative 5: Regional industrial directories",
+        "body": [
+          "Some regions have their own trusted supplier directories. ThomasNet is widely used by industrial buyers in North America, and Europages and Kompass are used across Europe. A listing on the directories your target buyers actually use can be valuable, particularly when it links back to a strong website that does the convincing."
+        ]
+      },
+      {
+        "heading": "Alternative 6: Trade fairs and export promotion bodies",
+        "body": [
+          "International trade fairs remain one of the best ways to meet serious foreign buyers, and Indian export promotion councils for your sector can help with participation and buyer contacts. Almost every buyer you meet will check your website afterwards, which is another reason to make it strong."
+        ]
+      },
+      {
+        "heading": "How to shift from Alibaba to direct export enquiries",
+        "body": [
+          "Switching channels overnight is risky. A safer path is to keep your existing marketplace presence while you build a direct channel. Start by choosing one or two priority countries where you have certifications, logistics and some existing interest. Build or improve the pages buyers in those countries need, with specifications in their units, the standards they require and evidence of export experience. Run a modest Google Ads campaign in those countries to test demand and learn which searches bring serious enquiries.",
+          "As direct enquiries grow and you can see their cost per order, reduce marketplace spend gradually. Within a year, many exporters find that their own website has become their most valuable source of foreign buyers, and one they do not share with competitors."
+        ]
+      },
+      {
+        "heading": "When Alibaba still makes sense",
+        "body": [
+          "Alibaba can be worth it if your products are genuinely competitive on price, if you sell standard items that buyers source in volume, if you are testing whether there is foreign demand at all, or if it is already producing profitable orders. As with any channel, measure the cost per real enquiry and per order, and compare it with what your own website and ads could do."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the best alternative to Alibaba for Indian exporters?",
+        "a": "For most specialised manufacturers, the best long-term alternative is an export-focused website that ranks on Google in target countries, supported by country-targeted Google Ads. Buyers see your products and certifications without competitors on the same page."
+      },
+      {
+        "q": "Is Alibaba good for Indian manufacturers?",
+        "a": "It can be for price-competitive, standard products sold in volume. For specialised or engineered products, the price-led marketplace environment often makes it hard to stand out, and your own website usually presents your strengths better."
+      },
+      {
+        "q": "How do foreign buyers find Indian suppliers?",
+        "a": "Through Google searches for specific products and standards, regional directories such as ThomasNet and Europages, global marketplaces, trade fairs and LinkedIn. A strong website matters in every case, because buyers check it before contacting you."
+      },
+      {
+        "q": "Can you help us get export enquiries?",
+        "a": "Yes. Our export marketing work builds country-specific content and campaigns for your products. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232."
+      },
+      {
+        "q": "Should we leave Alibaba completely?",
+        "a": "Not necessarily. Keep it while it produces profitable orders, measure its cost per order against your other channels, and build a direct export channel through your website and Google Ads. Reduce marketplace spend only once direct enquiries prove themselves."
+      }
+    ],
+    "links": [
+      "/services/export-marketing/",
+      "/compare/indiamart-alternatives/",
+      "/services/industrial-seo/",
+      "/tools/cost-per-enquiry-calculator/"
+    ]
+  },
+  "/pricing/service/industrial-seo/": {
+    "title": "Industrial SEO Cost in India: Price Factors | Errorr",
+    "description": "What industrial SEO costs in India depends on 5 things. See what drives the price, what to expect for your money, and red flags in cheap SEO quotes.",
+    "intro": "How much does industrial SEO cost in India? The honest answer is that it depends on a handful of factors you can identify before you speak to any agency: how many products you sell, how competitive your category is, the state of your current website, how many markets you target and how much content needs to be created. This page explains each factor, what you should expect to get for your money, and the warning signs in cheap SEO quotes, so you can judge any proposal, including ours.",
+    "sections": [
+      {
+        "heading": "The five things that drive the price of industrial SEO",
+        "body": [
+          "1. The size of your product range. A manufacturer with five products needs far fewer pages than one with two hundred SKUs across several categories. More products mean more product pages, more questions to answer and more technical work.",
+          "2. How competitive your category is. Some industrial products have only a handful of serious competitors online; others are crowded with marketplaces, large brands and importers. The more competitive the search results, the more depth and time it takes to rank.",
+          "3. The state of your current website. If your site is fast, editable and has proper product pages, SEO can start immediately. If it is slow, outdated or built in a way that makes changes difficult, some development work is needed first.",
+          "4. How many markets and languages you target. Ranking across India is different from ranking in India plus the United States, Germany and the Middle East. Each export market needs content written for its buyers.",
+          "5. How much content needs to be created. The biggest ongoing cost in industrial SEO is research and writing: finding the questions buyers ask and answering them properly, with technical accuracy. This is where results come from, and it is where cheap SEO usually cuts corners."
+        ]
+      },
+      {
+        "heading": "What you should get for your money",
+        "body": [
+          "Whatever you pay, a serious industrial SEO engagement should include: an initial audit of your website, Search Console data and enquiry sources; keyword and question research based on your real buyers' searches; product and category page improvements; new content answering buyer questions; technical fixes for speed, crawlability and structured data; enquiry tracking for forms, calls and WhatsApp; and a monthly report that shows enquiries, not just rankings.",
+          "In our own engagements, a dedicated project manager runs the work, our in-house developer makes technical changes directly, and strategy is led by our founder. You should always know who is doing the work and what they did this month."
+        ]
+      },
+      {
+        "heading": "What is usually not included",
+        "body": [
+          "Most SEO pricing excludes paid advertising budgets (the money paid to Google or LinkedIn for ads), a full website rebuild if one is needed, professional product photography or video, and printed catalogues. These can be quoted separately. Make sure any proposal you receive states clearly what is and is not included."
+        ]
+      },
+      {
+        "heading": "How long before you see a return",
+        "body": [
+          "SEO builds over months. Typically, impressions and rankings improve first, then clicks, then enquiries, as more pages rank for specific searches close to a purchase. Our flow meter client's results, more than 300 enquiries over two years, came from consistent month-by-month work rather than a single burst of activity.",
+          "If you need enquiries sooner, Google Ads can run alongside SEO from the start. That way you are not waiting months for results, and the data from paid search also shows which keywords convert best, which helps SEO focus on the right pages."
+        ]
+      },
+      {
+        "heading": "How to judge whether SEO is worth the cost",
+        "body": [
+          "Think in terms of orders, not monthly fees. If your average order is worth several lakh rupees, a small number of additional orders a year can cover the cost of SEO many times over. For example, one of our clients, a flow meter manufacturer with an average order value above ₹2 lakh, has received more than 300 enquiries through their website over two years of SEO.",
+          "A simple test: estimate how many extra orders a year would make the investment worthwhile, then ask whether that is realistic given your market. Our free cost per enquiry calculator helps you compare what you already pay per enquiry on other channels."
+        ]
+      },
+      {
+        "heading": "Red flags in cheap SEO quotes",
+        "body": [
+          "Be cautious of guaranteed first-page rankings, packages priced by number of backlinks, reports that show only rankings for keywords nobody searches, generic blog posts with no connection to your products, no access to your own Search Console and analytics data, and long lock-in contracts with no reporting on enquiries.",
+          "Cheap SEO is rarely cheap in the end. Low-quality links and thin content can take months to undo, and the time lost is time your competitors spend building real rankings."
+        ]
+      },
+      {
+        "heading": "How we price industrial SEO",
+        "body": [
+          "We price each engagement after a free 30-minute audit, because the five factors above vary so much between manufacturers. In the audit we look at your products, competitors, website and current enquiry sources, and then give you a written proposal with a clear monthly scope and fee, what is included, and what results to measure.",
+          "If SEO is not the right investment for you yet, for example because your website needs rebuilding first or your category has little search demand, we will tell you that instead."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much does SEO cost for a manufacturing company in India?",
+        "a": "It depends on your product range, competition, website condition, target markets and content needs. The best way to compare quotes is by scope: what research, content, technical work and reporting is included each month."
+      },
+      {
+        "q": "Why do SEO prices vary so much?",
+        "a": "Because the work varies. Cheap packages often mean automated reports, low-quality links and generic content. Industrial SEO that brings enquiries requires technical research and writing about your actual products, which takes skilled time."
+      },
+      {
+        "q": "Is there a minimum contract?",
+        "a": "SEO builds over months, so short engagements rarely show what it can do. We agree the engagement length and terms in the written proposal after the audit, so you know exactly what you are committing to."
+      },
+      {
+        "q": "Can I start with a small budget?",
+        "a": "Yes. Starting with your highest-value products and the searches closest to a purchase is often the best use of a smaller budget. We can prioritise in the free audit."
+      },
+      {
+        "q": "How do I get a price for my business?",
+        "a": "Book a free 30-minute audit, or call or WhatsApp +91 62875 43232. You will get a written proposal with a clear scope and fee."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/tools/cost-per-enquiry-calculator/",
+      "/case-studies/iotaflow/",
+      "/free-audit/"
+    ]
+  },
+  "/services/export-marketing/": {
+    "title": "Export Marketing for Indian Manufacturers | Errorr",
+    "description": "Win enquiries from foreign buyers with export-focused SEO, country-targeted Google Ads and LinkedIn outreach, built for Indian manufacturers.",
+    "intro": "Export marketing for manufacturers means getting your products in front of buyers in other countries, and giving them enough confidence to contact an Indian supplier they have never met. Marketplaces and trade fairs are part of that, but more and more foreign buyers start with a Google search and judge suppliers by their websites. This page explains how we help Indian manufacturers win export enquiries, and what it takes.",
+    "sections": [
+      {
+        "heading": "How foreign buyers find and judge suppliers",
+        "body": [
+          "A purchase manager in Europe, the United States or the Middle East looking for a new supplier usually searches for the product with its specification or standard, checks regional supplier directories, asks their network, and looks at marketplaces. Whichever route they take, they almost always end up on the supplier's website before getting in touch.",
+          "What they look for there is different from what a domestic buyer needs. They want to see that you understand their standards and terminology, that you have the certifications their industry requires, that you can handle export documentation and shipping, and that there is a real, capable company behind the website. A site that only says \"leading manufacturer and exporter\" gives them no reason to take the risk."
+        ]
+      },
+      {
+        "heading": "Export SEO: ranking where your buyers search",
+        "body": [
+          "Export SEO starts with research by country. Buyers in different markets use different terms, units and standards for the same product, so we research the searches and questions used in each target market. From that research, we build or improve product pages and content written for those buyers, with the specifications, standards, certifications and application details they look for.",
+          "We use the same question-led method that has produced more than 300 enquiries for a flow meter manufacturer over two years of SEO: mine Search Console data with custom regex filters to find the questions buyers ask, answer them in depth, and keep datasheets and proof next to the answer. For export markets, we also make sure the website is technically set up to rank in the right countries."
+        ]
+      },
+      {
+        "heading": "Country-targeted Google Ads",
+        "body": [
+          "SEO takes time, and export markets are often worth testing before committing to them. Google Ads lets you appear for high-intent searches in chosen countries from the first week, with a budget you control. It is also a quick way to learn which markets respond to your products, which then shapes where SEO effort goes."
+        ]
+      },
+      {
+        "heading": "LinkedIn outreach to importers, distributors and OEMs",
+        "body": [
+          "When you know the kind of company you want to supply abroad, such as importers in a specific sector, distributors or manufacturers that use your components, LinkedIn lets you reach their purchasing and engineering teams directly. We combine targeted outreach with content that answers the questions those buyers have about sourcing from India."
+        ]
+      },
+      {
+        "heading": "Building trust with foreign buyers",
+        "body": [
+          "Trust is the biggest barrier in export sales. We help you show it clearly on your website: certifications and quality processes, factory and capacity information, the countries you already export to, packaging and shipping capabilities, and clear contact details with fast response times. These details often decide whether a foreign buyer sends an RFQ or moves on to the next supplier."
+        ]
+      },
+      {
+        "heading": "Common mistakes in export marketing",
+        "body": [
+          "The most common mistake is translating a domestic website word for word and expecting foreign buyers to respond. Buyers abroad search with different terms and expect different information, especially about standards, certifications, lead times and Incoterms. Another is targeting too many countries at once with too little budget, so no market gets enough attention to produce results.",
+          "A third is relying entirely on marketplaces, where the conversation starts with price. And finally, slow responses: foreign buyers in different time zones expect clear replies within a business day. Setting up enquiry routing to WhatsApp and email, with a simple reply template, often makes a noticeable difference."
+        ]
+      },
+      {
+        "heading": "Where marketplaces and directories fit",
+        "body": [
+          "Global marketplaces and regional directories can be useful, particularly for testing demand. But on marketplaces you compete side by side with many suppliers on price. Your own website, ranking in the countries you target, is an asset you control. We usually recommend using directories selectively, linking back to a strong website, rather than relying on them."
+        ]
+      },
+      {
+        "heading": "What results to measure",
+        "body": [
+          "We measure export marketing by enquiries and their quality, broken down by country: how many enquiries came from each market, how many were from genuine businesses with real requirements, how many led to samples or quotations, and which pages and searches produced them. Rankings and traffic by country are tracked too, as early signs of progress, but they are not the goal in themselves."
+        ]
+      },
+      {
+        "heading": "How an export marketing engagement runs",
+        "body": [
+          "We start with a free audit of your website, products and current export enquiries, and agree on one to three priority markets. Then we research buyer searches in those markets, improve your product pages and content, set up tracking, and run Google Ads where speed matters. A project manager runs the work, our developer handles technical changes, and you get monthly reporting on enquiries by country.",
+          "Strategy is led by our founder, Akshat Raj, and you always speak directly to the people doing the work."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can Indian manufacturers get export enquiries online?",
+        "a": "By building a website that ranks on Google in target countries for the products and standards buyers search for, supported by country-targeted Google Ads, LinkedIn outreach to named companies, and selective use of regional directories."
+      },
+      {
+        "q": "Which countries should we target first?",
+        "a": "Start where you already have some demand, certifications that apply, and logistics you can handle. Country-targeted Google Ads is a low-risk way to test interest before investing in SEO for a market."
+      },
+      {
+        "q": "Do we need a separate website for export markets?",
+        "a": "Usually not. Most manufacturers can serve export buyers from the same website with dedicated product information, certifications and market-specific pages. We assess this in the free audit."
+      },
+      {
+        "q": "Do foreign buyers trust Indian suppliers they find online?",
+        "a": "They will if your website gives them reasons to: clear specifications in their units, the certifications their industry requires, evidence of past exports, factory and capacity details, and prompt, professional replies. These trust signals often matter more than price in the first conversation."
+      },
+      {
+        "q": "How long does export SEO take?",
+        "a": "Like domestic SEO, it builds over months. Google Ads can bring enquiries from chosen countries much sooner, so we often run both together."
+      },
+      {
+        "q": "How do we get started?",
+        "a": "Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+      }
+    ],
+    "links": [
+      "/compare/alibaba-alternatives/",
+      "/services/industrial-seo/",
+      "/services/linkedin-abm/",
+      "/services/google-ads/"
+    ]
+  },
+  "/services/industrial-seo/for/cnc-machining/": {
+    "title": "SEO for CNC Machining Companies in India | Errorr",
+    "description": "SEO for CNC machine shops: rank for the parts, materials, tolerances and industries your buyers search, and turn RFQs into orders. Free audit.",
+    "intro": "SEO for CNC machining companies is not about ranking for \"CNC machining\". That search is dominated by directories, marketplaces and students. It is about appearing when an engineer or buyer searches for the specific kind of part, material, tolerance or industry you serve, and convincing them on the first visit that you can make it. This page explains how we approach SEO for CNC machine shops and precision component manufacturers.",
+    "sections": [
+      {
+        "heading": "What CNC buyers actually search for",
+        "body": [
+          "Buyers of machined components rarely search for a generic service. They search for what they need made: a type of part such as shafts, flanges, housings or precision turned components; a material such as aluminium, stainless steel, brass or engineering plastics; a process such as CNC turning, VMC or 5-axis machining; a quality requirement such as a tolerance or certification; an industry such as automotive, aerospace, oil and gas or medical; and often a location, because many buyers prefer suppliers within reach of their plant.",
+          "Each of those combinations is a search with real buying intent. A machine shop whose website covers them clearly can appear for hundreds of specific searches, rather than competing for one generic term it will never win."
+        ]
+      },
+      {
+        "heading": "Why most CNC websites do not get enquiries",
+        "body": [
+          "The typical machine shop website has a home page, a list of machines, a short \"about us\" and a contact form. It does not say which parts the shop makes best, which materials it works with, what tolerances it can hold, which industries it serves, or what its capacity is. Buyers cannot tell whether the shop can make their part, so they move on to a supplier who shows them.",
+          "Machine lists matter, but buyers care more about outcomes: what you have made, to what standard, and for whom. Industrial SEO for CNC companies turns that knowledge, which already exists inside your team, into pages that rank and convince."
+        ]
+      },
+      {
+        "heading": "The pages that win CNC enquiries",
+        "body": [
+          "Capability pages for each main process (turning, milling, VMC, 5-axis, grinding), describing part sizes, tolerances, materials and typical applications. Material pages explaining what you machine in aluminium, stainless steel, brass, titanium or plastics, and what buyers should know about each. Industry pages for the sectors you serve, with the standards and documentation those buyers expect. Part-type pages for the components you make most often, with photos and drawings where clients permit. And a clear RFQ page that tells buyers exactly what to send: drawings, quantities, material and timelines.",
+          "Each page answers the questions a buyer has at that stage, and each one leads to a quotation request."
+        ]
+      },
+      {
+        "heading": "Our method: start from the questions buyers already ask",
+        "body": [
+          "If your website already gets some traffic, Google Search Console holds a record of what buyers search before they find you. We use custom regular-expression filters to pull out every question and specification-style search related to your work: which materials, what tolerances, which part types, which processes. That list shapes which pages we build first and what they say.",
+          "This is the same approach that produced more than 300 enquiries, with an average order value above ₹2 lakh, for a flow meter manufacturer over two years of SEO. The products are different; the buyer behaviour is very similar. Technical buyers search specifically, and they reward suppliers who answer specifically."
+        ]
+      },
+      {
+        "heading": "Local and industrial-cluster SEO",
+        "body": [
+          "Many CNC buyers prefer suppliers close to their plants, which makes location an important part of SEO for machine shops in industrial clusters such as Pune, Chennai, Bengaluru, Coimbatore, Rajkot or the NCR. We make sure your website, Google Business Profile and local pages show clearly where you are and which areas you serve, so you appear for buyers searching nearby."
+        ]
+      },
+      {
+        "heading": "Proof that convinces engineers",
+        "body": [
+          "Engineers trust evidence: photos of parts you have produced (with client permission), quality certifications, inspection equipment and processes, machine capacity, industries served and lead times. We help you present this clearly, because it is often what decides whether a buyer sends a drawing to you or to the next supplier in the search results."
+        ]
+      },
+      {
+        "heading": "Turning website visitors into RFQs",
+        "body": [
+          "Ranking is only half the job. Once a buyer lands on your website, the path to a quotation request has to be obvious. That means a clear RFQ button on every capability page, a form that accepts drawings in common formats (PDF, STEP, DXF), fields for material, quantity and required delivery date, and a promise of when they will hear back.",
+          "We also set up tracking for every form submission, phone call and WhatsApp click, so you can see which pages and searches bring RFQs, and which parts and industries are worth expanding."
+        ]
+      },
+      {
+        "heading": "SEO alongside IndiaMART and Google Ads",
+        "body": [
+          "Many CNC companies already get some enquiries from IndiaMART, where requirements are often shared with several suppliers and buyers compare on price. SEO builds a channel where buyers come to you directly. Google Ads, targeted at high-intent searches near your location, can bring enquiries in the meantime. Tracking all three lets you compare their real cost per order and shift budget accordingly."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In a free 30-minute audit, we look at your website, the searches you already appear for, and the parts and industries you most want to win, then show you which pages would make the biggest difference first. Call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can a CNC machining company get more enquiries online?",
+        "a": "By building pages for the specific parts, materials, processes, tolerances and industries you serve, so you appear for the detailed searches buyers make, with clear proof of capability and an easy way to send drawings for a quote."
+      },
+      {
+        "q": "Should a CNC company advertise on Google Ads?",
+        "a": "Often, yes, for high-intent searches such as specific machining services near your location. Ads bring enquiries quickly while SEO builds longer-term rankings."
+      },
+      {
+        "q": "Is IndiaMART enough for a CNC machine shop?",
+        "a": "It can bring enquiries, but they are often shared with many suppliers and price-driven. A website that ranks for your specific capabilities brings buyers directly to you, without competitors on the same page."
+      },
+      {
+        "q": "Do we need photos of parts we have made?",
+        "a": "They help a lot, because engineers want evidence. Use photos where clients permit, or show generic parts, processes and inspection equipment instead."
+      },
+      {
+        "q": "How long does SEO take for a machine shop?",
+        "a": "SEO builds over months. Capability and material pages for specific searches often start appearing first, followed by clicks and RFQs as more pages rank. Running Google Ads for high-intent local searches helps bring enquiries while SEO builds."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/compare/indiamart-alternatives/",
+      "/services/google-ads/",
+      "/pricing/service/industrial-seo/"
+    ]
+  },
+  "/tools/cost-per-enquiry-calculator/": {
+    "title": "Free Cost Per Enquiry Calculator | Errorr",
+    "description": "Free B2B cost per lead calculator: enter spend and enquiries for IndiaMART, Google Ads and SEO, and see your cost per enquiry and per order. No signup.",
+    "intro": "Find out what each enquiry really costs you, channel by channel. Enter what you spend each month and how many enquiries you receive from IndiaMART, Google Ads, SEO and other sources, and the calculator shows your cost per enquiry, cost per order and return on spend. It uses only your own numbers: no signup and no assumptions built in.",
+    "sections": [
+      {
+        "heading": "How the calculation works",
+        "body": [
+          "Cost per enquiry is your monthly spend on a channel divided by the enquiries it brings that month. Cost per order divides the same spend by the number of orders those enquiries become, using your enquiry-to-order rate. Return on spend compares the value of those orders, based on your average order value, with what you spent.",
+          "For spend, include everything a channel really costs: subscriptions and lead credits for marketplaces, ad spend and management fees for Google Ads, agency or content costs for SEO, and the staff time spent handling enquiries from each source."
+        ]
+      },
+      {
+        "heading": "A worked example",
+        "body": [
+          "Suppose a manufacturer spends ₹25,000 a month on a marketplace and receives 100 enquiries, and spends ₹40,000 a month on Google Ads and receives 20 enquiries. The marketplace looks cheaper per enquiry at ₹250 against ₹2,000. But if marketplace enquiries convert to orders at 2% and Google Ads enquiries at 15%, the cost per order is ₹12,500 for the marketplace and about ₹13,300 for Google Ads, almost the same. And if the Google Ads orders are larger, they may be the better investment.",
+          "This is why cost per enquiry alone can mislead. Always look at cost per order, and if you can, use a different enquiry-to-order rate for each channel by running the calculation separately."
+        ]
+      },
+      {
+        "heading": "Where the numbers come from",
+        "body": [
+          "For spend, check your marketplace invoices, Google Ads billing and any agency invoices for the month. Estimate staff time honestly: if one person spends half their day filtering and replying to marketplace enquiries, that is half a salary allocated to that channel.",
+          "For enquiries, count only genuine requests, not duplicates or obvious spam, from each source. If you do not track the source of enquiries today, start by asking every new enquiry how they found you and noting it in a simple shared sheet. For your enquiry-to-order rate, look back over the last six to twelve months: of the enquiries you received, roughly what share became orders?"
+        ]
+      },
+      {
+        "heading": "What the result means for your business",
+        "body": [
+          "If one channel has a much lower cost per order than the others, it probably deserves more budget, provided it can scale. If a channel brings many enquiries but few orders, the problem may be lead quality, or how quickly and well those enquiries are answered. And if you cannot fill in the numbers at all, that is the most important finding: you need enquiry tracking before you can make good budget decisions."
+        ]
+      },
+      {
+        "heading": "Common mistakes when comparing lead sources",
+        "body": [
+          "Comparing channels on enquiry volume alone is the most common mistake. Others include leaving out staff time, comparing a channel's first month with another channel's best month, and judging SEO before it has had time to build, since its cost per enquiry usually falls over time as more pages rank.",
+          "Another mistake is ignoring order size. If one channel brings fewer but larger orders, it may be the most valuable even with a higher cost per order. When you can, compare the gross profit each channel brings with what it costs."
+        ]
+      },
+      {
+        "heading": "Tracking enquiries so the calculator stays accurate",
+        "body": [
+          "The calculator is only as good as the numbers you put in. The simplest reliable setup is a shared sheet where every enquiry is logged with its date, source, product, and what happened next: quoted, won or lost. Website forms, calls and WhatsApp clicks can be tracked automatically with analytics, so you know which enquiries came from search and which from ads. With a few months of this data, you can run the calculator with confidence and make budget decisions on evidence rather than impressions."
+        ]
+      },
+      {
+        "heading": "What to do with this number",
+        "body": [
+          "Compare your cost per order with the gross profit on a typical order. If a channel costs more per order than the profit it brings, it is losing money, however many enquiries it produces. Then look for the channel with the best cost per order and room to grow: for many manufacturers, that turns out to be their own website through SEO, which keeps producing enquiries without paying per click or per lead.",
+          "For example, one of our clients, a flow meter manufacturer, has received more than 300 enquiries through their own website over two years of SEO, with an average order value above ₹2 lakh."
+        ]
+      },
+      {
+        "heading": "Get a human review of your numbers",
+        "body": [
+          "If you would like a second opinion, send us your numbers through the form on this page. In a free 30-minute call, we will tell you which channel to grow, which to cut, and what would need to change for your website to become your cheapest source of enquiries."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a good cost per lead for B2B manufacturers?",
+        "a": "It depends on your order value and margins. A high cost per enquiry can be fine if orders are large, and a low one can lose money if few enquiries become orders. Compare cost per order with the profit per order."
+      },
+      {
+        "q": "What should I include as cost for SEO?",
+        "a": "Include agency or freelancer fees, content and development costs, and internal time spent on the website. SEO's cost per enquiry usually falls over time as more pages rank, so compare it over several months rather than one."
+      },
+      {
+        "q": "What enquiry-to-order rate should I use?",
+        "a": "Use your own history: of the enquiries you received over the last six to twelve months, what share became orders? If rates differ a lot between channels, run the calculator once per channel with its own rate for a fairer comparison."
+      },
+      {
+        "q": "How do I calculate cost per enquiry?",
+        "a": "Divide what you spend on a channel in a month, including subscriptions, ad spend, fees and staff time, by the number of enquiries it brought that month."
+      },
+      {
+        "q": "Why is cost per order more important than cost per lead?",
+        "a": "Because enquiries vary in quality. A channel with cheap enquiries that rarely become orders can cost more per order than a channel with expensive but serious enquiries."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. The calculator runs in your browser and does not store or send the numbers you enter."
+      }
+    ],
+    "links": [
+      "/compare/indiamart-is-worth-it/",
+      "/services/b2b-lead-generation/",
+      "/services/industrial-seo/"
     ]
   }
 }

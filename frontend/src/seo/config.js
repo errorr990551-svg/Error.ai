@@ -30,6 +30,32 @@ export const STATIC_PAGES = {
     title: DEFAULT_TITLE,
     description: DEFAULT_DESCRIPTION,
     schemaTypes: ['Organization', 'WebSite'],
+    faqs: [
+      {
+        q: 'What does an industrial SEO agency do?',
+        a: 'An industrial SEO agency gets a manufacturer\'s products in front of engineers, purchase managers and distributors when they search on Google. That means product pages buyers can decide from, content that answers their technical questions, a fast and crawlable website, and tracking that ties enquiries back to the searches that produced them.',
+      },
+      {
+        q: 'Do you only work with manufacturers?',
+        a: 'Most of our clients are manufacturers and exporters who need enquiries across India and abroad, and our process is built around how industrial buyers search. We also work with startups, law firms and service businesses on SEO, Google Ads and websites.',
+      },
+      {
+        q: 'How long before SEO brings enquiries?',
+        a: 'SEO builds over months, not weeks. Impressions and rankings usually move first, then clicks, then enquiries. Our flow meter client\'s 300+ enquiries came from two years of consistent work. If you need enquiries straight away, we run Google Ads alongside SEO.',
+      },
+      {
+        q: 'Should I stop using IndiaMART if I invest in SEO?',
+        a: 'Not on day one. Marketplaces can bring enquiries quickly, while SEO takes time to build. Most manufacturers keep their marketplace listing while their own website starts producing enquiries, then decide based on cost per enquiry and lead quality from each channel.',
+      },
+      {
+        q: 'What makes Errorr different from a general digital marketing agency?',
+        a: 'We build around how industrial buyers search and decide: specific products, specifications and applications, not broad keywords. We mine your own Search Console data for the questions buyers ask, answer them in depth with datasheets alongside, and report on enquiries rather than traffic. You work directly with a six-person team led by founder Akshat Raj.',
+      },
+      {
+        q: 'How do I get started?',
+        a: 'Book a free 30-minute audit. We review your website, your Google Search Console data and your current enquiry sources, then show you where buyers are being lost and what the first six months of work would look like. You can also call or WhatsApp us on +91 62875 43232.',
+      },
+    ],
   },
   '/about/': {
     title: 'About Errorr | Industrial Digital Marketing Team',
