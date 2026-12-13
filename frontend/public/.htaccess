@@ -1,0 +1,17 @@
+# Hostinger (LiteSpeed/Apache) config for the prerendered site in dist/.
+# Every page is a real file (e.g. /about/index.html), so no catch-all
+# "rewrite everything to index.html" rule: unknown URLs must return a real 404.
+Options -MultiViews -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+
+# www -> non-www (canonical host)
+RewriteCond %{HTTP_HOST} ^www\.errorr\.in$ [NC]
+RewriteRule ^ https://errorr.in%{REQUEST_URI} [L,R=301]
+
+# /about -> /about/ (canonical URLs end with a slash)
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_URI} !/$
+RewriteRule ^(.*)$ /$1/ [L,R=301]
