@@ -164,7 +164,7 @@ const PrivacyPolicy = () => {
               title="Voluntary Information"
               items={[
                 "Provided directly by you via audit forms, contact links, or during strategy calls.",
-                "Includes: Full Name, Business Email Address (errorr990551@gmail.com context), Company Name, Website URL, and Designation.",
+                "Includes: Full Name, Business Email Address, Company Name, Website URL, and Designation.",
                 "Used solely to evaluate current marketing setups and contact you for audits."
               ]}
             />
@@ -329,7 +329,7 @@ const PrivacyPolicy = () => {
             </div>
             <div className="pt-6 border-t border-gray-100 flex items-center gap-4">
               <Mail size={18} className="text-[#FF4D00]" />
-              <span className="text-brand-dark font-bold text-sm">errorr990551@gmail.com</span>
+              <a href="mailto:info@errorr.in" className="text-brand-dark font-bold text-sm">info@errorr.in</a>
             </div>
           </div>
         </div>

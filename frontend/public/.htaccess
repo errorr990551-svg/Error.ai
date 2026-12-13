@@ -7,6 +7,9 @@ ErrorDocument 404 /404.html
 
 RewriteEngine On
 
+# Duplicate URLs -> the real page
+RewriteRule ^contact/?$ /free-audit/ [L,R=301]
+
 # www -> non-www (canonical host)
 RewriteCond %{HTTP_HOST} ^www\.errorr\.in$ [NC]
 RewriteRule ^ https://errorr.in%{REQUEST_URI} [L,R=301]

@@ -16,7 +16,7 @@ export const trackFormSubmit = (formName, extraData = {}) => {
   });
 };
 
-export const trackCallClick = (phoneNumber = '+91-9876543210') => {
+export const trackCallClick = (phoneNumber = '+91-6287543232') => {
   trackEvent('call_click', {
     phone_number: phoneNumber,
     page_location: typeof window !== 'undefined' ? window.location.href : ''

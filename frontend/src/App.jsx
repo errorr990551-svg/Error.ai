@@ -1,9 +1,11 @@
-import { useLocation } from 'react-router-dom';
+import { Navigate, useLocation } from 'react-router-dom';
 import { useEffect, useMemo } from 'react';
 import Navbar from "./components/common/Navbar";
 import Footer from "./components/common/Footer";
 import AuditPopup from "./components/common/AuditPopup";
 import SEOHead from "./components/seo/SEOHead";
+import WhatsAppButton from "./components/common/WhatsAppButton";
+import { REDIRECTS } from "./seo/config";
 import { resolveRoute } from "./seo/meta";
 
 // Static Pages
@@ -39,6 +41,7 @@ const ScrollToTop = () => {
 };
 
 const RouteView = ({ route }) => {
+  if (REDIRECTS[route.path]) return <Navigate to={REDIRECTS[route.path]} replace />;
   switch (route.kind) {
     case 'static': {
       const Page = STATIC_COMPONENTS[route.path];
@@ -69,6 +72,7 @@ const App = () => {
         <RouteView key={route.path} route={route} />
       </main>
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 };

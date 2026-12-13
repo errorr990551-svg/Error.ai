@@ -9,7 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const serverEntry = path.join(root, 'dist-server', 'entry-server.js');
 
-const { render, resolveRoute, renderHeadHtml, STATIC_PAGES, SITE_URL, pageMasterIndex } = await import(
+const { render, resolveRoute, renderHeadHtml, STATIC_PAGES, SITE_URL, REDIRECTS, pageMasterIndex } = await import(
   pathToFileURL(serverEntry).href
 );
 
@@ -39,7 +39,7 @@ const write = (rel, html) => {
   fs.writeFileSync(file, html);
 };
 
-const paths = [...new Set([...Object.keys(STATIC_PAGES), ...Object.keys(pageMasterIndex)])];
+const paths = [...new Set([...Object.keys(STATIC_PAGES), ...Object.keys(pageMasterIndex)])].filter((p) => !REDIRECTS[p]);
 const indexable = [];
 
 for (const url of paths) {

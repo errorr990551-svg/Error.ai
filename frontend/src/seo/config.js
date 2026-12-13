@@ -24,6 +24,10 @@ export const BUSINESS = {
   sameAs: [],
 };
 
+// Old or duplicate URLs that point at a real page. Mirrored as 301s in public/.htaccess;
+// the prerender skips them so the server redirect applies.
+export const REDIRECTS = { '/contact/': '/free-audit/' };
+
 // Pages with hand-built React components. These are real, written pages and are indexable.
 export const STATIC_PAGES = {
   '/': {
@@ -74,9 +78,9 @@ export const STATIC_PAGES = {
     ogType: 'article',
   },
   '/free-audit/': {
-    title: 'Book a Free Marketing Audit | Errorr',
+    title: 'Contact Errorr | Book a Free Marketing Audit',
     description:
-      'Tell us about your business and get a free audit of your website, search visibility and lead flow, with clear next steps and no obligation.',
+      'Call or WhatsApp +91 62875 43232, email info@errorr.in, or book a free 30-minute audit of your website, search visibility and enquiry flow.',
   },
   '/privacy-policy/': {
     title: 'Privacy Policy | Errorr',

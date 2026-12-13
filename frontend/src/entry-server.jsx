@@ -5,7 +5,7 @@ import { StaticRouter } from 'react-router-dom'
 import App from './App.jsx'
 
 export { resolveRoute, renderHeadHtml } from './seo/meta.js'
-export { STATIC_PAGES, SITE_URL } from './seo/config.js'
+export { STATIC_PAGES, SITE_URL, REDIRECTS } from './seo/config.js'
 export { default as pageMasterIndex } from './data/pageMasterIndex.json'
 
 export function render(url) {
