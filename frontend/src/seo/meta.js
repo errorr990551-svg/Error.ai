@@ -114,7 +114,7 @@ const buildSchemas = ({ path, title, description, types, pageData, content }) =>
       name: pageData.H1 || title,
       description,
       url: absoluteUrl(path),
-      areaServed: 'IN',
+      areaServed: pageData['Area Served'] ? { '@type': 'City', name: pageData['Area Served'] } : 'IN',
       provider: { '@type': 'Organization', name: BRAND, url: `${SITE_URL}/` },
     });
   }

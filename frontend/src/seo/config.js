@@ -26,7 +26,10 @@ export const BUSINESS = {
 
 // Old or duplicate URLs that point at a real page. Mirrored as 301s in public/.htaccess;
 // the prerender skips them so the server redirect applies.
-export const REDIRECTS = { '/contact/': '/free-audit/' };
+export const REDIRECTS = {
+  '/contact/': '/free-audit/',
+  '/digital-marketing-agencies-in-ranchi/': '/digital-marketing/ranchi/',
+};
 
 // Pages with hand-built React components. These are real, written pages and are indexable.
 export const STATIC_PAGES = {

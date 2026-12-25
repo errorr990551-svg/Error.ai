@@ -9,6 +9,7 @@ RewriteEngine On
 
 # Duplicate URLs -> the real page
 RewriteRule ^contact/?$ /free-audit/ [L,R=301]
+RewriteRule ^digital-marketing-agencies-in-ranchi/?$ /digital-marketing/ranchi/ [L,R=301]
 
 # www -> non-www (canonical host)
 RewriteCond %{HTTP_HOST} ^www\.errorr\.in$ [NC]
