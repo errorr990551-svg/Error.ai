@@ -194,7 +194,10 @@
       "/services/linkedin-abm/",
       "/compare/indiamart-is-worth-it/",
       "/tools/cost-per-enquiry-calculator/",
-      "/case-studies/iotaflow/"
+      "/case-studies/iotaflow/",
+      "/services/b2b-lead-generation/for/cables-and-wires/",
+      "/services/b2b-lead-generation/for/wire-harness/",
+      "/services/b2b-lead-generation/for/jigs-and-fixtures/"
     ]
   },
   "/compare/indiamart-alternatives/": {
@@ -842,6 +845,308 @@
       "/compare/indiamart-is-worth-it/",
       "/services/b2b-lead-generation/",
       "/services/industrial-seo/"
+    ]
+  },
+  "/services/b2b-lead-generation/for/cables-and-wires/": {
+    "title": "B2B Leads for Cable & Wire Manufacturers | Errorr",
+    "description": "Get enquiries from EPC contractors, panel builders, OEMs and dealers who search for your cable sizes, standards and grades. Book a free 30-min audit.",
+    "intro": "Cable buyers rarely search for a \"cable company\". They search for a specification: \"4 core 25 sq mm aluminium armoured cable\", \"FRLS house wire\", \"solar DC cable 4 sq mm\" or \"11 kV XLPE cable manufacturer\". B2B lead generation for cable and wire manufacturers means appearing for those specification searches when EPC contractors, electrical contractors, panel builders, OEMs, solar installers and dealers are looking, and then turning those visits into RFQs, dealer enquiries and vendor registrations. This page explains how we approach it, what we build, and what we can and cannot prove today.",
+    "sections": [
+      {
+        "heading": "Who buys cables and wires, and how each buyer looks for a supplier",
+        "body": [
+          "Cable and wire manufacturers sell to very different buyers, and each one looks for a supplier in a different way. EPC and electrical contractors buy against a project bill of quantities, usually specified by a consultant, and they need the right size, number of cores, conductor, insulation, armour and voltage grade from a make that is on the approved list. Panel builders and machine OEMs buy control, flexible and instrumentation cables again and again. Solar EPC companies need DC cables built to a specific standard. Builders and contractors buy house wire by the coil. Dealers and distributors are looking for a brand to stock. Utilities, PSUs and large industrial plants buy through tenders and vendor registrations.",
+          "A single \"Products\" page cannot serve all of them. A contractor wants the specification and a datasheet. A distributor wants to know about territory, margins and brand support. A procurement manager wants approvals and test reports before adding you to a shortlist. Lead generation for this industry starts by deciding which of these buyers you want more of, and building the pages, campaigns and follow-up around them."
+        ]
+      },
+      {
+        "heading": "How cable buyers actually search",
+        "body": [
+          "Most cable searches are built from the specification. Buyers combine the number of cores, the cross-section in square millimetres, the conductor (copper or aluminium), the insulation (PVC, XLPE or rubber), armoured or unarmoured, and the voltage grade: \"3.5 core 95 sq mm aluminium armoured cable\", \"multicore control cable 1.5 sq mm\", \"instrumentation cable with individual pair shielding\". Others search by standard. IS 694 covers PVC-insulated house wires and flexible cables up to 450/750 V, IS 1554 covers heavy-duty PVC power cables up to 1,100 V, IS 7098 covers XLPE cables, IS 14255 covers aerial bunched cables, and EN 50618 and IEC 62930 cover solar photovoltaic cables such as the H1Z2Z2-K type. Many add a property: FR, FRLS, LSZH or zero-halogen, UV-resistant, oil-resistant or submersible.",
+          "Then there are commercial searches: \"price per metre\", \"price list\", \"manufacturer in\" a city, \"dealership\" and \"distributorship\". Each specific search is small, but there are thousands of combinations, and the people typing them are close to buying. We do not quote search volumes we have not checked. In the audit, we pull real numbers for your own product range from keyword tools and from your Search Console data, and rank them by how likely they are to turn into orders."
+        ]
+      },
+      {
+        "heading": "The technical detail that makes a page credible to engineers",
+        "body": [
+          "Engineers can tell when a page was written by someone who knows cables. One example: single-core cables used in AC circuits are armoured with aluminium wire rather than steel, because a magnetic armour around a single conductor carrying alternating current heats up from induced currents and reduces the cable's rating. Multicore cables can use galvanised steel round-wire or strip armour. A page that explains which armour you supply for which application, and why, reads like it came from a manufacturer, because the knowledge did.",
+          "The same applies to conductor classes (stranded class 2 compared with flexible class 5 under IEC 60228), current ratings and the derating factors for grouping and ambient temperature, and the difference between FRLS cables, which are commonly specified for buildings, and LSZH cables, which are specified where toxic smoke is a concern, such as metro systems, hospitals and data centres. We interview your technical and quality team and turn that knowledge into pages, so the content is accurate and specific to what you make."
+        ]
+      },
+      {
+        "heading": "The pages we build for a cable and wire manufacturer",
+        "body": [
+          "Product family pages for each range you make: LT and HT power cables, control cables, instrumentation cables, flexible cables, house wires, solar cables, submersible cables and aerial bunched cables. Each page carries a construction table, the size range, the applicable standards, typical applications and a downloadable datasheet PDF, so a buyer can check your product against their specification without calling.",
+          "A standards and approvals page listing your BIS licences, the type test reports you hold (for example from CPRI or ERDA), ISO certifications, and the consultants, PSUs and EPC companies whose approved-make lists include you. Procurement teams look for this before they shortlist a supplier, and it is often missing from cable websites.",
+          "Specification pages for your highest-value sizes, application pages (solar plants, commercial buildings, industrial plants, infrastructure), a dealer and distributor page with a separate enquiry form, and a request-for-quote form that accepts a BOQ upload. Each form is tagged so you can see which page produced which enquiry."
+        ]
+      },
+      {
+        "heading": "Pricing pages when copper and aluminium prices change every week",
+        "body": [
+          "Cable prices follow copper and aluminium prices, so many manufacturers do not publish a price list, or publish a PDF that is out of date within a month. Buyers still search for prices. A better answer is a dated \"price on request\" page that explains what drives the price (metal content, insulation, armour, drum length, quantity and delivery location), shows how to request a current quotation, and states how quickly you reply. That page can rank for price searches and turn them into quotations, without publishing numbers that are wrong a week later."
+        ]
+      },
+      {
+        "heading": "Google Ads, LinkedIn and marketplaces",
+        "body": [
+          "SEO takes months to build, so we often run Google Ads alongside it for high-intent searches: specification plus manufacturer, and manufacturer plus your target cities. Careful negative keywords keep out retail buyers looking for a single coil if you only sell in drum lengths, as well as job seekers and students. For named targets, such as EPC contractors, consultants and panel builders, we use LinkedIn account-based marketing, because approved-make lists are decided by engineering teams and consultants long before an order is placed.",
+          "Marketplaces such as IndiaMART can bring volume, but buyer requirements are often shared with several suppliers and compared on price. We are not against them; we track every enquiry from every channel, including forms, calls and WhatsApp clicks, so you can see what each channel really costs per enquiry and per order, and move budget to the ones that produce business."
+        ]
+      },
+      {
+        "heading": "Our proof, stated honestly",
+        "body": [
+          "We have not yet published a case study from a cable or wire manufacturer, and we would rather say so than invent one. Our published case study is Iotaflow, a flow meter manufacturer. We have run their SEO for two years using a question-led method: we mine their Google Search Console data with custom regular-expression filters to find every question buyers ask about their products, then answer those questions in depth on product pages and guides, backed by product PDFs and datasheets. Over those two years their website has generated more than 300 enquiries with an average order value above ₹2 lakh, and it now earns around 70,000 Google impressions and 4,000 to 5,000 clicks a year.",
+          "Cable buyers ask equally specific questions about sizes, standards, ratings and approvals, which is why we use the same method for cable manufacturers: find the questions in real search data, answer them better than anyone else, and make it easy to request a quotation."
+        ]
+      },
+      {
+        "heading": "What the first 90 days look like",
+        "body": [
+          "Month one: audit of your website and search data, enquiry tracking set up across forms, calls and WhatsApp, a keyword map by product family and buyer type, and fixes for technical problems that stop pages from ranking. Month two: new or rewritten product family pages with datasheets, the standards and approvals page, and the quotation form with BOQ upload, plus a tightly focused Google Ads campaign if it suits your goals. Month three: specification and application pages, the dealer page, and the first report showing impressions, enquiries by channel, and what to scale next.",
+          "The cost depends on your product range, the channels involved and how much content needs writing. After the free audit we send a scoped proposal with fixed deliverables, so you know exactly what you are paying for."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In a free 30-minute audit we review your website, the searches you already appear for, and the products and buyers you most want to win, then show you which pages and campaigns would make the biggest difference first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can a cable and wire manufacturer get more B2B enquiries online?",
+        "a": "Build pages around the specifications buyers search for (cores, size, conductor, insulation, armour, voltage grade and standard), add datasheets and your approvals, make it easy to send a BOQ for a quotation, and track which pages and campaigns produce enquiries."
+      },
+      {
+        "q": "Should we publish a cable price list on our website?",
+        "a": "Usually not as fixed numbers, because prices follow copper and aluminium and go out of date quickly. A dated page that explains what drives cable prices and promises a quick current quotation captures price searches without publishing stale prices."
+      },
+      {
+        "q": "Do BIS licences and type test reports help with lead generation?",
+        "a": "Yes. Procurement teams and consultants check approvals before shortlisting a supplier, so a clear standards and approvals page helps buyers trust you and turns more visits into enquiries."
+      },
+      {
+        "q": "Can you help us find dealers and distributors?",
+        "a": "Yes. We build a dedicated dealer and distributor page with its own enquiry form, and support it with search and LinkedIn campaigns aimed at electrical traders in the regions where you want coverage."
+      },
+      {
+        "q": "Is IndiaMART enough for a cable company?",
+        "a": "It can bring enquiries, but they are often shared with several suppliers and driven by price. Your own website, ranking for your specifications, brings buyers directly to you. Tracking both shows which one actually produces orders."
+      },
+      {
+        "q": "How long does it take to see results?",
+        "a": "Google Ads can bring enquiries within weeks. SEO builds over months: specification and product pages usually start appearing first, followed by clicks and quotation requests as more pages rank."
+      }
+    ],
+    "links": [
+      "/services/b2b-lead-generation/",
+      "/services/industrial-seo/for/cables-and-wires/",
+      "/services/google-ads/for/cables-and-wires/",
+      "/services/b2b-lead-generation/for/wire-harness/",
+      "/compare/indiamart-is-worth-it/",
+      "/case-studies/iotaflow/"
+    ]
+  },
+  "/services/b2b-lead-generation/for/jigs-and-fixtures/": {
+    "title": "B2B Leads for Jigs & Fixtures Manufacturers | Errorr",
+    "description": "Win RFQs from automotive and industrial plants: get found for welding, machining and checking fixtures, prove your design capability, track every lead.",
+    "intro": "Jigs and fixtures are sold one project at a time. A process or tooling engineer at an OEM or Tier 1 plant needs a welding fixture for a new model, a hydraulic fixture for a VMC, or a checking fixture for a new part, and the deadline is tied to a production launch. B2B lead generation for a jigs and fixtures manufacturer means being on that engineer's shortlist when they go looking, through Google, through LinkedIn and through referrals, and making it easy for them to send a part drawing for a quotation.",
+    "sections": [
+      {
+        "heading": "Who buys jigs and fixtures, and what triggers a purchase",
+        "body": [
+          "The people who choose a fixture supplier are usually engineers: process and manufacturing engineers, tooling and new-product-development teams, and maintenance heads at automotive OEMs, Tier 1 and Tier 2 suppliers, and in white goods, electrical, aerospace and general engineering plants. The purchase department places the order, but engineering decides who gets to quote. Purchases are triggered by events: a new model or part, a capacity expansion, localising tooling that used to be imported, or automating a manual line.",
+          "Buyers are few and concentrated. Much of the demand sits in industrial clusters such as Pune and Chakan, Chennai, the NCR belt around Gurugram and Manesar, Aurangabad, Bengaluru and Hosur, and Sanand. That is why lead generation for fixture makers works best as a mix of search, which catches engineers who are actively looking, and account-based outreach, which keeps you in front of the plants you most want to work with."
+        ]
+      },
+      {
+        "heading": "What fixture buyers type into Google",
+        "body": [
+          "Buyers search by fixture type and application: \"welding fixture manufacturer\", \"BIW welding fixtures\", \"hydraulic fixture for VMC\", \"HMC fixture\", \"checking fixture manufacturer\", \"assembly fixture\", \"pneumatic clamping fixture\" and \"jig and fixture design services\", often with a city or cluster name added. Engineers also search design topics while they are working out a solution, such as locating principles, fixtures for thin-walled parts, or hydraulic compared with pneumatic clamping. Useful articles on those topics bring the right engineers to your website before they have even written an RFQ.",
+          "Search volumes for fixtures are small compared with consumer products, and that is fine. A handful of the right enquiries a month can fill your shop floor. We do not quote volumes we have not checked: in the audit we pull real numbers for the fixture types you build and the regions you serve, and rank them by commercial value rather than traffic."
+        ]
+      },
+      {
+        "heading": "Why generic fixture pages do not convince engineers",
+        "body": [
+          "Most fixture websites say something like \"we manufacture high-quality jigs and fixtures with precision and on-time delivery\". An engineer learns nothing from that. What they want to know is which fixture types you build, the largest part and fixture size you can handle, whether you design or build to print, which CAD software your designers use, your machining capacity for bases and locators, the materials and hardening used for wear parts, how you inspect (for example a CMM report against the design), which clamping you supply (hydraulic, pneumatic or manual toggle) and the lead time from design approval to buy-off.",
+          "A strong page also shows how you think. The 3-2-1 locating principle, for example, restrains a part's six degrees of freedom with six locators: three on the primary datum, two on the secondary and one on the tertiary, chosen to match the datums on the part drawing, with clamps pushing the part onto the locators rather than against them. Writing clearly about how you choose datums, sequence clamping against cutting or welding forces, mistake-proof loading, and handle quick changeover for part families is what separates a specialist from a job shop. We get that knowledge from your design team and turn it into pages."
+        ]
+      },
+      {
+        "heading": "What we build for a jigs and fixtures company",
+        "body": [
+          "Fixture type pages for welding, machining, checking and inspection, assembly fixtures and gauges, each with photographs, size ranges, the industries you serve and the information an engineer needs to decide whether to ask you for a quote.",
+          "Project pages, written with customer permission or anonymised: the part, the problem, the fixture concept, the result (for example cycle time, accuracy or rejection rate) and the timeline. For a fixture manufacturer these are the most persuasive pages you can have, because they show real problems solved rather than claims.",
+          "A capability page covering your design team, software, machines, inspection equipment and buy-off process, and a request-for-quote form that accepts STEP, IGES or PDF drawings along with the machine model, annual volume and target date. Every enquiry is tagged to the page and channel it came from."
+        ]
+      },
+      {
+        "heading": "Account-based outreach to the plants you want",
+        "body": [
+          "Because buyers are concentrated, we start with a list of target plants in and around your cluster and identify the tooling, process and NPD engineers there. On LinkedIn we keep you in front of them with short project stories, design tips and evidence of capability, followed by direct outreach when there is a reason to talk, such as a new model launch at their plant. Engineers who see you on LinkedIn will look you up on Google, so your website needs to back up what they have seen."
+        ]
+      },
+      {
+        "heading": "Google Ads without paying for students",
+        "body": [
+          "Google Ads can bring fixture enquiries quickly, but this category has a trap: jig and fixture design is taught in engineering colleges, so a lot of searches come from students and job seekers. We keep campaigns tight, built on fixture type plus manufacturer or supplier, limited to your target regions, and exclude terms such as \"course\", \"PDF\", \"notes\", \"projects\" and \"jobs\". That keeps your budget on engineers who have a requirement."
+        ]
+      },
+      {
+        "heading": "Our proof, stated honestly",
+        "body": [
+          "We have not yet published a case study from a jigs and fixtures manufacturer, and we would rather tell you that than invent results. Our published case study is Iotaflow, a flow meter manufacturer. We have run their SEO for two years using a question-led method: we mine their Google Search Console data with custom regular-expression filters to find every question buyers ask about their products, then answer those questions in depth on product pages and guides, backed by product PDFs and datasheets. Over those two years their website has generated more than 300 enquiries with an average order value above ₹2 lakh, and it now earns around 70,000 Google impressions and 4,000 to 5,000 clicks a year.",
+          "Fixture buyers are engineers with specific questions, which is exactly the kind of audience this method works for: find what they search, answer it with real technical depth, and make sending a drawing effortless."
+        ]
+      },
+      {
+        "heading": "Timeline and investment",
+        "body": [
+          "In the first month we audit your website and search data, set up tracking for forms, calls and WhatsApp clicks, and map keywords to fixture types and regions. In the second month we publish fixture type pages, the capability page and the drawing-upload quotation form, and start a focused Google Ads campaign if it fits. In the third month we add project pages and design articles, begin LinkedIn outreach to target plants, and report on enquiries by channel. The cost depends on scope; after the free audit we send a proposal with fixed deliverables."
+        ]
+      },
+      {
+        "heading": "Get a proposal",
+        "body": [
+          "In a free 30-minute audit we look at your website, the searches you already appear for and the plants you want to win, then show you where the first enquiries are most likely to come from. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do jigs and fixtures manufacturers find new customers?",
+        "a": "Mostly through engineers who search for a specific fixture type, see the company on LinkedIn, or hear about it from a colleague. A website with clear capability and project pages, plus targeted outreach to named plants, covers all three."
+      },
+      {
+        "q": "Do we need to name our customers on the website?",
+        "a": "No. Many fixture makers cannot name customers. Anonymised project pages that describe the part, the problem, the fixture and the result are just as useful to an engineer, as long as they are specific."
+      },
+      {
+        "q": "Is SEO worth it when so few people search for fixtures?",
+        "a": "Yes, if the pages target the right fixture types and regions. Search volumes are small, but the searches come from engineers with real projects, and a few good enquiries a month can be worth more than large amounts of general traffic."
+      },
+      {
+        "q": "Should a fixture manufacturer run Google Ads?",
+        "a": "Often, yes, with tight targeting on fixture type plus manufacturer or supplier in your regions, and negative keywords to exclude students and job seekers, who make up a large share of fixture-related searches."
+      },
+      {
+        "q": "How long does it take to get enquiries?",
+        "a": "Google Ads and LinkedIn outreach can start conversations within weeks. SEO builds over months, with fixture type pages and design articles usually appearing first."
+      }
+    ],
+    "links": [
+      "/services/b2b-lead-generation/",
+      "/services/industrial-seo/for/jigs-and-fixtures/",
+      "/services/linkedin-abm/",
+      "/services/google-ads/",
+      "/services/industrial-seo/for/cnc-machining/",
+      "/case-studies/iotaflow/"
+    ]
+  },
+  "/services/b2b-lead-generation/for/wire-harness/": {
+    "title": "B2B Leads for Wire Harness Manufacturers | Errorr",
+    "description": "Get RFQs from automotive, EV, appliance and industrial OEMs looking for wire harness and cable assembly suppliers. Show your quality. Free 30-min audit.",
+    "intro": "OEM buyers looking for a new wire harness supplier are usually doing one of three things: localising a harness they currently import, adding a second source for an existing part, or sourcing harnesses for a new programme such as an electric vehicle, an appliance model or a machine. They arrive with a drawing, a bill of materials and a long list of questions about quality, capacity and cost. B2B lead generation for wire harness manufacturers means being found during that search and answering those questions before the buyer has to ask.",
+    "sections": [
+      {
+        "heading": "Where wire harness demand comes from",
+        "body": [
+          "Harness demand comes from many industries, and each buys differently. Automotive (two-wheelers, three-wheelers, cars, commercial vehicles and tractors) buys in high volumes and expects suppliers to work to IATF 16949 and the PPAP process. Electric vehicles add battery-pack, charger and high-voltage harnesses. Appliance makers buy large volumes at tight prices, and exporters to North America often need UL-recognised wire. Industrial machinery, control panel, genset, medical, railway and defence buyers order lower volumes but care about flexibility, documentation and traceability.",
+          "Lead generation works best when you decide which of these markets you want more of. A two-wheeler OEM, a medical device company and an export buyer need different pages, different proof and different follow-up."
+        ]
+      },
+      {
+        "heading": "The buyer journey for a harness RFQ",
+        "body": [
+          "An engineer or buyer identifies the need, searches for suppliers (\"wire harness manufacturer in Pune\", \"EV wiring harness manufacturer India\", \"custom cable assembly manufacturer\"), and builds a shortlist of three to five companies from websites, LinkedIn and referrals. The shortlisted suppliers receive an RFQ with the drawing, BOM, connector and terminal part numbers, wire specifications and annual volumes. Then come samples, first-article or PPAP approval, often a supplier audit, and finally production schedules.",
+          "Your website has two jobs in that journey: get you onto the shortlist, and make it easy to send an RFQ. That means showing the applications you serve, your capacity, your quality system and testing, and offering a quotation form that accepts drawings and BOMs."
+        ]
+      },
+      {
+        "heading": "Search terms worth targeting",
+        "body": [
+          "Buyers search by application (\"automotive wiring harness manufacturer\", \"two-wheeler wiring harness\", \"EV battery harness\", \"appliance wiring harness\", \"control panel wiring harness\", \"genset wiring harness\"), by product type (\"custom cable assembly\", \"battery cable assembly\", \"prototype wire harness\", \"low-volume wire harness\") and by location. Because drawings specify connector families, engineers also search by connector, for example Molex, TE, JST or Amphenol harness assemblies. Overseas buyers search for harness manufacturers in India when they want a cost-effective second source.",
+          "Even our own website, which does not make harnesses, has appeared in Google for searches such as \"b2b wire components manufacturer\", which shows that buyers search in these terms. In the audit we pull real search volumes for your applications and regions instead of guessing, and rank them by how likely they are to become orders."
+        ]
+      },
+      {
+        "heading": "The quality details supplier engineers check",
+        "body": [
+          "IPC/WHMA-A-620 is the widely used acceptance standard for cable and wire harness assemblies, with Class 1, 2 and 3 for increasing reliability requirements. A supplier quality engineer wants to know which class you build to and how you verify it: crimp height checked at every setup, pull-force testing, crimp cross-section analysis when a new terminal or applicator is introduced, 100 percent electrical testing on continuity test boards, and lot traceability. For automotive programmes they also look for wire to recognised automotive specifications such as ISO 6722, and for IATF 16949 certification.",
+          "These details are rarely on harness manufacturers' websites, which is exactly why a page that explains them clearly, with photos of your test boards and crimp-quality equipment, stands out. We only write about the certifications and processes you actually have.",
+          "Buyers also want to understand cost. Connectors and terminals can be a large share of a harness price, especially when genuine branded parts are specified, alongside copper, labour content and testing. A page that explains how you quote, and when approved equivalents are an option, helps buyers compare you fairly."
+        ]
+      },
+      {
+        "heading": "The pages we build for a harness manufacturer",
+        "body": [
+          "Application pages for each market you serve, a capability page (cut-strip-crimp machines, crimp quality tools, test boards, and ultrasonic welding or overmoulding if you offer them), a quality page covering certifications, IPC-trained staff, PPAP experience and testing, an industries page, and an export page for overseas buyers. Every page leads to a quotation form that accepts drawings and BOMs and asks for annual volumes, so your team receives complete RFQs instead of one-line enquiries."
+        ]
+      },
+      {
+        "heading": "Reaching OEM programmes directly",
+        "body": [
+          "For named targets, such as specific OEMs, EV start-ups and Tier 1 suppliers, we use LinkedIn account-based marketing to reach purchasing, supplier-development and engineering teams. New programmes are decided months before production, so being known early matters. Google Ads covers application-plus-manufacturer searches while SEO builds. For export, international SEO and targeted outreach help you reach buyers in markets such as the United States, Europe and the Middle East.",
+          "Marketplaces such as IndiaMART can bring enquiries, but they are often shared with many suppliers and compared on price. We track forms, calls and WhatsApp clicks from every channel, so you can see the real cost per enquiry and per order and put your budget where the business comes from."
+        ]
+      },
+      {
+        "heading": "Our proof, stated honestly",
+        "body": [
+          "We have not yet published a case study from a wire harness manufacturer, and we will not invent one. Our published case study is Iotaflow, a flow meter manufacturer. We have run their SEO for two years using a question-led method: we mine their Google Search Console data with custom regular-expression filters to find every question buyers ask about their products, then answer those questions in depth on product pages and guides, backed by product PDFs and datasheets. Over those two years their website has generated more than 300 enquiries with an average order value above ₹2 lakh, and it now earns around 70,000 Google impressions and 4,000 to 5,000 clicks a year.",
+          "Harness buyers ask detailed technical and quality questions, and the same approach applies: find those questions in real search data, answer them with depth your competitors do not offer, and make sending an RFQ easy."
+        ]
+      },
+      {
+        "heading": "What we do in the first 90 days",
+        "body": [
+          "Month one: audit your website and search data, set up enquiry tracking, and map keywords to applications, product types and regions. Month two: publish application, capability and quality pages and the drawing-upload RFQ form, and start focused Google Ads if appropriate. Month three: add the export page, connector and process articles, and begin LinkedIn outreach to target accounts, with a report on enquiries by channel. The cost depends on scope; after the free audit we send a proposal with fixed deliverables."
+        ]
+      },
+      {
+        "heading": "Book a wire harness audit",
+        "body": [
+          "In a free 30-minute audit we review your website, the searches you already appear for, and the OEMs and markets you want to win, then show you which pages and campaigns should come first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How do wire harness manufacturers find new OEM customers?",
+        "a": "By being on the shortlist when buyers search for suppliers, which needs clear application, capability and quality pages, and by reaching purchasing and engineering teams at target OEMs directly through LinkedIn and outreach."
+      },
+      {
+        "q": "What is IPC/WHMA-A-620 and should we mention it on our website?",
+        "a": "It is the widely used acceptance standard for cable and wire harness assemblies, with three classes of reliability. If you build and inspect to it, say which class and how you verify it, because supplier quality engineers look for this."
+      },
+      {
+        "q": "Do we need IATF 16949 to get automotive enquiries?",
+        "a": "Most automotive OEMs and Tier 1 suppliers expect it, or a clear path to it. Non-automotive buyers such as industrial, appliance and medical companies usually look for ISO 9001 and strong process control instead."
+      },
+      {
+        "q": "Should we list the connector brands we work with?",
+        "a": "Yes, if it is true, because engineers search by connector family. Be careful not to imply that you are an authorised distributor or partner of a brand unless you are."
+      },
+      {
+        "q": "Can you help us get export enquiries for wire harnesses?",
+        "a": "Yes. We build export-focused pages and use international SEO and targeted outreach to reach buyers abroad who are looking for a reliable second source in India."
+      },
+      {
+        "q": "How long does it take to see results?",
+        "a": "Google Ads and LinkedIn outreach can start conversations within weeks. SEO builds over months, with application and capability pages usually appearing in search first."
+      }
+    ],
+    "links": [
+      "/services/b2b-lead-generation/",
+      "/services/industrial-seo/for/wire-harness/",
+      "/services/b2b-lead-generation/for/cables-and-wires/",
+      "/services/export-marketing/",
+      "/services/linkedin-abm/",
+      "/case-studies/iotaflow/"
     ]
   }
 }

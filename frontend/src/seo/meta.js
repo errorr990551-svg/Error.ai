@@ -45,20 +45,29 @@ export const resolveInternalLinks = (raw, currentPath) =>
     .filter(({ page }) => page)
     .map(({ path, page }) => ({ path, label: page.H1 || page['Title Tag'] }));
 
-const humanize = (segment) => segment.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+const ACRONYMS = { b2b: 'B2B', seo: 'SEO', abm: 'ABM', cnc: 'CNC', faq: 'FAQ', uae: 'UAE', usa: 'USA', uk: 'UK' };
+const humanize = (segment) =>
+  segment
+    .split('-')
+    .map((w) => ACRONYMS[w] || w.charAt(0).toUpperCase() + w.slice(1))
+    .join(' ');
 
 // Breadcrumb trail; only segments that are real pages get a link.
 export const breadcrumbTrail = (path) => {
   const parts = path.split('/').filter(Boolean);
   let acc = '';
-  return parts.map((part, idx) => {
-    acc += `/${part}`;
-    const crumbPath = `${acc}/`;
-    const isLast = idx === parts.length - 1;
-    const page = STATIC_PAGES[crumbPath] || pageMasterIndex[crumbPath];
-    const label = isLast && page?.H1 ? page.H1 : humanize(part);
-    return { label, path: isKnownPath(crumbPath) ? crumbPath : null };
-  });
+  return parts
+    .map((part, idx) => {
+      acc += `/${part}`;
+      const crumbPath = `${acc}/`;
+      const isLast = idx === parts.length - 1;
+      const page = STATIC_PAGES[crumbPath] || pageMasterIndex[crumbPath];
+      const label = isLast && page?.H1 ? page.H1 : humanize(part);
+      return { part, label, path: isKnownPath(crumbPath) ? crumbPath : null, isLast };
+    })
+    // "/for/" in /services/x/for/vertical/ is a connector, not a page.
+    .filter((c) => c.isLast || c.path || c.part !== 'for')
+    .map(({ label, path }) => ({ label, path }));
 };
 
 const organization = () => {
