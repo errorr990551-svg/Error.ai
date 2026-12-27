@@ -297,8 +297,8 @@
     ]
   },
   "/compare/indiamart-is-worth-it/": {
-    "title": "Is IndiaMART Worth It for Manufacturers? | Errorr",
-    "description": "Is IndiaMART worth paying for? How to work out your real cost per enquiry and per order, when it pays off, when it doesn't, and what to do instead.",
+    "title": "Is IndiaMART Worth It? Charges, Safety & ROI | Errorr",
+    "description": "Is IndiaMART worth it, safe and legit? What to ask about charges and renewals, how to check buyers and sellers, and how to work out your cost per order.",
     "intro": "Is IndiaMART worth it for manufacturers? For some, yes. For many others, it is worth less than they think, simply because they have never measured it. This page gives you a straightforward way to answer the question for your own business, using your own numbers: what IndiaMART really costs per enquiry and per order, the situations where it clearly pays off, the warning signs that it does not, and what the alternatives look like.",
     "sections": [
       {
@@ -306,6 +306,22 @@
         "body": [
           "IndiaMART is worth it if it produces orders at a cost you are comfortable with, and if no other channel can produce the same orders more cheaply. That sounds obvious, but most manufacturers we speak to judge IndiaMART by the number of enquiries it brings, not by the orders. A channel that brings a hundred enquiries and three small orders can be worse value than one that brings ten enquiries and four large orders.",
           "So the real question is not whether IndiaMART is good or bad. It is what IndiaMART costs you per order compared with every other way you could win that order."
+        ]
+      },
+      {
+        "heading": "What does IndiaMART charge?",
+        "body": [
+          "IndiaMART offers a free supplier listing and several paid plans, sold monthly or yearly. What you pay depends on the plan, your product category and the offer the sales team makes. Plans and prices change, so we do not print figures here that could be out of date. Get the quote in writing and judge it on what it includes, not on the headline price.",
+          "Before you pay, ask for written answers to five questions. How many buyer leads are included each week, and do unused ones expire? Will the leads be for your exact product and region, or for the wider category? How many other suppliers can receive the same requirement? Does the plan renew by itself, and how do you stop it? What happens to your money if you cancel early?",
+          "The renewal question matters most. IndiaMART's help pages explain that subscription fees can be collected automatically through a bank mandate (NACH) on the due date. Note that date, and know how to stop the mandate, before you sign."
+        ]
+      },
+      {
+        "heading": "Is IndiaMART safe and legit?",
+        "body": [
+          "IndiaMART is a legitimate business, run by IndiaMART InterMESH Limited, which is listed on the Indian stock exchanges. But it is a marketplace. It introduces buyers and sellers, and the deal itself is between the two of you. A listing on its own does not prove that a supplier or a buyer is reliable.",
+          "If you are buying, check the supplier's GST number on the government GST portal, ask for a video call or a factory visit, order a sample before a large order, and pay only into the company's own bank account, never a personal one. The TrustSEAL badge means certain company documents were checked, and IndiaMART itself describes it as indicative only. IndiaMART also publishes a payment protection plan for buyers who paid and received nothing. It has conditions and a time limit, so read the current terms before relying on it.",
+          "If you are selling, be wary of new buyers who ask you to pay a vendor registration fee, who send more money than agreed and ask for the difference back, or who want goods dispatched before any payment. Confirm the company name, GST number and delivery address, and take an advance on a first order."
         ]
       },
       {
@@ -320,6 +336,13 @@
         "heading": "When IndiaMART is clearly worth it",
         "body": [
           "IndiaMART tends to pay off when you sell standard products that many buyers search for on the platform, when you can respond quickly and quote competitively, when you are a newer business without a strong website or search presence yet, and when the orders it brings have healthy margins. In these situations, the volume of enquiries and the speed of getting started are real advantages."
+        ]
+      },
+      {
+        "heading": "Free listing or paid plan: which should you choose?",
+        "body": [
+          "Start with the free listing. Fill in every product with real photos, specifications, minimum order quantity and the areas you supply, and record every enquiry for two or three months. If even a few of those enquiries turn into good orders, a paid plan has something to build on. If none do, paying for more of the same enquiries is unlikely to fix it.",
+          "If you do move to a paid plan, choose the shortest commitment you are offered, decide in advance what cost per order you will accept, and put a review date in the calendar before the renewal date."
         ]
       },
       {
@@ -347,7 +370,7 @@
         "heading": "A sensible way to decide",
         "body": [
           "If you are unsure, do not cancel anything yet. For the next three months, track every enquiry by source and record which ones become quotations and orders. At the same time, start building your own channel with focused SEO and a small Google Ads budget. At the end of three months, compare cost per order across channels. Keep what works, reduce what does not, and repeat.",
-          "If you would like help, we can review your numbers and your website in a free 30-minute audit and tell you honestly whether IndiaMART is pulling its weight."
+          "Errorr is an independent agency and is not connected with IndiaMART. If you would like help, we can review your numbers and your website in a free 30-minute audit and tell you honestly whether IndiaMART is pulling its weight."
         ]
       }
     ],
@@ -371,13 +394,26 @@
       {
         "q": "Can you help me reduce dependence on IndiaMART?",
         "a": "Yes. We build your own search and ads channels while you keep your listing, track cost per enquiry and order for each source, and help you shift budget as your own channels prove themselves. Call or WhatsApp +91 62875 43232 to start."
+      },
+      {
+        "q": "Is IndiaMART safe for buyers and sellers?",
+        "a": "The platform is genuine, but each deal is between buyer and seller, so do your own checks. Verify the GST number, ask for a video call or sample, pay only into a company bank account, and take an advance from new buyers."
+      },
+      {
+        "q": "What are IndiaMART's charges for sellers?",
+        "a": "A basic listing is free. Paid plans are sold monthly or yearly, and the price depends on the plan, category and offer. Ask for a written quote that states the number of leads, the renewal date and the refund terms."
+      },
+      {
+        "q": "Can I cancel an IndiaMART subscription?",
+        "a": "The terms depend on the plan you signed, so ask IndiaMART support for the cancellation and refund terms in writing. If you pay through an automatic bank mandate, make sure that is stopped too, and do it before the next due date."
       }
     ],
     "links": [
       "/compare/indiamart-alternatives/",
       "/tools/cost-per-enquiry-calculator/",
       "/services/industrial-seo/",
-      "/services/b2b-lead-generation/"
+      "/services/b2b-lead-generation/",
+      "/services/google-ads/"
     ]
   },
   "/compare/alibaba-alternatives/": {
@@ -1083,9 +1119,23 @@
         ]
       },
       {
+        "heading": "If you make wire components rather than finished harnesses",
+        "body": [
+          "Makers of terminals, connectors, lugs, seals, grommets, sleeves, conduits, tapes and cable ties have a different buyer: the harness maker, the panel builder or the distributor. They search by part type, size and material rather than by application, and they often need a match for a part they already use.",
+          "Give each component family its own page with the details they compare: wire size range, material and plating, current and temperature rating, dimensions with a drawing, the mating part or tool it works with, packing (loose or on a reel), and minimum order quantity. State compliance such as RoHS only if you hold the test reports. Add a short form for sending a part number or a photograph, because many buyers start with \"can you supply this one?\""
+        ]
+      },
+      {
         "heading": "The pages we build for a harness manufacturer",
         "body": [
           "Application pages for each market you serve, a capability page (cut-strip-crimp machines, crimp quality tools, test boards, and ultrasonic welding or overmoulding if you offer them), a quality page covering certifications, IPC-trained staff, PPAP experience and testing, an industries page, and an export page for overseas buyers. Every page leads to a quotation form that accepts drawings and BOMs and asks for annual volumes, so your team receives complete RFQs instead of one-line enquiries."
+        ]
+      },
+      {
+        "heading": "What a good harness RFQ form should ask",
+        "body": [
+          "A short form gets more replies, but a harness cannot be quoted from one line. Ask for the application, the drawing or a photograph of the sample, the BOM if there is one, the annual quantity and first order quantity, whether approved equivalent parts are acceptable, the target date for samples, and the delivery location. Make only the contact details and the application compulsory, so a buyer who is still at the prototype stage can write to you as well.",
+          "Then reply the same day, even if only to confirm that the drawing arrived and to say when the quotation will follow. Buyers comparing several suppliers remember who answered clearly."
         ]
       },
       {
@@ -1139,6 +1189,18 @@
       {
         "q": "How long does it take to see results?",
         "a": "Google Ads and LinkedIn outreach can start conversations within weeks. SEO builds over months, with application and capability pages usually appearing in search first."
+      },
+      {
+        "q": "How can manufacturers of wire components find B2B buyers?",
+        "a": "Give each component family its own page with sizes, material, plating, ratings and a drawing, because harness makers and panel builders search by part type and specification. Then add Google Ads for your best parts and direct outreach to harness makers."
+      },
+      {
+        "q": "What information does a buyer need to send for a wire harness quotation?",
+        "a": "A drawing or sample, the BOM with connector and terminal part numbers, wire specification and length, annual and first order quantity, testing requirements, and the delivery location. Say on your website that you can help if some of it is missing."
+      },
+      {
+        "q": "Can we get small-batch and prototype harness enquiries online?",
+        "a": "Yes, if you say clearly that you accept them. Many suppliers only talk about volume, so a page on prototype and low-volume harnesses, with your minimum quantity, attracts machine builders and start-ups whose needs may grow."
       }
     ],
     "links": [
@@ -1160,6 +1222,16 @@
         "body": [
           "The single biggest decision in local marketing is what you choose to market. If you sell something worth ₹2,000, you need thousands of enquiries a year before marketing pays for itself. If you sell something worth ₹1.5 lakh, ₹2 lakh or ₹3 lakh, the arithmetic changes completely. Take an illustrative example: 250 genuine enquiries a year, one in ten turning into an order, at an average order value of ₹2 lakh. That is ₹50 lakh of business from a channel you control.",
           "That is why we focus on high-ticket and high-margin businesses: manufacturers, builders, jewellers, window and interior companies, dealers of building materials, hospitals, schools and similar businesses where one order can pay for months of marketing. If your business has several product lines, we start with the ones that have the largest order value and the best margin."
+        ]
+      },
+      {
+        "heading": "Digital marketing services we offer in Ranchi",
+        "body": [
+          "SEO: we help your website rank when people in Ranchi search for what you sell. That means a proper page for each product or service, answers to the questions customers ask, technical fixes, and a report on enquiries rather than just rankings.",
+          "Google Ads: your business appears for searches such as \"modular kitchen Ranchi\" from the day the campaign goes live. We choose the searches, exclude the irrelevant ones, and track every call and form.",
+          "Facebook and Instagram marketing: ads that show your work to people in the localities you serve, with enquiries coming to WhatsApp or a short form. We judge them by enquiries and orders, not by likes.",
+          "Website design: a fast website that works well on a phone, loads securely over HTTPS, and makes it easy to call, WhatsApp or ask for a quote.",
+          "Google Business Profile and listings: setting up or repairing your profile, collecting reviews, and keeping your name, address and phone number the same everywhere. You can take one service or combine them. In the audit we tell you which one to start with."
         ]
       },
       {
@@ -1203,6 +1275,21 @@
         ]
       },
       {
+        "heading": "How to choose a digital marketing agency in Ranchi",
+        "body": [
+          "Every agency calls itself the best, so compare them on things you can check. Ask to see a result with numbers and the name of the client. Ask what they will do in the first 90 days, and who will do it. Ask what the monthly report shows: enquiries and cost per enquiry, or only likes and impressions.",
+          "Ask who owns the accounts. Your domain, website, Google Business Profile, ad accounts and analytics should be in your business's name, with the agency given access. If you ever change agency, you keep everything.",
+          "Be careful with anyone who guarantees the number one position on Google. Google itself warns that nobody can guarantee that. An honest agency will tell you what it will do, what usually happens and how you will both know whether it is working."
+        ]
+      },
+      {
+        "heading": "Areas we cover in and around Ranchi",
+        "body": [
+          "We can help businesses anywhere in the city, from Main Road, Lalpur, Harmu, Doranda, Ashok Nagar, Kanke Road, Bariatu and Ratu Road to the areas around it, such as Namkum, Nagri, Ratu, Kanke, Ormanjhi and Angara. We also take on businesses in the rest of Jharkhand, including Jamshedpur, Dhanbad, Bokaro, Ramgarh and Hazaribagh.",
+          "Outside the city centre, the details matter more. Customers often search by the name of the block or the nearest landmark, so your Google profile, website and listings should mention the places you really serve, along with a phone number that someone answers."
+        ]
+      },
+      {
         "heading": "Industry guides for Ranchi businesses",
         "body": [
           "The steps above are the same for every business, but how you apply them differs by industry. We have written detailed guides for jewellers, real estate developers, UPVC window manufacturers, cement manufacturers and dealers, steel and TMT dealers, book wholesalers and publishers, furniture makers, interior designers and modular kitchen companies, tiles and sanitaryware dealers, solar installers, e-rickshaw and EV dealers, car and bike dealerships, hospitals and IVF centres, schools, hotels and banquet halls, pharma distributors, mining equipment suppliers, engineering and fabrication companies, and law firms. You will find links to all of them on this page."
@@ -1236,6 +1323,22 @@
       {
         "q": "Which businesses in Ranchi benefit most from digital marketing?",
         "a": "Businesses with a high order value and good margins, such as manufacturers, builders, jewellers, interior and window companies, building material dealers, hospitals and schools, because a small number of extra orders pays for the marketing."
+      },
+      {
+        "q": "What is the phone number of Errorr for digital marketing in Ranchi?",
+        "a": "Call or WhatsApp +91 62875 43232, or email info@errorr.in. You can also book a free 30-minute audit on this website."
+      },
+      {
+        "q": "Which is the best digital marketing agency in Ranchi?",
+        "a": "It depends on your business, so compare agencies on proof. Ask for a named client with real numbers, a clear 90-day plan, reports that show enquiries, and accounts kept in your name. Our own published result is Iotaflow, with more than 300 enquiries over two years."
+      },
+      {
+        "q": "Should I choose SEO or Facebook marketing for my Ranchi business?",
+        "a": "If people already search for what you sell, start with your Google Business Profile, SEO and Google Ads. If people buy after seeing it, as with jewellery, interiors or events, add Facebook and Instagram. Many businesses use both."
+      },
+      {
+        "q": "Do you work with businesses in other parts of Jharkhand?",
+        "a": "Yes. We can work with businesses across Jharkhand, including Jamshedpur, Dhanbad, Bokaro, Ramgarh and Hazaribagh, through calls, WhatsApp and shared reports."
       }
     ],
     "links": [
@@ -1261,7 +1364,9 @@
       "/digital-marketing/mumbai/",
       "/digital-marketing/delhi/",
       "/digital-marketing/bangalore/",
-      "/digital-marketing/kolkata/"
+      "/digital-marketing/kolkata/",
+      "/services/google-ads/",
+      "/services/website-design/"
     ]
   },
   "/digital-marketing/ranchi/jewellery/": {
@@ -8048,6 +8153,12 @@
         ]
       },
       {
+        "heading": "Signs that your current account is wasting money",
+        "body": [
+          "You can check these yourself in a few minutes. Open the search terms report: do you recognise the searches as things your buyers would type? Look at the ad's destination: is it the home page? Look at conversions: is every page view or button click being counted as a lead? Look at the locations: are you getting clicks from places you do not supply? If the answer to any of these worries you, there is budget to recover before you spend more."
+        ]
+      },
+      {
         "heading": "Landing pages that turn clicks into RFQs",
         "body": [
           "Sending ad clicks to a home page wastes them. Each campaign should land on a page about that product: what you make, sizes and specifications, materials, standards and certifications, industries served, photographs of real products and the factory, and an RFQ form that accepts a drawing or specification sheet. Phone and WhatsApp should be one tap away on mobile. If those pages do not exist yet, we build them, and the same pages later help your SEO."
@@ -8069,6 +8180,20 @@
         "heading": "Budgets: start narrow, then expand",
         "body": [
           "We would rather spend a modest budget well on your three most profitable product lines than spread it thinly across thirty. Once those campaigns produce enquiries at a cost you are happy with, we add products, regions or export markets. During the audit we estimate likely click costs for your keywords using Google's own planning tools, so the starting budget is based on your category rather than a guess."
+        ]
+      },
+      {
+        "heading": "What you actually pay for",
+        "body": [
+          "There are two separate costs. The first is the ad spend, which goes to Google. When the account is in your company's name, as it should be, Google bills your company directly. The second is the fee for managing the campaigns, which we set out in a written proposal after the audit.",
+          "With Google Ads you set an average daily budget for each campaign. Google can spend up to about twice that amount on a busy day, but over a month a campaign is not charged more than about 30.4 times the daily budget. So an average of ₹1,000 a day means at most about ₹30,400 a month for that campaign. For accounts billed in India, GST, currently 18 percent, is added on top. Add your GST number to the billing profile so it appears on the invoices, and ask your accountant about input credit."
+        ]
+      },
+      {
+        "heading": "How to judge whether your ads are working",
+        "body": [
+          "Clicks and impressions tell you very little. Follow the money through four numbers: spend, enquiries, qualified enquiries, and orders. Here is an example with round numbers. If ₹60,000 of spend brings 40 enquiries, 12 of them qualified and 3 of them orders, you paid ₹1,500 per enquiry, ₹5,000 per qualified enquiry and ₹20,000 per order. If an average order brings you well over ₹20,000 in gross profit, spend more. If it does not, fix the campaign or stop it.",
+          "Give a new campaign enough time to be judged fairly. Industrial buyers may take weeks to move from an RFQ to an order, so check qualified enquiries in the first weeks and orders later."
         ]
       },
       {
@@ -8114,6 +8239,22 @@
       {
         "q": "How soon do Google Ads produce enquiries?",
         "a": "Often within the first weeks once campaigns are live, though the first month or two are spent refining keywords, negatives and landing pages to bring cost per qualified enquiry down."
+      },
+      {
+        "q": "Do we pay Google directly for the ads?",
+        "a": "Yes, if the account is in your company's name, which is what we recommend. Google bills your company for the ad spend, and our management fee is separate and set out in the proposal."
+      },
+      {
+        "q": "Is GST charged on Google Ads in India?",
+        "a": "Yes. For accounts billed in India, Google adds GST, currently 18 percent, on top of the ad cost. Add your GST number to the billing profile and ask your accountant about claiming input credit."
+      },
+      {
+        "q": "Should a manufacturer start with Google Ads or SEO?",
+        "a": "If you need enquiries soon, start with Google Ads on your most profitable products and build SEO alongside it. If you can wait some months and the budget is tight, start with SEO and strong product pages, which both channels need."
+      },
+      {
+        "q": "Can you take over our existing Google Ads account?",
+        "a": "Yes. We review the search terms, settings, landing pages and conversion tracking first, keep what is working, and fix the waste before suggesting a bigger budget."
       }
     ],
     "links": [
@@ -8133,6 +8274,13 @@
         "heading": "What industrial buyers look for on your website",
         "body": [
           "Buyers arrive with a requirement: a product, a size or rating, a material, a standard, a quantity, a delivery location. In the first minute they want to see whether you make it, the range of sizes and specifications, which standards and certifications apply, which industries and companies you already supply, and evidence that your factory is real: photographs of products, machines, testing and people. If they cannot find these quickly, they go back to Google or to a marketplace."
+        ]
+      },
+      {
+        "heading": "Seven mistakes we see on manufacturer websites",
+        "body": [
+          "One page listing every product, so none of them can rank on Google. Specifications hidden inside a PDF catalogue, or missing completely. Stock photographs instead of your own factory and products. No mention of standards, tolerances, capacity or minimum order quantity. A contact form with no way to attach a drawing. A phone number that cannot be tapped on a mobile. And a site that nobody has updated for years, which makes a buyer wonder whether the company is still running.",
+          "None of these needs a complete rebuild to fix. If your current website is sound underneath, improving the product pages is often the better place to start, and we will tell you if that is the case."
         ]
       },
       {
@@ -8160,6 +8308,13 @@
         ]
       },
       {
+        "heading": "What we need from you",
+        "body": [
+          "The most useful things are a list of the products you want to sell more of, with their size ranges, materials and standards; your catalogue, datasheets and any drawings you can share publicly; certificates that are currently valid; the industries you supply, and customer names only where you have permission to use them; and photographs of products, machines, testing and packing. Phone photographs taken in good light are far better than stock images.",
+          "We also ask for an hour with the person who answers customers' technical questions. The questions they hear every week are the ones your website should answer."
+        ]
+      },
+      {
         "heading": "Ready for export buyers",
         "body": [
           "If you sell abroad or want to, the website must work for overseas buyers too: clear English, the international standards you meet, metric and imperial units where buyers expect them, export experience and the countries you ship to, packing and documentation, and contact details that work across time zones. We can add country or region pages where there is enough demand."
@@ -8175,6 +8330,20 @@
         "heading": "How a website project runs",
         "body": [
           "We agree the products and markets that matter most, plan the page structure, collect information and photographs, write the content, design and build the site, test it on phones and slow connections, set up tracking, and launch with redirects and a submitted sitemap. After launch we review enquiries and search data and keep improving the pages that matter. The pace mostly depends on how quickly product information and photographs can be gathered."
+        ]
+      },
+      {
+        "heading": "What affects the cost of an industrial website",
+        "body": [
+          "The main factors are the number of product and application pages, how much of the content and photography already exists, whether you need features such as a product filter, a dealer login or several languages, and how much of the old website must be moved and redirected. A focused site for ten products costs less than a catalogue of five hundred.",
+          "If the budget is limited, start with the pages that earn: the home page, your three to five most profitable products, a capabilities and quality page, and a contact page with a proper RFQ form. Add the rest in stages. After the audit we send a written proposal, so you know exactly what is included."
+        ]
+      },
+      {
+        "heading": "Security, ownership and upkeep",
+        "body": [
+          "Every website should load only over HTTPS. Browsers mark plain HTTP pages as \"Not secure\", which is the last thing a buyer should see before sending you a drawing. All old HTTP addresses should redirect to the HTTPS version, so there is one secure address for every page.",
+          "Your domain, hosting and analytics should be registered in your company's name. After launch, a website needs regular care: new products added, old certificates replaced, forms tested, and pages improved as you learn what buyers search for."
         ]
       },
       {
@@ -8214,6 +8383,22 @@
       {
         "q": "Who should own the domain and hosting?",
         "a": "Your company. Keep the domain, hosting and analytics accounts in your business name, with your agency given access."
+      },
+      {
+        "q": "How much does an industrial website cost?",
+        "a": "It depends on the number of product pages, how much content and photography exists, and any special features. After a free audit we send a written proposal that states exactly what is included."
+      },
+      {
+        "q": "How long does it take to build a manufacturer's website?",
+        "a": "It depends mostly on the number of pages and how quickly product details and photographs arrive. We agree a schedule at the start, and the most important product pages can go live first."
+      },
+      {
+        "q": "Can you improve our existing website instead of building a new one?",
+        "a": "Often, yes. If the site is fast, secure and easy to edit, adding strong product pages and a better RFQ form may be all it needs. We check this in the audit before recommending a rebuild."
+      },
+      {
+        "q": "Does our website need HTTPS?",
+        "a": "Yes. Without it, browsers show visitors a \"Not secure\" warning. Every page should load over HTTPS, and old HTTP addresses should redirect to it."
       }
     ],
     "links": [

@@ -1,0 +1,112 @@
+# Content plan
+
+Every published page gets improved in this order, about 5 a day. Rules and steps: `CLAUDE.md`.
+When a fresh Search Console export arrives, move pages with impressions to the top.
+
+## Done
+
+- [x] https://errorr.in/compare/indiamart-is-worth-it/ (2026-12-27)
+- [x] https://errorr.in/digital-marketing/ranchi/ (2026-12-27)
+- [x] https://errorr.in/services/google-ads/ (2026-12-27)
+- [x] https://errorr.in/services/website-design/ (2026-12-27)
+- [x] https://errorr.in/services/b2b-lead-generation/for/wire-harness/ (2026-12-27)
+
+## Next
+
+- [ ] https://errorr.in/compare/indiamart-alternatives/
+- [ ] https://errorr.in/services/b2b-lead-generation/
+- [ ] https://errorr.in/services/industrial-seo/
+- [ ] https://errorr.in/services/b2b-lead-generation/for/cables-and-wires/
+- [ ] https://errorr.in/services/b2b-lead-generation/for/jigs-and-fixtures/
+- [ ] https://errorr.in/
+- [ ] https://errorr.in/services/
+- [ ] https://errorr.in/about/
+- [ ] https://errorr.in/case-studies/iotaflow/
+- [ ] https://errorr.in/free-audit/
+- [ ] https://errorr.in/services/linkedin-abm/
+- [ ] https://errorr.in/services/export-marketing/
+- [ ] https://errorr.in/compare/alibaba-alternatives/
+- [ ] https://errorr.in/pricing/service/industrial-seo/
+- [ ] https://errorr.in/tools/cost-per-enquiry-calculator/
+- [ ] https://errorr.in/services/industrial-seo/for/cnc-machining/
+- [ ] https://errorr.in/services/industrial-seo/for/injection-moulding/
+- [ ] https://errorr.in/services/industrial-seo/for/die-casting/
+- [ ] https://errorr.in/services/industrial-seo/for/forging/
+- [ ] https://errorr.in/services/industrial-seo/for/sheet-metal-fabrication/
+- [ ] https://errorr.in/services/industrial-seo/for/auto-components/
+- [ ] https://errorr.in/services/industrial-seo/for/pumps/
+- [ ] https://errorr.in/services/industrial-seo/for/valves/
+- [ ] https://errorr.in/digital-marketing/kolkata/
+- [ ] https://errorr.in/digital-marketing/mumbai/
+- [ ] https://errorr.in/digital-marketing/delhi/
+- [ ] https://errorr.in/digital-marketing/bangalore/
+- [ ] https://errorr.in/digital-marketing/ranchi/jewellery/
+- [ ] https://errorr.in/digital-marketing/ranchi/real-estate/
+- [ ] https://errorr.in/digital-marketing/ranchi/upvc-windows/
+- [ ] https://errorr.in/digital-marketing/ranchi/cement/
+- [ ] https://errorr.in/digital-marketing/ranchi/steel-tmt/
+- [ ] https://errorr.in/digital-marketing/ranchi/books-wholesale/
+- [ ] https://errorr.in/digital-marketing/ranchi/furniture/
+- [ ] https://errorr.in/digital-marketing/ranchi/interior-designers/
+- [ ] https://errorr.in/digital-marketing/ranchi/tiles-sanitaryware/
+- [ ] https://errorr.in/digital-marketing/ranchi/solar/
+- [ ] https://errorr.in/digital-marketing/ranchi/ev-e-rickshaw/
+- [ ] https://errorr.in/digital-marketing/ranchi/car-dealers/
+- [ ] https://errorr.in/digital-marketing/ranchi/hospitals/
+- [ ] https://errorr.in/digital-marketing/ranchi/schools/
+- [ ] https://errorr.in/digital-marketing/ranchi/banquet-halls-hotels/
+- [ ] https://errorr.in/digital-marketing/ranchi/pharma-distributors/
+- [ ] https://errorr.in/digital-marketing/ranchi/mining-equipment/
+- [ ] https://errorr.in/digital-marketing/ranchi/engineering-fabrication/
+- [ ] https://errorr.in/digital-marketing/ranchi/law-firms/
+- [ ] https://errorr.in/digital-marketing/kolkata/jewellery/
+- [ ] https://errorr.in/digital-marketing/kolkata/books-publishers/
+- [ ] https://errorr.in/digital-marketing/kolkata/real-estate/
+- [ ] https://errorr.in/digital-marketing/kolkata/tea/
+- [ ] https://errorr.in/digital-marketing/kolkata/jute/
+- [ ] https://errorr.in/digital-marketing/kolkata/engineering-foundries/
+- [ ] https://errorr.in/digital-marketing/kolkata/steel-traders/
+- [ ] https://errorr.in/digital-marketing/kolkata/burrabazar-wholesalers/
+- [ ] https://errorr.in/digital-marketing/kolkata/hospitals/
+- [ ] https://errorr.in/digital-marketing/kolkata/furniture-interiors/
+- [ ] https://errorr.in/digital-marketing/kolkata/leather/
+- [ ] https://errorr.in/digital-marketing/mumbai/jewellery-diamonds/
+- [ ] https://errorr.in/digital-marketing/mumbai/real-estate/
+- [ ] https://errorr.in/digital-marketing/mumbai/chemical-manufacturers/
+- [ ] https://errorr.in/digital-marketing/mumbai/pharma-api/
+- [ ] https://errorr.in/digital-marketing/mumbai/textile-garments/
+- [ ] https://errorr.in/digital-marketing/mumbai/engineering-manufacturers/
+- [ ] https://errorr.in/digital-marketing/mumbai/interior-designers/
+- [ ] https://errorr.in/digital-marketing/mumbai/import-export/
+- [ ] https://errorr.in/digital-marketing/mumbai/hospitals/
+- [ ] https://errorr.in/digital-marketing/mumbai/upvc-facades/
+- [ ] https://errorr.in/digital-marketing/mumbai/warehousing-logistics/
+- [ ] https://errorr.in/digital-marketing/delhi/jewellery/
+- [ ] https://errorr.in/digital-marketing/delhi/books-wholesale/
+- [ ] https://errorr.in/digital-marketing/delhi/real-estate/
+- [ ] https://errorr.in/digital-marketing/delhi/upvc-windows/
+- [ ] https://errorr.in/digital-marketing/delhi/auto-components/
+- [ ] https://errorr.in/digital-marketing/delhi/garment-exporters/
+- [ ] https://errorr.in/digital-marketing/delhi/electrical-traders/
+- [ ] https://errorr.in/digital-marketing/delhi/furniture/
+- [ ] https://errorr.in/digital-marketing/delhi/hospitals/
+- [ ] https://errorr.in/digital-marketing/delhi/modular-kitchens-interiors/
+- [ ] https://errorr.in/digital-marketing/delhi/upsc-coaching/
+- [ ] https://errorr.in/digital-marketing/bangalore/real-estate/
+- [ ] https://errorr.in/digital-marketing/bangalore/interiors-modular-kitchens/
+- [ ] https://errorr.in/digital-marketing/bangalore/upvc-windows/
+- [ ] https://errorr.in/digital-marketing/bangalore/machine-tools-engineering/
+- [ ] https://errorr.in/digital-marketing/bangalore/electronics-manufacturing/
+- [ ] https://errorr.in/digital-marketing/bangalore/aerospace-precision/
+- [ ] https://errorr.in/digital-marketing/bangalore/ev-battery/
+- [ ] https://errorr.in/digital-marketing/bangalore/garment-exporters/
+- [ ] https://errorr.in/digital-marketing/bangalore/jewellery/
+- [ ] https://errorr.in/digital-marketing/bangalore/hospitals/
+- [ ] https://errorr.in/digital-marketing/bangalore/solar-epc/
+- [ ] https://errorr.in/case-studies/sakshi-forge/
+- [ ] https://errorr.in/privacy-policy/
+
+## After that
+
+The 973 placeholder pages stay noindex until each has real, unique content. Write only those buyers search for, starting with
+`/services/industrial-seo/for/...` and `/services/b2b-lead-generation/for/...`. Merge or remove the rest instead of filling them with near-copies.

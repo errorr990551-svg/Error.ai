@@ -175,7 +175,21 @@
     "Status": "Published",
     "Dev Notes": "Hub page. Must link to every child vertical page in the cluster.",
     "clean_slug": "/services/google-ads/",
-    "h2_list": "Where Google Ads fits for a manufacturer | Campaigns organised by product line and buyer intent | Negative keywords: where industrial budgets leak | Landing pages that turn clicks into RFQs | Tracking that counts enquiries, not clicks | Geography, timing and the junk-lead problem | Budgets: start narrow, then expand | Ads and SEO working together | What you get every month | Getting started"
+    "h2_list": [
+      "Where Google Ads fits for a manufacturer",
+      "Campaigns organised by product line and buyer intent",
+      "Negative keywords: where industrial budgets leak",
+      "Signs that your current account is wasting money",
+      "Landing pages that turn clicks into RFQs",
+      "Tracking that counts enquiries, not clicks",
+      "Geography, timing and the junk-lead problem",
+      "Budgets: start narrow, then expand",
+      "What you actually pay for",
+      "How to judge whether your ads are working",
+      "Ads and SEO working together",
+      "What you get every month",
+      "Getting started"
+    ]
   },
   "/services/website-design/": {
     "Page ID": "P0006",
@@ -204,7 +218,22 @@
     "Status": "Published",
     "Dev Notes": "Hub page. Must link to every child vertical page in the cluster.",
     "clean_slug": "/services/website-design/",
-    "h2_list": "What industrial buyers look for on your website | A structure built around products and applications | Fast, clean and easy for Google to read | RFQ forms and contact paths that buyers actually use | Content written from your engineers' knowledge | Ready for export buyers | Redesigning without losing your Google rankings | How a website project runs | Proof from our own work | Getting started"
+    "h2_list": [
+      "What industrial buyers look for on your website",
+      "Seven mistakes we see on manufacturer websites",
+      "A structure built around products and applications",
+      "Fast, clean and easy for Google to read",
+      "RFQ forms and contact paths that buyers actually use",
+      "Content written from your engineers' knowledge",
+      "What we need from you",
+      "Ready for export buyers",
+      "Redesigning without losing your Google rankings",
+      "How a website project runs",
+      "What affects the cost of an industrial website",
+      "Security, ownership and upkeep",
+      "Proof from our own work",
+      "Getting started"
+    ]
   },
   "/services/export-marketing/": {
     "Page ID": "P0007",
@@ -271,7 +300,18 @@
     "Status": "Published",
     "Dev Notes": "Hub page. Must link to every child vertical page in the cluster.",
     "clean_slug": "/services/linkedin-abm/",
-    "h2_list": "When ABM makes sense for a manufacturer | Building the target account list | Mapping the buying committee | Profiles that earn trust before the first message | Content that engineers and buyers want to read | Outreach without spam | LinkedIn ads for target accounts | Working with your sales team | How we measure ABM | Getting started"
+    "h2_list": [
+      "When ABM makes sense for a manufacturer",
+      "Building the target account list",
+      "Mapping the buying committee",
+      "Profiles that earn trust before the first message",
+      "Content that engineers and buyers want to read",
+      "Outreach without spam",
+      "LinkedIn ads for target accounts",
+      "Working with your sales team",
+      "How we measure ABM",
+      "Getting started"
+    ]
   },
   "/contact/": {
     "Page ID": "P0009",
@@ -898,7 +938,19 @@
     "Status": "Published",
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/industrial-seo/for/injection-moulding/",
-    "h2_list": "How moulding buyers search | Pages for processes, polymers and tooling | Industry pages for the sectors you supply | Quality evidence buyers check | Our method: start from your Search Console data | Moulding clusters and local buyers | From visit to RFQ | SEO alongside marketplaces and ads | Design support and material advice | Proof | Getting started"
+    "h2_list": [
+      "How moulding buyers search",
+      "Pages for processes, polymers and tooling",
+      "Industry pages for the sectors you supply",
+      "Quality evidence buyers check",
+      "Our method: start from your Search Console data",
+      "Moulding clusters and local buyers",
+      "From visit to RFQ",
+      "SEO alongside marketplaces and ads",
+      "Design support and material advice",
+      "Proof",
+      "Getting started"
+    ]
   },
   "/services/industrial-seo/for/die-casting/": {
     "Page ID": "P0027",
@@ -927,7 +979,19 @@
     "Status": "Published",
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/industrial-seo/for/die-casting/",
-    "h2_list": "What die casting buyers type into Google | Process pages that show what you can cast | Alloys, finishing and machining | Proving quality and soundness | Tooling and new part development | Search Console: the questions buyers already ask | Sector pages: automotive, electrical, lighting and more | Export buyers | Answering cost, volume and lead time questions | Proof | Getting started"
+    "h2_list": [
+      "What die casting buyers type into Google",
+      "Process pages that show what you can cast",
+      "Alloys, finishing and machining",
+      "Proving quality and soundness",
+      "Tooling and new part development",
+      "Search Console: the questions buyers already ask",
+      "Sector pages: automotive, electrical, lighting and more",
+      "Export buyers",
+      "Answering cost, volume and lead time questions",
+      "Proof",
+      "Getting started"
+    ]
   },
   "/services/industrial-seo/for/investment-casting/": {
     "Page ID": "P0028",
@@ -1032,7 +1096,19 @@
     "Status": "Published",
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/industrial-seo/for/forging/",
-    "h2_list": "Searches that bring forging enquiries | Capability pages by process and weight range | Material and heat treatment pages | Testing, traceability and certifications | Machining and supply in finished condition | Industries: automotive, oil and gas, power and more | Using Search Console to choose what to write | Forging clusters and export markets | Converting parts from casting or fabrication to forging | Proof | Getting started"
+    "h2_list": [
+      "Searches that bring forging enquiries",
+      "Capability pages by process and weight range",
+      "Material and heat treatment pages",
+      "Testing, traceability and certifications",
+      "Machining and supply in finished condition",
+      "Industries: automotive, oil and gas, power and more",
+      "Using Search Console to choose what to write",
+      "Forging clusters and export markets",
+      "Converting parts from casting or fabrication to forging",
+      "Proof",
+      "Getting started"
+    ]
   },
   "/services/industrial-seo/for/sheet-metal-fabrication/": {
     "Page ID": "P0031",
@@ -1061,7 +1137,19 @@
     "Status": "Published",
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/industrial-seo/for/sheet-metal-fabrication/",
-    "h2_list": "What sheet metal buyers search for | Process pages with real capacities | Product pages for the things you make repeatedly | Finishing and assembly | Prototypes, batches and production runs | Quality and drawings | Local SEO matters more for fabricators | Choosing pages from real search data | Reviews and photographs win local buyers | Proof | Getting started"
+    "h2_list": [
+      "What sheet metal buyers search for",
+      "Process pages with real capacities",
+      "Product pages for the things you make repeatedly",
+      "Finishing and assembly",
+      "Prototypes, batches and production runs",
+      "Quality and drawings",
+      "Local SEO matters more for fabricators",
+      "Choosing pages from real search data",
+      "Reviews and photographs win local buyers",
+      "Proof",
+      "Getting started"
+    ]
   },
   "/services/industrial-seo/for/auto-components/": {
     "Page ID": "P0032",
@@ -1090,7 +1178,19 @@
     "Status": "Published",
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/industrial-seo/for/auto-components/",
-    "h2_list": "Three markets, three ways of searching | Pages for OEM and Tier 1 sourcing teams | Pages for aftermarket distributors and retailers | Process and material depth | The shift to electric vehicles | Automotive clusters and plant proximity | Building content from Search Console data | Export markets | Trade fairs, programmes and timing | Proof | Getting started"
+    "h2_list": [
+      "Three markets, three ways of searching",
+      "Pages for OEM and Tier 1 sourcing teams",
+      "Pages for aftermarket distributors and retailers",
+      "Process and material depth",
+      "The shift to electric vehicles",
+      "Automotive clusters and plant proximity",
+      "Building content from Search Console data",
+      "Export markets",
+      "Trade fairs, programmes and timing",
+      "Proof",
+      "Getting started"
+    ]
   },
   "/services/industrial-seo/for/ev-components/": {
     "Page ID": "P0033",
@@ -1195,7 +1295,19 @@
     "Status": "Published",
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/industrial-seo/for/pumps/",
-    "h2_list": "How pump buyers search | Pages by pump type, duty and application | Technical content that helps buyers select | Certifications, testing and efficiency | Dealer and distributor network | Solar pumps and government programmes | Search data shows where demand already is | Pump clusters, projects and export | After-sales service and spares | Proof from a close neighbour: flow meters | Getting started"
+    "h2_list": [
+      "How pump buyers search",
+      "Pages by pump type, duty and application",
+      "Technical content that helps buyers select",
+      "Certifications, testing and efficiency",
+      "Dealer and distributor network",
+      "Solar pumps and government programmes",
+      "Search data shows where demand already is",
+      "Pump clusters, projects and export",
+      "After-sales service and spares",
+      "Proof from a close neighbour: flow meters",
+      "Getting started"
+    ]
   },
   "/services/industrial-seo/for/valves/": {
     "Page ID": "P0036",
@@ -1224,7 +1336,19 @@
     "Status": "Published",
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/industrial-seo/for/valves/",
-    "h2_list": "Specification searches, not generic ones | Product pages built around the data sheet | Standards and approvals pages | Vendor registrations with EPCs and end users | Application pages for each industry | Testing, quality and traceability | Search Console as the starting point | Distributors, clusters and export buyers | Actuated valves and automation | Proof from process instrumentation | Getting started"
+    "h2_list": [
+      "Specification searches, not generic ones",
+      "Product pages built around the data sheet",
+      "Standards and approvals pages",
+      "Vendor registrations with EPCs and end users",
+      "Application pages for each industry",
+      "Testing, quality and traceability",
+      "Search Console as the starting point",
+      "Distributors, clusters and export buyers",
+      "Actuated valves and automation",
+      "Proof from process instrumentation",
+      "Getting started"
+    ]
   },
   "/services/industrial-seo/for/flanges/": {
     "Page ID": "P0037",
@@ -4390,16 +4514,16 @@
     "Secondary Keywords": "lead gen for wire harness manufacturers; wire harness marketing agency india",
     "Intent": "Transactional",
     "Funnel Stage": "Decision",
-    "Title Tag": "B2B Lead Generation for Wire Harness Companies | Errorr",
-    "Title Len": 55,
-    "Meta Description": "B2B Lead Generation built for wire harness manufacturers selling wire harnesses. Real keyword data, a 90-day plan and a client case study with enquiry.",
-    "Meta Len": 151,
+    "Title Tag": "B2B Leads for Wire Harness Manufacturers | Errorr",
+    "Title Len": 49,
+    "Meta Description": "Get RFQs from automotive, EV, appliance and industrial OEMs looking for wire harness and cable assembly suppliers. Show your quality. Free 30-min audit.",
+    "Meta Len": 152,
     "H1": "B2B Lead Generation for Wire Harness Manufacturers",
     "H2 Outline (pipe-separated)": "Why Wire Harness firms struggle to get found online | The buyer journey for wire harnesses | Keywords Wire Harness buyers actually search | What we do in the first 90 days | Case study: a Wire Harness client's results | Pricing for Wire Harness companies | FAQs from Wire Harness owners | Book a Wire Harness-specific audit",
     "Words": 1200,
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/services/b2b-lead-generation/",
-    "Internal Links Out": "/services/b2b-lead-generation/; /industries/wire-harness/; /case-studies/; sibling service-for-wire-harness pages",
+    "Internal Links Out": "/services/b2b-lead-generation/; /services/industrial-seo/for/wire-harness/; /services/b2b-lead-generation/for/cables-and-wires/; /services/export-marketing/; /services/linkedin-abm/; /case-studies/iotaflow/",
     "Required Proof Asset": "At least one real wire harness keyword screenshot OR an honest note that this is a target vertical",
     "Mandatory Unique Element": "A named wire harness buyer term with real volume, plus one specific technical detail about wire harnesses that a generalist would not know",
     "Primary CTA": "Request a scoped proposal",
@@ -4408,14 +4532,17 @@
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/b2b-lead-generation/for/wire-harness/",
     "h2_list": [
-      "Why Wire Harness firms struggle to get found online",
-      "The buyer journey for wire harnesses",
-      "Keywords Wire Harness buyers actually search",
+      "Where wire harness demand comes from",
+      "The buyer journey for a harness RFQ",
+      "Search terms worth targeting",
+      "The quality details supplier engineers check",
+      "If you make wire components rather than finished harnesses",
+      "The pages we build for a harness manufacturer",
+      "What a good harness RFQ form should ask",
+      "Reaching OEM programmes directly",
+      "Our proof, stated honestly",
       "What we do in the first 90 days",
-      "Case study: a Wire Harness client's results",
-      "Pricing for Wire Harness companies",
-      "FAQs from Wire Harness owners",
-      "Book a Wire Harness-specific audit"
+      "Book a wire harness audit"
     ]
   },
   "/services/google-ads/for/cnc-machining/": {
@@ -30040,16 +30167,16 @@
     "Secondary Keywords": "indiamart review manufacturers; indiamart cost india",
     "Intent": "Commercial / Transactional",
     "Funnel Stage": "Consideration",
-    "Title Tag": "Is IndiaMART Worth It? An Honest Breakdown | Errorr",
-    "Title Len": 51,
-    "Meta Description": "An honest, numbers-first look at IndiaMART for Indian manufacturers — real costs, lead quality, and what to do instead. No affiliate spin.",
-    "Meta Len": 138,
+    "Title Tag": "Is IndiaMART Worth It? Charges, Safety & ROI | Errorr",
+    "Title Len": 53,
+    "Meta Description": "Is IndiaMART worth it, safe and legit? What to ask about charges and renewals, how to check buyers and sellers, and how to work out your cost per order.",
+    "Meta Len": 152,
     "H1": "Is IndiaMART Worth It? An Honest Breakdown",
     "H2 Outline (pipe-separated)": "What IndiaMART actually costs per year | What you get for it | Enquiry quality: what clients report | The dependency risk | A better allocation of the same budget | Verdict by business type | FAQs | Get a second opinion",
     "Words": 1800,
     "Schema": "Article + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/compare/",
-    "Internal Links Out": "/services/industrial-seo/; /case-studies/; sibling comparison pages",
+    "Internal Links Out": "/compare/indiamart-alternatives/; /tools/cost-per-enquiry-calculator/; /services/industrial-seo/; /services/b2b-lead-generation/; /services/google-ads/",
     "Required Proof Asset": "Real client cost data from at least one account (anonymised is fine)",
     "Mandatory Unique Element": "An actual IndiaMART invoice figure or cost-per-enquiry number from a client account. This is the whole reason the page ranks.",
     "Primary CTA": "Get a free lead-channel audit",
@@ -30058,14 +30185,16 @@
     "Dev Notes": "HIGHEST PRIORITY after core pages. Real demand, ranks fast, converts your exact ICP.",
     "clean_slug": "/compare/indiamart-is-worth-it/",
     "h2_list": [
-      "What IndiaMART actually costs per year",
-      "What you get for it",
-      "Enquiry quality: what clients report",
-      "The dependency risk",
-      "A better allocation of the same budget",
-      "Verdict by business type",
-      "FAQs",
-      "Get a second opinion"
+      "The short answer",
+      "What does IndiaMART charge?",
+      "Is IndiaMART safe and legit?",
+      "How to work out what IndiaMART really costs you",
+      "When IndiaMART is clearly worth it",
+      "Free listing or paid plan: which should you choose?",
+      "Warning signs that it is not",
+      "How to get more from IndiaMART if you keep it",
+      "What the alternative looks like: enquiries on your own website",
+      "A sensible way to decide"
     ]
   },
   "/compare/indiamart-migration/": {
@@ -37851,22 +37980,27 @@
     "H1": "Digital Marketing Agency in Ranchi for High-Ticket Businesses",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/",
-    "Internal Links Out": "/digital-marketing/ranchi/jewellery/; /digital-marketing/ranchi/real-estate/; /digital-marketing/ranchi/upvc-windows/; /digital-marketing/ranchi/cement/; /digital-marketing/ranchi/steel-tmt/; /digital-marketing/ranchi/books-wholesale/; /digital-marketing/ranchi/furniture/; /digital-marketing/ranchi/interior-designers/; /digital-marketing/ranchi/tiles-sanitaryware/; /digital-marketing/ranchi/solar/; /digital-marketing/ranchi/ev-e-rickshaw/; /digital-marketing/ranchi/car-dealers/; /digital-marketing/ranchi/hospitals/; /digital-marketing/ranchi/schools/; /digital-marketing/ranchi/banquet-halls-hotels/; /digital-marketing/ranchi/pharma-distributors/; /digital-marketing/ranchi/mining-equipment/; /digital-marketing/ranchi/engineering-fabrication/; /digital-marketing/ranchi/law-firms/; /digital-marketing/mumbai/; /digital-marketing/delhi/; /digital-marketing/bangalore/; /digital-marketing/kolkata/",
+    "Internal Links Out": "/digital-marketing/ranchi/jewellery/; /digital-marketing/ranchi/real-estate/; /digital-marketing/ranchi/upvc-windows/; /digital-marketing/ranchi/cement/; /digital-marketing/ranchi/steel-tmt/; /digital-marketing/ranchi/books-wholesale/; /digital-marketing/ranchi/furniture/; /digital-marketing/ranchi/interior-designers/; /digital-marketing/ranchi/tiles-sanitaryware/; /digital-marketing/ranchi/solar/; /digital-marketing/ranchi/ev-e-rickshaw/; /digital-marketing/ranchi/car-dealers/; /digital-marketing/ranchi/hospitals/; /digital-marketing/ranchi/schools/; /digital-marketing/ranchi/banquet-halls-hotels/; /digital-marketing/ranchi/pharma-distributors/; /digital-marketing/ranchi/mining-equipment/; /digital-marketing/ranchi/engineering-fabrication/; /digital-marketing/ranchi/law-firms/; /digital-marketing/mumbai/; /digital-marketing/delhi/; /digital-marketing/bangalore/; /digital-marketing/kolkata/; /services/google-ads/; /services/website-design/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Ranchi",
     "Status": "Published",
     "clean_slug": "/digital-marketing/ranchi/",
     "h2_list": [
       "Start with high-ticket, high-margin work",
+      "Digital marketing services we offer in Ranchi",
       "Step 1: A Google Business Profile that shows up in Ranchi's map results",
       "Step 2: Reviews, collected with a QR code",
       "Step 3: Free listings on IndiaMART, JustDial, TradeIndia and local directories",
       "Step 4: A website that answers buyers' questions",
       "Step 5: A lead funnel that does not leak",
       "When to add Google Ads and Meta Ads",
+      "How to choose a digital marketing agency in Ranchi",
+      "Areas we cover in and around Ranchi",
       "Industry guides for Ranchi businesses",
       "How we work with Ranchi businesses"
-    ]
+    ],
+    "Title Len": 43,
+    "Meta Len": 152
   },
   "/digital-marketing/ranchi/jewellery/": {
     "Page ID": "CITY-RAN-01",
