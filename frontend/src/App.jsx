@@ -14,6 +14,7 @@ import FreeAudit from "./pages/FreeAudit";
 import Services from "./pages/Services";
 import About from "./pages/About";
 import CaseStudyIotaflow from "./pages/CaseStudyIotaflow";
+import CaseStudySakshiForge from "./pages/CaseStudySakshiForge";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import NotFound from "./pages/NotFound";
 
@@ -27,6 +28,7 @@ const STATIC_COMPONENTS = {
   '/about/': About,
   '/services/': Services,
   '/case-studies/iotaflow/': CaseStudyIotaflow,
+  '/case-studies/sakshi-forge/': CaseStudySakshiForge,
   '/free-audit/': FreeAudit,
   '/privacy-policy/': PrivacyPolicy,
 };

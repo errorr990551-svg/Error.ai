@@ -81,6 +81,12 @@ export const STATIC_PAGES = {
       'How we helped Iotaflow, a flowmeter manufacturer, generate qualified leads online: the problem, the strategy, and the results.',
     ogType: 'article',
   },
+  '/case-studies/sakshi-forge/': {
+    title: 'SEO for an Electropolished Pipe Manufacturer | Errorr',
+    description:
+      'How we built a website for Sakshi Forge, a Mumbai electropolished pipe manufacturer, around the grades, finishes and standards its buyers search for.',
+    ogType: 'article',
+  },
   '/free-audit/': {
     title: 'Contact Errorr | Book a Free Marketing Audit',
     description:
