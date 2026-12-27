@@ -2,6 +2,7 @@
 // write 404.html, and generate sitemap.xml from indexable pages only.
 // Run after `vite build` and `vite build --ssr` (see package.json "build").
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -42,11 +43,37 @@ const write = (rel, html) => {
 const paths = [...new Set([...Object.keys(STATIC_PAGES), ...Object.keys(pageMasterIndex)])].filter((p) => !REDIRECTS[p]);
 const indexable = [];
 
+// <lastmod> for the sitemap: the date a page's visible text last changed, not the
+// build date. src/data/lastmod.json keeps a hash of each page's <main> text; when
+// the text changes, the page gets today's date. Markup-only changes (classes,
+// heading tags, the header or footer) don't count. Commit the updated file.
+const lastmodFile = path.join(root, 'src', 'data', 'lastmod.json');
+const lastmod = fs.existsSync(lastmodFile) ? JSON.parse(fs.readFileSync(lastmodFile, 'utf8')) : {};
+const today = new Date().toISOString().slice(0, 10);
+const mainTextHash = (html) => {
+  const main = (html.match(/<main[\s\S]*<\/main>/) || [html])[0];
+  const text = main
+    .replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return crypto.createHash('sha1').update(text).digest('hex').slice(0, 16);
+};
+
 for (const url of paths) {
   const { route, html } = renderPage(url);
   write(url === '/' ? 'index.html' : path.join(url, 'index.html'), html);
-  if (!route.meta.noindex) indexable.push(url);
+  if (route.meta.noindex) continue;
+  indexable.push(url);
+  const hash = mainTextHash(html);
+  const entry = lastmod[url];
+  if (!entry) lastmod[url] = { lastmod: today, hash };
+  else if (!entry.hash) entry.hash = hash; // seeded from git history
+  else if (entry.hash !== hash) lastmod[url] = { lastmod: today, hash };
 }
+for (const url of Object.keys(lastmod)) if (!indexable.includes(url)) delete lastmod[url];
+const sortedLastmod = Object.fromEntries(Object.keys(lastmod).sort().map((k) => [k, lastmod[k]]));
+fs.writeFileSync(lastmodFile, JSON.stringify(sortedLastmod, null, 1) + '\n');
 
 // Redirected paths: .htaccess sends a 301 first. This page is only a fallback, and it
 // keeps the folder on the server so FTP sync never tries to delete it.
@@ -67,7 +94,7 @@ write('404.html', renderPage('/__not-found__/').html);
 const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...indexable.map((u) => `  <url><loc>${SITE_URL}${u}</loc></url>`),
+  ...indexable.map((u) => `  <url><loc>${SITE_URL}${u}</loc><lastmod>${lastmod[u].lastmod}</lastmod></url>`),
   '</urlset>',
   '',
 ].join('\n');

@@ -89,7 +89,7 @@ const PrivacyPolicy = () => {
             <div className="lg:col-span-5 space-y-4">
               <div className="bg-white p-8 rounded-[2.5rem] shadow-sm border border-gray-100 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-24 h-24 bg-orange-50 rounded-full blur-3xl opacity-60"></div>
-                <h3 className="text-lg font-bold text-brand-dark mb-6 font-heading">Transparency Standards</h3>
+                <p className="text-lg font-bold text-brand-dark mb-6 font-heading">Transparency Standards</p>
                 <div className="space-y-4">
                   {[
                     "100% GDPR Compliant Principles",
@@ -211,7 +211,7 @@ const PrivacyPolicy = () => {
                     <div className="w-10 h-10 rounded-xl bg-white text-[#FF4D00] flex items-center justify-center mb-4 group-hover:bg-[#FF4D00] group-hover:text-white transition-colors duration-300 shadow-sm">
                       <Icon size={20} />
                     </div>
-                    <h4 className="text-lg font-bold text-brand-dark mb-2 font-heading">{item.title}</h4>
+                    <h3 className="text-lg font-bold text-brand-dark mb-2 font-heading">{item.title}</h3>
                     <p className="text-xs text-gray-500 leading-relaxed font-medium">{item.desc}</p>
                   </div>
                 );
@@ -300,7 +300,7 @@ const PrivacyPolicy = () => {
             ].map((item, i) => (
               <div key={i} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300">
                 <div className="text-xs font-black text-[#FF4D00] mb-6">0{i+1}</div>
-                <h4 className="text-lg font-bold text-brand-dark mb-4 font-heading">{item.title}</h4>
+                <h3 className="text-lg font-bold text-brand-dark mb-4 font-heading">{item.title}</h3>
                 <p className="text-gray-500 text-xs leading-relaxed font-medium opacity-90">{item.desc}</p>
               </div>
             ))}

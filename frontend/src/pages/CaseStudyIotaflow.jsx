@@ -150,7 +150,7 @@ const CaseStudyIotaflow = () => {
                 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-12">
                   <div>
-                    <h4 className="text-[#FF4D00] font-bold text-sm uppercase tracking-widest mb-6">Product Specialization</h4>
+                    <h3 className="text-[#FF4D00] font-bold text-sm uppercase tracking-widest mb-6">Product Specialization</h3>
                     <ul className="space-y-3">
                       {[
                         "Electromagnetic Flow Meters",
@@ -170,7 +170,7 @@ const CaseStudyIotaflow = () => {
                     </ul>
                   </div>
                   <div>
-                    <h4 className="text-[#FF4D00] font-bold text-sm uppercase tracking-widest mb-6">Target Buyers</h4>
+                    <h3 className="text-[#FF4D00] font-bold text-sm uppercase tracking-widest mb-6">Target Buyers</h3>
                     <ul className="space-y-3">
                       {[
                         "Engineers",
@@ -349,7 +349,7 @@ const CaseStudyIotaflow = () => {
                       <Users size={20} />
                     </div>
                     <div>
-                      <h5 className="font-bold text-brand-dark mb-2">Buyer Psychology Alignment</h5>
+                      <h4 className="font-bold text-brand-dark mb-2">Buyer Psychology Alignment</h4>
                       <p className="text-gray-500 text-sm leading-relaxed font-medium">Content supports identification, technology research, and technical validation stages.</p>
                     </div>
                   </div>
@@ -358,7 +358,7 @@ const CaseStudyIotaflow = () => {
                       <Target size={20} />
                     </div>
                     <div>
-                      <h5 className="font-bold text-brand-dark mb-2">Semantic SEO Mapping</h5>
+                      <h4 className="font-bold text-brand-dark mb-2">Semantic SEO Mapping</h4>
                       <p className="text-gray-500 text-sm leading-relaxed font-medium">Mapped related variations (Mag Flow, Electromagnetic, Industrial Water) into high-authority topic clusters.</p>
                     </div>
                   </div>
@@ -455,7 +455,7 @@ const CaseStudyIotaflow = () => {
           <div className="lg:grid lg:grid-cols-3 lg:gap-12 items-start">
             <div className="lg:col-span-1 space-y-8">
               <div className="bg-white p-10 rounded-[3rem] border border-gray-100 shadow-sm">
-                <h4 className="text-xs text-gray-400 font-black uppercase tracking-widest mb-6">12-Month Search Metrics</h4>
+                <h3 className="text-xs text-gray-400 font-black uppercase tracking-widest mb-6">12-Month Search Metrics</h3>
                 <div className="space-y-8">
                   <div>
                     <div className="text-5xl font-black text-[#FF4D00] tracking-tighter">1.38K</div>
@@ -483,7 +483,7 @@ const CaseStudyIotaflow = () => {
                   <LineChart size={24} />
                   <span className="text-[10px] font-black uppercase tracking-widest">Real-time engagement</span>
                 </div>
-                <h5 className="text-2xl font-bold font-heading mb-4 leading-tight">65.56% Engagement Rate</h5>
+                <h4 className="text-2xl font-bold font-heading mb-4 leading-tight">65.56% Engagement Rate</h4>
                 <p className="text-gray-500 text-sm leading-relaxed mb-6">
                   Industrial engagement quality matters more than raw volume. 1m 27s average engagement indicates technical depth is building trust.
                 </p>
@@ -560,7 +560,7 @@ const CaseStudyIotaflow = () => {
                       <span className="font-black text-xl">0{i+1}</span>
                     </div>
                     <div>
-                      <h4 className="text-xl font-bold mb-3 font-heading tracking-tight text-brand-dark">{item.t}</h4>
+                      <h3 className="text-xl font-bold mb-3 font-heading tracking-tight text-brand-dark">{item.t}</h3>
                       <p className="text-gray-500 text-sm leading-relaxed font-medium">{item.d}</p>
                     </div>
                   </div>
@@ -578,7 +578,7 @@ const CaseStudyIotaflow = () => {
                   { t: "Engineers Search Differently", d: "Queries focus on specifications, standards, industrial applications, and operational efficiency." }
                 ].map((item, i) => (
                   <div key={i} className="relative pl-8 border-l-2 border-[#FF4D00]/20 group hover:border-[#FF4D00] transition-colors">
-                    <h5 className="text-lg font-bold text-brand-dark mb-2 font-heading">{item.t}</h5>
+                    <h3 className="text-lg font-bold text-brand-dark mb-2 font-heading">{item.t}</h3>
                     <p className="text-gray-500 text-sm font-medium leading-relaxed italic">{item.d}</p>
                   </div>
                 ))}
@@ -605,7 +605,7 @@ const CaseStudyIotaflow = () => {
              ].map((lesson, i) => (
                <div key={i} className="bg-white/5 border border-white/5 p-10 rounded-[3rem] text-left hover:bg-white/10 transition-colors group">
                  <div className="text-[#FF4D00] font-black text-xs uppercase tracking-widest mb-6">Lesson 0{i+1}</div>
-                 <h4 className="text-xl font-bold mb-4 font-heading tracking-tight">{lesson.t}</h4>
+                 <h3 className="text-xl font-bold mb-4 font-heading tracking-tight">{lesson.t}</h3>
                  <p className="text-gray-500 text-sm leading-relaxed font-medium group-hover:text-gray-300 transition-colors">{lesson.d}</p>
                </div>
              ))}
@@ -633,7 +633,7 @@ const CaseStudyIotaflow = () => {
             ].map((faq, i) => (
               <details key={i} className="group bg-brand-offwhite rounded-3xl border border-gray-100 shadow-sm overflow-hidden transition-all duration-300 open:bg-white open:shadow-xl">
                 <summary className="px-8 py-8 flex items-center justify-between cursor-pointer list-none">
-                  <h4 className="text-lg font-bold text-brand-dark pr-8 font-heading tracking-tight">{faq.q}</h4>
+                  <h3 className="text-lg font-bold text-brand-dark pr-8 font-heading tracking-tight">{faq.q}</h3>
                   <div className="shrink-0 w-8 h-8 rounded-full bg-white border border-gray-100 flex items-center justify-center group-open:rotate-180 transition-transform">
                     <ChevronRight size={16} className="text-[#FF4D00]" />
                   </div>
@@ -655,7 +655,7 @@ const CaseStudyIotaflow = () => {
         <div className="max-w-7xl mx-auto">
            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
              <div className="space-y-4">
-                <h5 className="text-[10px] font-black uppercase tracking-[0.2em] text-[#FF4D00]">Internal Assets</h5>
+                <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-[#FF4D00]">Internal Assets</h3>
                 <ul className="space-y-3 text-xs font-bold text-gray-400">
                    <li><Link to="/services/" className="hover:text-brand-dark transition-colors">Industrial SEO Services</Link></li>
                    <li><Link to="/services/" className="hover:text-brand-dark transition-colors">SEO for Manufacturers</Link></li>
@@ -664,7 +664,7 @@ const CaseStudyIotaflow = () => {
                 </ul>
              </div>
              <div className="space-y-4 text-center md:text-left lg:col-span-2">
-                <h5 className="text-[10px] font-black uppercase tracking-[0.2em] text-[#FF4D00]">Final Thoughts</h5>
+                <h3 className="text-[10px] font-black uppercase tracking-[0.2em] text-[#FF4D00]">Final Thoughts</h3>
                 <p className="text-xs font-bold text-gray-500 leading-relaxed italic max-w-md">
                   Industrial SEO is about becoming discoverable when high-intent buyers search for technical solutions. Long-term organic visibility compounds into stronger authority and sustainable lead generation.
                 </p>

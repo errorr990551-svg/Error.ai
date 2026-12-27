@@ -28,7 +28,7 @@ const FounderCard = () => (
         AR
       </div>
       <div>
-        <h3 className="text-xl font-bold text-brand-dark font-heading leading-tight">Akshat Raj</h3>
+        <p className="text-xl font-bold text-brand-dark font-heading leading-tight">Akshat Raj</p>
         <p className="text-[#FF4D00] text-[10px] font-bold uppercase tracking-wider mt-1">Founder & Lead Strategist, Errorr.in</p>
       </div>
     </div>
@@ -44,7 +44,7 @@ const ValueCard = ({ icon: Icon, title, desc }) => (
     <div className="w-12 h-12 rounded-xl bg-orange-50 text-[#FF4D00] flex items-center justify-center mb-6 group-hover:bg-[#FF4D00] group-hover:text-white transition-colors duration-300">
       <Icon size={24} />
     </div>
-    <h4 className="text-xl font-bold text-brand-dark mb-4 font-heading">{title}</h4>
+    <h3 className="text-xl font-bold text-brand-dark mb-4 font-heading">{title}</h3>
     <p className="text-gray-500 text-sm leading-relaxed font-medium opacity-90">{desc}</p>
   </div>
 );
@@ -162,7 +162,7 @@ const About = () => {
                     <CheckCircle2 size={16} />
                   </div>
                   <div>
-                    <h4 className="text-lg font-bold text-brand-dark mb-1 font-heading">{item.title}</h4>
+                    <h3 className="text-lg font-bold text-brand-dark mb-1 font-heading">{item.title}</h3>
                     <p className="text-gray-500 text-xs leading-relaxed font-medium opacity-90">{item.desc}</p>
                   </div>
                 </div>
@@ -221,7 +221,7 @@ const About = () => {
                 <div className={`w-12 h-12 rounded-xl ${item.bg} ${item.color} flex items-center justify-center mb-8`}>
                   <item.icon size={24} />
                 </div>
-                <h4 className="text-lg font-bold text-brand-dark mb-4 font-heading">{item.title}</h4>
+                <h3 className="text-lg font-bold text-brand-dark mb-4 font-heading">{item.title}</h3>
                 <p className="text-gray-500 text-xs leading-relaxed font-medium opacity-90">{item.desc}</p>
               </div>
             ))}

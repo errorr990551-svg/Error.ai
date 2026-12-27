@@ -24,7 +24,7 @@ const Footer = () => (
                 </div>
 
                 <div>
-                    <h4 className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Services</h4>
+                    <p className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Services</p>
                     <ul className="space-y-4 text-gray-400 text-sm">
                         <li><Link to="/services/industrial-seo/" className="hover:text-[#FF4D00] transition-colors">Industrial SEO</Link></li>
                         <li><Link to="/services/b2b-lead-generation/" className="hover:text-[#FF4D00] transition-colors">B2B Lead Generation</Link></li>
@@ -36,7 +36,7 @@ const Footer = () => (
                 </div>
 
                 <div>
-                    <h4 className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Industries</h4>
+                    <p className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Industries</p>
                     <ul className="space-y-4 text-gray-400 text-sm">
                         <li><Link to="/services/industrial-seo/for/cnc-machining/" className="hover:text-[#FF4D00] transition-colors">CNC Machining</Link></li>
                         <li><Link to="/services/industrial-seo/for/injection-moulding/" className="hover:text-[#FF4D00] transition-colors">Injection Moulding</Link></li>
@@ -50,7 +50,7 @@ const Footer = () => (
                 </div>
 
                 <div>
-                    <h4 className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Company</h4>
+                    <p className="text-sm font-bold tracking-widest uppercase mb-6 text-white">Company</p>
                     <ul className="space-y-4 text-gray-400 text-sm">
                         <li><Link to="/about/" className="hover:text-[#FF4D00] transition-colors">About Us</Link></li>
                         <li><Link to="/free-audit/" className="hover:text-[#FF4D00] transition-colors">Contact</Link></li>

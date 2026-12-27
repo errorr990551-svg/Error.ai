@@ -2,7 +2,7 @@ import { Mail, MapPin, Phone, Star } from 'lucide-react';
 import AuditForm from '../components/common/AuditForm';
 import { WhatsAppIcon } from '../components/common/WhatsAppButton';
 import { whatsappUrl } from '../utils/contact';
-import { BUSINESS } from '../seo/config';
+import { BUSINESS, STATIC_PAGES } from '../seo/config';
 import { trackCallClick, trackWhatsappClick } from '../utils/analytics';
 
 const phoneDisplay = BUSINESS.telephone.replace('-', ' ');
@@ -14,6 +14,14 @@ const CONTACTS = [
   { icon: <Mail size={18} className="text-purple-500" />, bg: 'bg-purple-50', label: 'Email', value: BUSINESS.email, href: `mailto:${BUSINESS.email}` },
   { icon: <Star size={18} className="text-amber-500" />, bg: 'bg-amber-50', label: 'Reviews', value: 'Read our Google reviews', href: BUSINESS.googleReviewsUrl, external: true },
   { icon: <MapPin size={18} className="text-red-500" />, bg: 'bg-red-50', label: 'Location', value: 'India (remote-first), working with clients across India and abroad' },
+];
+
+const AUDIT_CHECKS = [
+  { title: 'Your website', text: 'How fast it loads on a phone, whether Google can read every page, and whether each product or service has a page a buyer can decide from.' },
+  { title: 'Your Search Console data', text: 'The searches you already appear for, the ones where you are close to page one, and pages that are losing clicks. This is often where the quickest wins are.' },
+  { title: 'Your enquiry sources', text: 'Where enquiries come from today, such as marketplaces, referrals, ads or your website, and which of them actually turn into orders.' },
+  { title: 'Your Google profile and listings', text: 'Whether your Google Business Profile is complete and your name, address and phone number are consistent across directories.' },
+  { title: 'Your competitors', text: 'Who ranks for the searches your buyers make, and what their pages do that yours do not.' },
 ];
 
 const FreeAudit = () => (
@@ -70,6 +78,41 @@ const FreeAudit = () => (
           <AuditForm />
         </div>
       </div>
+
+      <section className="mt-20">
+        <h2 className="text-3xl md:text-4xl font-[800] text-brand-dark tracking-tight mb-8 font-heading">What we look at in your free audit</h2>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {AUDIT_CHECKS.map((c) => (
+            <div key={c.title} className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
+              <h3 className="font-bold text-brand-dark mb-2 font-heading">{c.title}</h3>
+              <p className="text-gray-600 text-sm leading-relaxed">{c.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-16 lg:grid lg:grid-cols-2 lg:gap-12">
+        <div className="mb-12 lg:mb-0">
+          <h2 className="text-3xl md:text-4xl font-[800] text-brand-dark tracking-tight mb-6 font-heading">What you get from the call</h2>
+          <p className="text-gray-600 leading-relaxed mb-4">
+            By the end of the call you will know what we found, the few fixes that would make the biggest difference first, and
+            our honest view on whether SEO, Google Ads, a new website or LinkedIn outreach should come first for your business.
+          </p>
+          <p className="text-gray-600 leading-relaxed">
+            If we are not the right fit, we will say so. Our published case study is Iotaflow, a flow meter manufacturer, where two
+            years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh.
+          </p>
+        </div>
+        <div>
+          <h2 className="text-3xl md:text-4xl font-[800] text-brand-dark tracking-tight mb-6 font-heading">Frequently asked questions</h2>
+          {STATIC_PAGES['/free-audit/'].faqs.map(({ q, a }) => (
+            <div key={q} className="mb-5">
+              <h3 className="font-bold text-brand-dark mb-1">{q}</h3>
+              <p className="text-gray-600 text-sm leading-relaxed">{a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
     </div>
   </div>
 );

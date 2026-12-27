@@ -9,8 +9,10 @@ import {
   DEFAULT_DESCRIPTION,
   LOGO_PATH,
   DEFAULT_OG_IMAGE,
+  DEFAULT_OG_IMAGE_ALT,
   BUSINESS,
   STATIC_PAGES,
+  REDIRECTS,
 } from './config.js';
 
 export const normalizePath = (pathname = '/') => {
@@ -30,17 +32,23 @@ export const isKnownPath = (path) => Boolean(STATIC_PAGES[path] || pageMasterInd
 export const hasContent = (path) => Boolean(pageContent[path]?.sections?.length);
 export const getContent = (path) => pageContent[path] || null;
 
+// Indexable = a hand-built page or a data page with written content. Links,
+// breadcrumbs and the sitemap only ever point at these.
+export const isIndexable = (path) => Boolean(STATIC_PAGES[path] || (pageMasterIndex[path] && hasContent(path)));
+
 export const getPageData = (path) => pageMasterIndex[path] || null;
 
 // "Internal Links Out" in the master sheet mixes real paths with planning notes
-// ("nearby city pages"). Only real, existing pages become links.
+// ("nearby city pages"). Only real, indexable pages become links, and old URLs
+// are swapped for the page they redirect to.
 export const resolveInternalLinks = (raw, currentPath) =>
   (raw || '')
     .split(';')
     .map((s) => s.trim())
     .filter((s) => s.startsWith('/'))
     .map(normalizePath)
-    .filter((p, i, all) => p !== currentPath && all.indexOf(p) === i)
+    .map((p) => REDIRECTS[p] || p)
+    .filter((p, i, all) => p !== currentPath && all.indexOf(p) === i && isIndexable(p))
     .map((p) => ({ path: p, page: getPageData(p) || (STATIC_PAGES[p] && { H1: STATIC_PAGES[p].title.replace(/ \| Errorr$/, '') }) }))
     .filter(({ page }) => page)
     .map(({ path, page }) => ({ path, label: page.H1 || page['Title Tag'] }));
@@ -52,7 +60,7 @@ const humanize = (segment) =>
     .map((w) => ACRONYMS[w] || w.charAt(0).toUpperCase() + w.slice(1))
     .join(' ');
 
-// Breadcrumb trail; only segments that are real pages get a link.
+// Breadcrumb trail; only segments that are indexable pages get a link.
 export const breadcrumbTrail = (path) => {
   const parts = path.split('/').filter(Boolean);
   let acc = '';
@@ -63,7 +71,7 @@ export const breadcrumbTrail = (path) => {
       const isLast = idx === parts.length - 1;
       const page = STATIC_PAGES[crumbPath] || pageMasterIndex[crumbPath];
       const label = isLast && page?.H1 ? page.H1 : humanize(part);
-      return { part, label, path: isKnownPath(crumbPath) ? crumbPath : null, isLast };
+      return { part, label, path: isIndexable(crumbPath) ? crumbPath : null, isLast };
     })
     // "/for/" in /services/x/for/vertical/ is a connector, not a page.
     .filter((c) => c.isLast || c.path || c.part !== 'for')
@@ -204,7 +212,12 @@ export const headTags = (meta) => {
     { tag: 'meta', attrs: { property: 'og:title', content: meta.title } },
     { tag: 'meta', attrs: { property: 'og:description', content: meta.description } },
     { tag: 'meta', attrs: { property: 'og:image', content: image } },
-    { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary' } },
+    ...(meta.image ? [] : [
+      { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+      { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+      { tag: 'meta', attrs: { property: 'og:image:alt', content: DEFAULT_OG_IMAGE_ALT } },
+    ]),
+    { tag: 'meta', attrs: { name: 'twitter:card', content: 'summary_large_image' } },
     { tag: 'meta', attrs: { name: 'twitter:title', content: meta.title } },
     { tag: 'meta', attrs: { name: 'twitter:description', content: meta.description } },
     { tag: 'meta', attrs: { name: 'twitter:image', content: image } },

@@ -3,11 +3,12 @@
 
 export const SITE_URL = 'https://errorr.in';
 export const BRAND = 'Errorr';
-export const DEFAULT_TITLE = 'Industrial SEO & B2B Lead Generation for Manufacturers | Errorr';
+export const DEFAULT_TITLE = 'Industrial SEO & Lead Generation for Manufacturers | Errorr';
 export const DEFAULT_DESCRIPTION =
   'We build search and lead systems for Indian manufacturers. Case studies with real enquiry numbers, not vanity traffic. Book a free 30-minute audit.';
 export const LOGO_PATH = '/favicon.png';
-export const DEFAULT_OG_IMAGE = '/favicon.png';
+export const DEFAULT_OG_IMAGE = '/og-image.png'; // 1200x630
+export const DEFAULT_OG_IMAGE_ALT = 'Errorr: industrial SEO and B2B lead generation for manufacturers';
 
 // Real business details. Leave a field null until you have the verified value:
 // anything null is left out of the structured data instead of being made up.
@@ -70,12 +71,12 @@ export const STATIC_PAGES = {
       'Meet the team behind Errorr: who we are, how we work, and why we focus on measurable enquiries instead of vanity traffic for Indian businesses.',
   },
   '/services/': {
-    title: 'Digital Marketing Services: SEO, Ads, Web & Lead Gen | Errorr',
+    title: 'Digital Marketing Services: SEO, Ads, Websites | Errorr',
     description:
       'SEO, Google Ads, web development, content and conversion optimisation, built to work together for compounding, measurable growth. See every service.',
   },
   '/case-studies/iotaflow/': {
-    title: 'Case Study: Lead Generation for a Flowmeter Manufacturer | Errorr',
+    title: 'Flowmeter Manufacturer Lead Generation Case Study | Errorr',
     description:
       'How we helped Iotaflow, a flowmeter manufacturer, generate qualified leads online: the problem, the strategy, and the results.',
     ogType: 'article',
@@ -84,9 +85,27 @@ export const STATIC_PAGES = {
     title: 'Contact Errorr | Book a Free Marketing Audit',
     description:
       'Call or WhatsApp +91 62875 43232, email info@errorr.in, or book a free 30-minute audit of your website, search visibility and enquiry flow.',
+    faqs: [
+      {
+        q: 'Is the audit really free?',
+        a: 'Yes. It is a 30-minute call with no charge and no obligation to work with us afterwards.',
+      },
+      {
+        q: 'What should I prepare for the audit?',
+        a: 'Your website address, the products or services you most want to sell, and if possible access to your Google Search Console or a screenshot of it. If Search Console is not set up yet, we can help you set it up.',
+      },
+      {
+        q: 'Do you only work with manufacturers?',
+        a: 'Most of our clients are manufacturers and exporters. We also work with startups, law firms and service businesses on SEO, Google Ads and websites.',
+      },
+      {
+        q: 'Do you work with businesses outside India?',
+        a: 'Yes. We work remotely with clients across India and abroad, through calls, WhatsApp and shared reports.',
+      },
+    ],
   },
   '/privacy-policy/': {
-    title: 'Privacy Policy | Errorr',
+    title: 'Privacy Policy: How Errorr Handles Your Data',
     description:
       'How Errorr collects, uses and protects the personal information you share with us through this website and our forms.',
   },

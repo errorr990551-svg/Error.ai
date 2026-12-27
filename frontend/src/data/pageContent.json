@@ -753,7 +753,8 @@
       "/services/industrial-seo/",
       "/compare/indiamart-alternatives/",
       "/services/google-ads/",
-      "/pricing/service/industrial-seo/"
+      "/pricing/service/industrial-seo/",
+      "/services/b2b-lead-generation/for/jigs-and-fixtures/"
     ]
   },
   "/tools/cost-per-enquiry-calculator/": {
@@ -5308,7 +5309,8 @@
       "/digital-marketing/delhi/",
       "/digital-marketing/mumbai/hospitals/",
       "/digital-marketing/ranchi/hospitals/",
-      "/digital-marketing/delhi/upsc-coaching/"
+      "/digital-marketing/delhi/upsc-coaching/",
+      "/digital-marketing/kolkata/hospitals/"
     ]
   },
   "/digital-marketing/delhi/modular-kitchens-interiors/": {
@@ -6654,7 +6656,8 @@
       "/digital-marketing/bangalore/",
       "/digital-marketing/delhi/hospitals/",
       "/digital-marketing/mumbai/hospitals/",
-      "/digital-marketing/ranchi/hospitals/"
+      "/digital-marketing/ranchi/hospitals/",
+      "/digital-marketing/kolkata/hospitals/"
     ]
   },
   "/digital-marketing/bangalore/solar-epc/": {
@@ -8018,6 +8021,1058 @@
       "/digital-marketing/kolkata/jute/",
       "/digital-marketing/bangalore/garment-exporters/",
       "/services/b2b-lead-generation/"
+    ]
+  },
+  "/services/google-ads/": {
+    "title": "Google Ads Management for Manufacturers | Errorr",
+    "description": "Google Ads for Indian manufacturers: campaigns by product line, tight negative keywords, product landing pages and tracking of qualified RFQs, not clicks.",
+    "intro": "Google Ads puts your products in front of buyers at the moment they search for a supplier. For a manufacturer that can mean an enquiry this week rather than in six months, which is why many of our clients run ads while their SEO builds. It can also burn money quickly: industrial searches attract students, job seekers, traders looking for the cheapest price and competitors checking you out. This page explains how we run Google Ads for manufacturers so that the budget goes on buyers who can place an order.",
+    "sections": [
+      {
+        "heading": "Where Google Ads fits for a manufacturer",
+        "body": [
+          "Ads work best for products with clear, commercial searches: \"ss ball valve manufacturer\", \"HDPE pipe supplier Gujarat\", \"custom wire harness manufacturer\", \"industrial chiller for injection moulding\". They work less well for products buyers do not yet know they need, or where only a handful of companies in India would ever buy. We start by looking at which of your product lines have enough search demand, what a click is likely to cost in that category, and what one order is worth to you. If the arithmetic does not work for a product, we say so and leave it out."
+        ]
+      },
+      {
+        "heading": "Campaigns organised by product line and buyer intent",
+        "body": [
+          "A single campaign covering everything a factory makes cannot be controlled. We build separate campaigns or ad groups for each product line, and separate the searches that show buying intent (\"manufacturer\", \"supplier\", \"price\", a specification or size) from research searches (\"what is\", \"how does it work\", \"types of\"). Bids and budgets go to the buying searches first. Domestic and export campaigns are kept apart, because the searches, competition and the value of an enquiry differ.",
+          "Ad copy speaks to engineers and purchase managers: the specifications, materials, certifications, capacity and delivery they care about, with a clear call to request a quote or send a drawing."
+        ]
+      },
+      {
+        "heading": "Negative keywords: where industrial budgets leak",
+        "body": [
+          "Most wasted spend in industrial accounts comes from searches that look relevant but are not: \"jobs\", \"salary\", \"course\", \"pdf\", \"project report\", \"second hand\", \"repair near me\", \"diagram\", \"working principle\" and searches for marketplaces or competitor brands you cannot win. We build a negative keyword list before launch and review the search terms report every week in the first months, adding exclusions as real searches come in. This single habit usually does more for cost per enquiry than any bidding setting."
+        ]
+      },
+      {
+        "heading": "Landing pages that turn clicks into RFQs",
+        "body": [
+          "Sending ad clicks to a home page wastes them. Each campaign should land on a page about that product: what you make, sizes and specifications, materials, standards and certifications, industries served, photographs of real products and the factory, and an RFQ form that accepts a drawing or specification sheet. Phone and WhatsApp should be one tap away on mobile. If those pages do not exist yet, we build them, and the same pages later help your SEO."
+        ]
+      },
+      {
+        "heading": "Tracking that counts enquiries, not clicks",
+        "body": [
+          "We set up conversion tracking for form submissions, calls from ads and the website, and WhatsApp clicks, so every enquiry is tied to the campaign and search that produced it. Where you record enquiries in a CRM or even a shared sheet, we feed back which ones became qualified RFQs or orders. Google's bidding then learns from enquiries that mattered, not from every form fill, and you can see cost per qualified enquiry rather than cost per click."
+        ]
+      },
+      {
+        "heading": "Geography, timing and the junk-lead problem",
+        "body": [
+          "We target the states, cities or countries you can actually serve, and schedule call-focused ads for the hours someone can answer the phone. Broad automated campaign types such as Performance Max and display placements can produce large numbers of cheap, poor leads for B2B products, so we use them only with care, with strong conversion signals in place and close monitoring of lead quality. For most manufacturers, well-built search campaigns come first."
+        ]
+      },
+      {
+        "heading": "Budgets: start narrow, then expand",
+        "body": [
+          "We would rather spend a modest budget well on your three most profitable product lines than spread it thinly across thirty. Once those campaigns produce enquiries at a cost you are happy with, we add products, regions or export markets. During the audit we estimate likely click costs for your keywords using Google's own planning tools, so the starting budget is based on your category rather than a guess."
+        ]
+      },
+      {
+        "heading": "Ads and SEO working together",
+        "body": [
+          "The search terms report shows exactly which phrases buyers use and which of them produce enquiries. We use that data to decide which pages to write for SEO. As organic rankings grow for a product, ad spend on it can often be reduced and moved to products where you do not yet rank. Our published case study, Iotaflow, a flow meter manufacturer, is an SEO engagement that produced more than 300 enquiries over two years; ads are the way to start getting enquiries while that kind of organic growth builds."
+        ]
+      },
+      {
+        "heading": "What you get every month",
+        "body": [
+          "A short report showing spend, enquiries, cost per qualified enquiry, the searches that produced them, what we changed and what we will test next. We also flag lead-quality problems early, so you are never paying for weeks of irrelevant calls before anyone notices."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we look at your current account if you have one, your website's product pages and tracking, and the product lines you most want to sell, and tell you whether ads make sense for them. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How much should a manufacturer spend on Google Ads?",
+        "a": "It depends on click costs in your category and the value of an order. We estimate click costs for your keywords during the audit and recommend starting with a focused budget on a few profitable product lines."
+      },
+      {
+        "q": "Why do industrial Google Ads get so many irrelevant enquiries?",
+        "a": "Usually because of missing negative keywords, broad automated campaign types and landing on the home page. A strict negative list, product landing pages and tracking qualified enquiries fix most of it."
+      },
+      {
+        "q": "Should manufacturers use Performance Max?",
+        "a": "Only with care. It can produce many cheap but poor B2B leads. We start with search campaigns and add automated types once strong conversion tracking is in place."
+      },
+      {
+        "q": "Can Google Ads bring export enquiries?",
+        "a": "Yes, for products with search demand abroad. Export campaigns are kept separate, with country targeting, English landing pages that show standards and shipping capability, and their own budgets."
+      },
+      {
+        "q": "Should the Google Ads account be in our company's name?",
+        "a": "Yes. The account should belong to your business, with your agency given access, so your data and history stay with you whoever manages it."
+      },
+      {
+        "q": "How soon do Google Ads produce enquiries?",
+        "a": "Often within the first weeks once campaigns are live, though the first month or two are spent refining keywords, negatives and landing pages to bring cost per qualified enquiry down."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/website-design/",
+      "/services/b2b-lead-generation/",
+      "/tools/cost-per-enquiry-calculator/",
+      "/compare/indiamart-is-worth-it/"
+    ]
+  },
+  "/services/website-design/": {
+    "title": "Industrial Website Design for Manufacturers | Errorr",
+    "description": "Websites for Indian manufacturers that engineers can decide from: a page per product, specs and datasheets, RFQ forms with drawing upload, SEO built in.",
+    "intro": "An industrial website has one job: help an engineer or purchase manager decide that you can make what they need, and make it easy for them to ask for a quotation. Most manufacturer websites fail at this. They have a home page with a slider, an \"about us\", a list of machines and a contact form, and very little that a buyer can use to shortlist a supplier. This page explains how we design and build websites for manufacturers so that they win enquiries and rank on Google.",
+    "sections": [
+      {
+        "heading": "What industrial buyers look for on your website",
+        "body": [
+          "Buyers arrive with a requirement: a product, a size or rating, a material, a standard, a quantity, a delivery location. In the first minute they want to see whether you make it, the range of sizes and specifications, which standards and certifications apply, which industries and companies you already supply, and evidence that your factory is real: photographs of products, machines, testing and people. If they cannot find these quickly, they go back to Google or to a marketplace."
+        ]
+      },
+      {
+        "heading": "A structure built around products and applications",
+        "body": [
+          "We plan the site around how buyers search: a page for every product or product family, with specifications, drawings, materials, options and downloadable datasheets; pages for applications and industries (\"valves for water treatment plants\", \"castings for the railway sector\"); and pages that answer the technical questions buyers ask before they buy. Each page targets the searches buyers actually make, which is why the same structure serves both visitors and SEO."
+        ]
+      },
+      {
+        "heading": "Fast, clean and easy for Google to read",
+        "body": [
+          "Many industrial sites are slow, especially on mobile phones used on the shop floor or at a site. We build pages that load quickly, serve real HTML that search engines can read without running scripts, use clean addresses that end consistently, and include structured data that describes your organisation, products and FAQs. Sitemaps, canonical tags, redirects and image sizes are handled as part of the build rather than fixed afterwards. This website is built the same way."
+        ]
+      },
+      {
+        "heading": "RFQ forms and contact paths that buyers actually use",
+        "body": [
+          "A good RFQ form asks for the essentials and nothing more: product, quantity, specification or drawing upload, delivery location and contact details. Phone and WhatsApp buttons sit on every page, and every product page has its own call to action. Each form, call and WhatsApp click is tracked, so you can see which pages and searches produce enquiries."
+        ]
+      },
+      {
+        "heading": "Content written from your engineers' knowledge",
+        "body": [
+          "Templates and stock photographs do not win industrial buyers. We interview your team, use your catalogues and drawings, and, where your website already has traffic, read your Google Search Console data to find the questions buyers ask. Then we write pages that answer them in plain, precise language. We ask for real photographs of products, processes, inspection and dispatch, because buyers trust what they can see."
+        ]
+      },
+      {
+        "heading": "Ready for export buyers",
+        "body": [
+          "If you sell abroad or want to, the website must work for overseas buyers too: clear English, the international standards you meet, metric and imperial units where buyers expect them, export experience and the countries you ship to, packing and documentation, and contact details that work across time zones. We can add country or region pages where there is enough demand."
+        ]
+      },
+      {
+        "heading": "Redesigning without losing your Google rankings",
+        "body": [
+          "A redesign is the most common way manufacturers lose search traffic overnight, usually because page addresses change without redirects. Before we touch anything, we record which pages bring traffic and enquiries, keep their addresses where possible, map every old address to its new page with permanent redirects, and check Search Console after launch for errors and pages that dropped out of the index."
+        ]
+      },
+      {
+        "heading": "How a website project runs",
+        "body": [
+          "We agree the products and markets that matter most, plan the page structure, collect information and photographs, write the content, design and build the site, test it on phones and slow connections, set up tracking, and launch with redirects and a submitted sitemap. After launch we review enquiries and search data and keep improving the pages that matter. The pace mostly depends on how quickly product information and photographs can be gathered."
+        ]
+      },
+      {
+        "heading": "Proof from our own work",
+        "body": [
+          "Our published case study is Iotaflow, a flow meter manufacturer, where two years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh. That work included technical fixes and rebuilt product pages, the same foundations described here. You can read the full case study on this site."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we review your current website, how fast it is, how Google sees it, which pages bring enquiries and what is missing for your most important products. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What should a manufacturing company website include?",
+        "a": "A page for every product with specifications and datasheets, application and industry pages, certifications, real photographs of products and the factory, clear RFQ forms with drawing upload, phone and WhatsApp contact, and tracking for every enquiry."
+      },
+      {
+        "q": "Will redesigning our website hurt our Google rankings?",
+        "a": "It can if page addresses change without redirects. We record which pages bring traffic, keep addresses where possible, redirect every old page to its new one and monitor Search Console after launch."
+      },
+      {
+        "q": "Should we show prices on an industrial website?",
+        "a": "Most manufacturers quote by specification and quantity, so prices are usually not shown. Clear specifications, minimum order quantities and a fast quotation process matter more."
+      },
+      {
+        "q": "Can you write the content for our website?",
+        "a": "Yes. We interview your team, use your catalogues and drawings and your search data, then write the pages. Your engineers review them for technical accuracy before they go live."
+      },
+      {
+        "q": "Do we need a separate website for export buyers?",
+        "a": "Usually not. Clear English, international standards, export experience and country pages where demand justifies them can be part of one website."
+      },
+      {
+        "q": "Who should own the domain and hosting?",
+        "a": "Your company. Keep the domain, hosting and analytics accounts in your business name, with your agency given access."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/google-ads/",
+      "/services/export-marketing/",
+      "/case-studies/iotaflow/",
+      "/services/industrial-seo/for/cnc-machining/"
+    ]
+  },
+  "/services/linkedin-abm/": {
+    "title": "LinkedIn ABM for Manufacturers | Errorr",
+    "description": "LinkedIn ABM for Indian manufacturers: named target accounts, buying committees mapped, founder-led content, careful outreach and LinkedIn ads.",
+    "intro": "Some manufacturers do not need thousands of buyers. They need the right two hundred: the OEMs, EPC contractors, distributors or plant owners whose orders would change their business. For them, waiting to be found on Google is not enough. Account-based marketing on LinkedIn means choosing those companies by name, finding the people inside them who influence purchasing, and earning their attention with relevant content and careful outreach. This page explains how we run LinkedIn ABM for manufacturers.",
+    "sections": [
+      {
+        "heading": "When ABM makes sense for a manufacturer",
+        "body": [
+          "ABM suits businesses with high order values, long buying cycles and a buyer universe small enough to list: a forging company targeting tractor and commercial vehicle makers, a cable manufacturer targeting EPC contractors and utilities, a component maker trying to get on approved vendor lists at specific OEMs. If your buyers are thousands of small businesses who search when they need something, SEO and Google Ads are usually a better first step."
+        ]
+      },
+      {
+        "heading": "Building the target account list",
+        "body": [
+          "We start from your best existing customers and work outwards: which industries, company sizes and locations they share, and which similar companies you do not yet supply. We use LinkedIn's own search tools, industry association directories, trade fair exhibitor lists and your sales team's knowledge to build a list of named accounts, then prioritise it by fit and order potential. A focused list of a few hundred companies is easier to work properly than an unfocused list of thousands."
+        ]
+      },
+      {
+        "heading": "Mapping the buying committee",
+        "body": [
+          "Industrial purchases are rarely decided by one person. Purchase managers negotiate, design and R&D engineers specify, quality teams approve suppliers, and plant heads or directors sign off. For each target account we identify the roles that matter for your product and the people in those roles, so that your message reaches the engineer who writes the specification as well as the buyer who places the order."
+        ]
+      },
+      {
+        "heading": "Profiles that earn trust before the first message",
+        "body": [
+          "Before anyone accepts a connection request, they look at the profile. We help you improve your company page and the profiles of your founder and sales team: a clear statement of what you make and for whom, the industries and companies you supply, certifications, and posts that show your plant and expertise. People prefer to talk to a person who knows the product rather than a logo."
+        ]
+      },
+      {
+        "heading": "Content that engineers and buyers want to read",
+        "body": [
+          "Useful posts beat promotional ones: how you solved a tolerance problem on a difficult part, what to check when approving a casting supplier, a short video of a test or inspection, a new machine or capability and what it lets you make. Posting consistently from the founder's or a senior engineer's profile, with the company page sharing, builds familiarity with the people on your target list before and during outreach."
+        ]
+      },
+      {
+        "heading": "Outreach without spam",
+        "body": [
+          "Connection requests and messages are written for each role and industry, refer to something relevant to the person's company, and offer something useful rather than a catalogue. Follow-ups are spaced out and stop when someone is not interested. We do not use the kind of automation tools that send hundreds of generic messages a day: LinkedIn's user agreement prohibits many of them, they can get profiles restricted, and buyers recognise them instantly."
+        ]
+      },
+      {
+        "heading": "LinkedIn ads for target accounts",
+        "body": [
+          "LinkedIn lets you upload a list of companies and show ads only to people who work there, filtered by function and seniority. We use this to put case examples, capability documents and datasheets in front of your target accounts, and lead gen forms that pre-fill contact details for those ready to talk. LinkedIn ads cost more per click than many channels, so they are reserved for accounts where a single order justifies the spend."
+        ]
+      },
+      {
+        "heading": "Working with your sales team",
+        "body": [
+          "ABM only works if conversations are picked up quickly by someone who can talk about the product. We agree how replies and meeting requests are handed to your sales team, keep a shared record of each account's status and contacts, and adjust the list and messages based on what sales hears in those conversations."
+        ]
+      },
+      {
+        "heading": "How we measure ABM",
+        "body": [
+          "Likes and followers are not the goal. We report on what matters for target accounts: connections with the right roles, replies, meetings booked, RFQs received, supplier registrations started and, over time, orders. Because ABM cycles are long, we look at progress account by account rather than expecting large numbers in the first month."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we look at your current customers, the accounts you most want to win, your company and founder profiles, and whether ABM, SEO or ads should come first for your business. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is LinkedIn useful for Indian manufacturers?",
+        "a": "Yes, when the buyers are identifiable companies such as OEMs, EPC contractors and large distributors. Purchase, engineering and quality people at those companies are active on LinkedIn."
+      },
+      {
+        "q": "Do we need LinkedIn ads, or is outreach enough?",
+        "a": "Many campaigns start with profiles, content and outreach. Ads are added for high-value accounts where showing capability documents to the whole buying committee justifies the cost."
+      },
+      {
+        "q": "How many target accounts should we start with?",
+        "a": "Usually a focused list of a few hundred companies, prioritised by fit and order potential, so each one gets proper research and follow-up."
+      },
+      {
+        "q": "Does our founder need to post on LinkedIn?",
+        "a": "It helps a great deal. Buyers respond better to a knowledgeable person than to a company page, and we can help plan and draft posts so it takes little of the founder's time."
+      },
+      {
+        "q": "Are LinkedIn automation tools safe to use?",
+        "a": "Many are prohibited by LinkedIn's user agreement and can get profiles restricted. They also produce generic messages that buyers ignore, so we do not rely on them."
+      },
+      {
+        "q": "How long does LinkedIn ABM take to produce orders?",
+        "a": "Conversations and meetings can start within weeks, but industrial supplier approvals and first orders often take months, so ABM suits businesses prepared for longer cycles."
+      },
+      {
+        "q": "Can LinkedIn ABM reach export buyers?",
+        "a": "Yes. Procurement and engineering teams abroad use LinkedIn widely, so target lists can include overseas OEMs, EPC contractors and distributors, with messages adapted to each market and time zone."
+      }
+    ],
+    "links": [
+      "/services/b2b-lead-generation/",
+      "/services/export-marketing/",
+      "/services/google-ads/",
+      "/services/industrial-seo/",
+      "/services/industrial-seo/for/forging/"
+    ]
+  },
+  "/services/industrial-seo/for/injection-moulding/": {
+    "title": "SEO for Injection Moulding Companies in India | Errorr",
+    "description": "SEO for plastic injection moulders and mould makers: pages for parts, polymers, tooling and industries that win OEM buyers searching for a moulding partner.",
+    "intro": "Injection moulding buyers are rarely looking for \"a moulder\". They are looking for someone who can mould a particular part in a particular polymer, build or maintain the tool, hold the tolerances and cosmetic finish they need, and supply reliably at their volumes. SEO for an injection moulding company means appearing for those specific searches and showing, on the first visit, that you have done similar work. This page explains how we approach it.",
+    "sections": [
+      {
+        "heading": "How moulding buyers search",
+        "body": [
+          "Searches combine a part, a material or a process with an intent: \"PP injection moulded components manufacturer\", \"glass filled nylon moulding\", \"insert moulding brass inserts\", \"two shot moulding supplier India\", \"plastic enclosure moulding for electronics\", \"medical grade injection moulding\", \"custom plastic parts manufacturer Pune\". Buyers from appliance, automotive, electrical, packaging and medical companies each use their own vocabulary. Your website needs pages that match it."
+        ]
+      },
+      {
+        "heading": "Pages for processes, polymers and tooling",
+        "body": [
+          "We build a page for each process you offer, such as conventional injection moulding, insert moulding, overmoulding, two-shot moulding, gas-assisted moulding or cleanroom moulding, with the machine tonnage range, shot weights and part sizes you handle. Material pages cover the polymers you run regularly, from PP, ABS and HDPE to polycarbonate, nylon and glass-filled or flame-retardant grades, explaining typical applications and the properties buyers ask about.",
+          "Tooling deserves its own section. Many buyers choose a moulder partly on mould design and toolroom capability: in-house or partner toolroom, mould flow analysis, steel grades, hot runner experience, single and multi-cavity tools, and how you handle tool maintenance and ownership. Saying this clearly removes a common doubt."
+        ]
+      },
+      {
+        "heading": "Industry pages for the sectors you supply",
+        "body": [
+          "An appliance buyer and a medical device buyer want different reassurances. Pages for each industry you serve, such as automotive interiors and under-bonnet parts, electrical switchgear and enclosures, home appliances, packaging, or healthcare, show the kinds of parts you mould for that sector, the quality systems and documentation you provide, and relevant certifications. These pages also rank for searches that combine the industry and the process."
+        ]
+      },
+      {
+        "heading": "Quality evidence buyers check",
+        "body": [
+          "Moulding buyers worry about flash, sink marks, warpage, colour consistency and dimensional stability across long runs. Show how you control them: material drying, process parameter records, first-article and in-process inspection, measuring equipment, and any certifications you hold. Photographs of real parts in different finishes, with client permission, do more than any claim."
+        ]
+      },
+      {
+        "heading": "Our method: start from your Search Console data",
+        "body": [
+          "If your website already gets some impressions, Google Search Console shows the exact searches buyers typed before seeing you, including many long, specific ones that no keyword tool lists. We filter those searches by part, polymer, process and industry to find what buyers want and where you appear on page two or three. Those become the first pages we write or improve, because demand is already proven."
+        ]
+      },
+      {
+        "heading": "Moulding clusters and local buyers",
+        "body": [
+          "Many buyers want a moulder near their assembly plant to keep logistics simple and visits easy. If you are in or near a manufacturing cluster such as Pune, Chennai, Ahmedabad, Vapi and Daman, Noida, Bhiwadi or Bangalore, we make sure your location and the regions you deliver to are clear on your pages and your Google Business Profile, so you appear for searches that include a city or state."
+        ]
+      },
+      {
+        "heading": "From visit to RFQ",
+        "body": [
+          "Moulding enquiries usually start with a drawing or a sample. Your RFQ form should accept 2D drawings and 3D files, ask for annual volume, material and finish, and offer an NDA if buyers need one. A quick acknowledgement and a realistic quotation date make a strong first impression. We track each RFQ by the page and search that produced it, so you know which content earns business."
+        ]
+      },
+      {
+        "heading": "SEO alongside marketplaces and ads",
+        "body": [
+          "Marketplace leads for moulding are often price-driven and shared with many suppliers. SEO brings buyers who found you for a specific capability and are more likely to value tooling skill and quality. Google Ads can bring enquiries while SEO builds, using the same product and process pages as landing pages."
+        ]
+      },
+      {
+        "heading": "Design support and material advice",
+        "body": [
+          "Many buyers, especially product startups and companies moving parts from metal to plastic, need help before they need a quote: choosing a polymer, adding draft angles, ribs and bosses, reducing wall thickness variation, or deciding where gates and parting lines should go. If your team offers design-for-moulding advice, show it with a page explaining the help you give and examples of parts you improved. Articles answering common questions, such as how to choose between ABS and polycarbonate for an enclosure, or how much a mould's cavity count affects part price, attract these buyers early and bring enquiries from people who already trust your expertise."
+        ]
+      },
+      {
+        "heading": "Proof",
+        "body": [
+          "Our published case study is Iotaflow, a flow meter manufacturer, where two years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh. The approach was the one described on this page: find what buyers search, build pages that answer it, and track every enquiry to its source."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we review your website, the searches you already appear for, and the parts, polymers and industries you most want to win, then show you which pages to build first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can an injection moulding company get more enquiries online?",
+        "a": "Build pages for each process, polymer, tooling capability and industry you serve, show real parts and quality controls, make RFQs with drawing upload easy, and use Search Console data to find the searches buyers already make."
+      },
+      {
+        "q": "Should moulders mention toolroom capability on their website?",
+        "a": "Yes. Many buyers choose a moulder partly on mould design, toolroom capability and tool maintenance, so explaining it clearly removes a common doubt."
+      },
+      {
+        "q": "Do industry pages help a moulding company rank?",
+        "a": "They do. Buyers search with their industry in mind, and pages for automotive, electrical, appliance or medical moulding match those searches and answer sector-specific concerns."
+      },
+      {
+        "q": "Is IndiaMART enough for an injection moulder?",
+        "a": "It can bring enquiries, often price-driven and shared with many suppliers. SEO builds a source of buyers who found you for a specific capability."
+      },
+      {
+        "q": "How long does SEO take for a moulding company?",
+        "a": "Rankings usually start moving within a few months of publishing strong pages, and enquiries build over the following months as more pages rank."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/industrial-seo/for/die-casting/",
+      "/services/industrial-seo/for/auto-components/",
+      "/services/google-ads/",
+      "/case-studies/iotaflow/"
+    ]
+  },
+  "/services/industrial-seo/for/die-casting/": {
+    "title": "SEO for Die Casting Companies in India | Errorr",
+    "description": "SEO for aluminium and zinc die casters: pages for HPDC, gravity and low-pressure casting, alloys, machining and sectors, built to win OEM and export buyers.",
+    "intro": "Die casting buyers know what they need: an aluminium housing, a zinc component, a thin-walled part with a certain finish, cast and machined to a drawing, at a certain annual volume. They search for suppliers who have done that before. SEO for a die casting company is about being found for those precise needs and proving capability quickly, so that a sourcing engineer adds you to the RFQ list. This page explains how we do it.",
+    "sections": [
+      {
+        "heading": "What die casting buyers type into Google",
+        "body": [
+          "Typical searches include \"aluminium pressure die casting manufacturer\", \"HPDC parts supplier India\", \"gravity die casting aluminium\", \"zinc die casting components\", \"die cast motor housing\", \"LM6 casting\", \"ADC12 die casting supplier\", and searches combining a part with an industry such as two-wheeler, electrical, lighting or pumps. Many buyers add \"cast and machined\" or \"with CNC machining\" because they want one supplier for both."
+        ]
+      },
+      {
+        "heading": "Process pages that show what you can cast",
+        "body": [
+          "We create pages for each process you run, whether high-pressure die casting, gravity die casting, low-pressure die casting or zinc hot-chamber casting, with machine tonnage ranges, part weight and size limits, wall thicknesses you achieve and typical tolerances. Explaining which process suits which part, and why, helps buyers who are still deciding and positions you as an expert rather than a vendor."
+        ]
+      },
+      {
+        "heading": "Alloys, finishing and machining",
+        "body": [
+          "Alloy pages explain the grades you cast regularly, such as common aluminium alloys used in Indian and Japanese standards and zinc alloys, with their typical properties and applications. Finishing pages cover shot blasting, powder coating, anodising where suitable, painting and impregnation for pressure-tight parts. If you machine castings in-house, a page on your CNC capacity and the precision you hold on machined faces wins buyers who want a single source."
+        ]
+      },
+      {
+        "heading": "Proving quality and soundness",
+        "body": [
+          "Porosity, cold shuts, shrinkage and dimensional variation are what buyers fear most in castings. Describe how you prevent and detect them: die design and simulation, process control, X-ray or other inspection, leak testing for pressure-tight parts, spectro analysis of melt chemistry, CMM inspection and the documentation you provide. Certifications and approvals from OEM customers, where you can mention them, add weight."
+        ]
+      },
+      {
+        "heading": "Tooling and new part development",
+        "body": [
+          "New parts need dies, and buyers want to know how long development takes, who designs and owns the die, how samples are approved and what die life to expect. A page explaining your die design, toolroom or toolmaking partners, sampling process and typical development stages shows that new parts are handled in an organised way. It is often the page that decides whether a buyer sends a drawing."
+        ]
+      },
+      {
+        "heading": "Search Console: the questions buyers already ask",
+        "body": [
+          "If your site has some traffic, Search Console shows the searches you already appear for. We group them by process, alloy, part type and industry, and look for searches where you sit just off page one. Those are the quickest wins: a better page for a search buyers already make. New pages are then planned for the parts and sectors you most want to grow."
+        ]
+      },
+      {
+        "heading": "Sector pages: automotive, electrical, lighting and more",
+        "body": [
+          "Die casters supply two-wheeler and passenger vehicle makers, electrical and motor manufacturers, lighting, telecom, pumps and compressors, and increasingly electric vehicle components such as housings and heat sinks. Pages for the sectors you serve, showing the part types you cast for each and the documentation you provide, rank for sector searches and reassure buyers who want a supplier who understands their requirements."
+        ]
+      },
+      {
+        "heading": "Export buyers",
+        "body": [
+          "Many Indian die casters export to Europe and North America. Export buyers search in English with international material designations and want to see export experience, packing, documentation and communication capability. Pages written for them, with clear contact paths for overseas enquiries, open a market that marketplaces rarely reach well."
+        ]
+      },
+      {
+        "heading": "Answering cost, volume and lead time questions",
+        "body": [
+          "Buyers comparing die casting with machining from solid, sand casting or forging want to know when die casting makes sense: the annual volumes that justify a die, how die cost is amortised, typical lead times for first samples, and how part price changes with weight, complexity and finishing. You do not need to publish prices to answer these questions well. A page that explains the factors honestly, with examples of parts that moved to die casting and why, attracts engineers at the decision stage and filters out enquiries for volumes you cannot serve economically.",
+          "The same page can explain what information you need for a quotation: drawings or 3D models, alloy, annual quantity, finishing and machining requirements, and quality documentation expected. Clear guidance here produces complete RFQs and faster quotations."
+        ]
+      },
+      {
+        "heading": "Proof",
+        "body": [
+          "Our published case study is Iotaflow, a flow meter manufacturer, where two years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh. The approach was the one described on this page: find what buyers search, build pages that answer it, and track every enquiry to its source."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we look at your website, what you rank for today, and the parts and sectors you want more of, then show which process, alloy and sector pages to build first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can a die casting company get more enquiries online?",
+        "a": "Publish pages for each casting process, alloy, finishing and machining capability, explain quality control and new part development, add sector pages, and make RFQs with drawing upload easy."
+      },
+      {
+        "q": "Should die casters show machining capability on their website?",
+        "a": "Yes. Many buyers want parts cast and machined by one supplier, and a clear machining page wins those enquiries."
+      },
+      {
+        "q": "What quality information do casting buyers look for?",
+        "a": "How you prevent and detect porosity and defects, inspection methods such as X-ray, leak testing and CMM, melt chemistry checks, certifications and the documents supplied with parts."
+      },
+      {
+        "q": "Can SEO bring export enquiries for die castings?",
+        "a": "Yes. Pages written for overseas buyers, with international material designations, export experience and shipping details, attract importers and OEMs searching for Indian suppliers."
+      },
+      {
+        "q": "Do we need a page for EV components?",
+        "a": "If you cast or want to cast housings, heat sinks or other EV parts, a dedicated page helps you appear for those searches and shows you understand the requirements."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/industrial-seo/for/injection-moulding/",
+      "/services/industrial-seo/for/forging/",
+      "/services/export-marketing/",
+      "/digital-marketing/kolkata/engineering-foundries/"
+    ]
+  },
+  "/services/industrial-seo/for/forging/": {
+    "title": "SEO for Forging Companies in India | Errorr",
+    "description": "SEO for closed die, open die and ring rolling forgers: pages for parts, steels, weight ranges, heat treatment and testing that win OEM and export buyers.",
+    "intro": "Forging buyers are engineers and sourcing managers who need a part that will not fail: a crankshaft, a flange, a gear blank, a hub, a valve body, a ring for a bearing or a wind turbine. They look for forgers with the right process, press capacity, material experience and testing. SEO for a forging company means appearing for those specific searches and making your capability easy to verify. This page explains how we approach it.",
+    "sections": [
+      {
+        "heading": "Searches that bring forging enquiries",
+        "body": [
+          "Buyers search with process, part and material together: \"closed die forging manufacturer India\", \"open die forging supplier\", \"seamless rolled ring forging\", \"alloy steel forgings for oil and gas\", \"forged flanges manufacturer\", \"hot forging automotive parts\", \"stainless steel forging Rajkot\", \"forged crankshaft supplier\". Export buyers add standards and grades. Each of these deserves a page that answers it directly."
+        ]
+      },
+      {
+        "heading": "Capability pages by process and weight range",
+        "body": [
+          "Forging capability is defined by process and size. We build pages for closed die, open die, upset and ring rolling forging, as applicable, each stating hammer or press capacities, the weight range of parts, maximum dimensions, ring diameters and the types of components you produce. Buyers use these pages to decide in seconds whether to send a drawing."
+        ]
+      },
+      {
+        "heading": "Material and heat treatment pages",
+        "body": [
+          "Material pages explain the carbon, alloy and stainless steels and other metals you forge, the standards they follow and their typical applications. Heat treatment matters as much as the forging itself, so a page describing normalising, hardening and tempering, quench and temper, solution annealing and the furnace capacities and controls you have answers questions that buyers otherwise have to ask by email."
+        ]
+      },
+      {
+        "heading": "Testing, traceability and certifications",
+        "body": [
+          "Forgings often go into safety-critical applications, so buyers check testing closely: chemical analysis, mechanical testing, impact testing, ultrasonic and magnetic particle inspection, grain flow and macro-etch checks, and full traceability from heat number to finished part. Describe your in-house laboratory and third-party inspection arrangements, the certificates you supply, and approvals from industry bodies or customers where relevant."
+        ]
+      },
+      {
+        "heading": "Machining and supply in finished condition",
+        "body": [
+          "Many buyers prefer forgings delivered rough machined or fully machined. If you machine in-house, a page on your machining capacity, the tolerances you hold and how you inspect finished parts expands the searches you appear for and the value of each order."
+        ]
+      },
+      {
+        "heading": "Industries: automotive, oil and gas, power and more",
+        "body": [
+          "Forgers serve automotive and tractor makers, earthmoving and mining equipment, oil and gas, power generation, railways, defence and general engineering. Pages for each sector you supply, describing the parts you forge for it, the standards and documentation involved and your experience, rank for sector searches and speak to the concerns of that sector's engineers."
+        ]
+      },
+      {
+        "heading": "Using Search Console to choose what to write",
+        "body": [
+          "Search Console records the searches that already show your website. For forging sites these often include specific part names, grades and sizes. We sort them to find demand you are close to capturing, then improve or create pages for those searches first, before moving on to new parts and markets you want to win."
+        ]
+      },
+      {
+        "heading": "Forging clusters and export markets",
+        "body": [
+          "India's forging industry is concentrated in clusters such as Pune, Rajkot, Ludhiana and Jalandhar, Chennai and the Delhi NCR belt, and many forgers export a large share of their output. Clear location information helps domestic buyers who prefer nearby suppliers, while export pages covering the standards you supply to, inspection, packing and shipping help overseas OEMs and distributors find and trust you."
+        ]
+      },
+      {
+        "heading": "Converting parts from casting or fabrication to forging",
+        "body": [
+          "Some of the most valuable forging enquiries come from engineers considering a switch: replacing a casting that keeps failing, a welded fabrication that is expensive to make, or a part machined from bar with heavy material loss. They search for comparisons such as forging versus casting strength, or when closed die forging becomes economical. Pages that explain the advantages of forging honestly, including grain flow, strength and reliability, along with the volumes and part shapes where forging pays off, reach these engineers early.",
+          "Add examples of conversions you have done, with client permission or described in general terms, and explain the development steps from drawing review and die design to samples and approval. Engineers who understand the path are far more willing to send a drawing."
+        ]
+      },
+      {
+        "heading": "Proof",
+        "body": [
+          "Our published case study is Iotaflow, a flow meter manufacturer, where two years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh. The approach was the one described on this page: find what buyers search, build pages that answer it, and track every enquiry to its source."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we review your website, your current search visibility, and the parts, materials and industries you want more of, then show which capability and material pages to build first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can a forging company get more enquiries online?",
+        "a": "Publish pages for each forging process with capacities and weight ranges, materials and heat treatment, testing and traceability, machining and industries served, and make it easy to send drawings."
+      },
+      {
+        "q": "What do forging buyers check on a supplier's website?",
+        "a": "Process and press capacity, weight and size ranges, materials and standards, heat treatment, testing facilities, traceability, certifications and experience in their industry."
+      },
+      {
+        "q": "Should forgers mention testing facilities online?",
+        "a": "Yes. Buyers of safety-critical parts check testing and traceability closely, and describing your laboratory and certificates removes a major doubt."
+      },
+      {
+        "q": "Can SEO help forging companies export?",
+        "a": "Yes. Export pages with international standards, inspection, packing and shipping details attract overseas OEMs and distributors searching for Indian forging suppliers."
+      },
+      {
+        "q": "Is LinkedIn useful for forging companies?",
+        "a": "Often, because buyers are identifiable OEMs. Many forgers combine SEO with targeted LinkedIn outreach to engineering and purchase teams at named accounts."
+      },
+      {
+        "q": "Should forging companies publish weight and size ranges?",
+        "a": "Yes. Weight ranges, maximum dimensions and ring diameters let buyers decide quickly whether to send a drawing, and they reduce enquiries you cannot take."
+      },
+      {
+        "q": "How long does SEO take for a forging company?",
+        "a": "Rankings for specific parts and materials usually start moving a few months after strong pages go live, and enquiries build as more capability, material and industry pages rank."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/industrial-seo/for/die-casting/",
+      "/services/linkedin-abm/",
+      "/services/export-marketing/",
+      "/digital-marketing/delhi/auto-components/"
+    ]
+  },
+  "/services/industrial-seo/for/sheet-metal-fabrication/": {
+    "title": "SEO for Sheet Metal Fabrication Companies | Errorr",
+    "description": "SEO for sheet metal fabricators: pages for laser cutting, bending, welding, enclosures and panels, with capacities and finishes that turn searches into RFQs.",
+    "intro": "Sheet metal buyers range from an electrical panel builder needing enclosures every month to a machinery maker needing guards, brackets and chassis, to a startup needing fifty prototype housings. They search for fabricators who can cut, bend, weld and finish what they need, at their volumes, close enough to deliver. SEO for a sheet metal fabrication company means appearing for those searches and showing capability clearly. This page explains how we approach it.",
+    "sections": [
+      {
+        "heading": "What sheet metal buyers search for",
+        "body": [
+          "Searches combine a process, a product or a material: \"laser cutting services near me\", \"CNC sheet metal bending\", \"sheet metal enclosure manufacturer\", \"electrical panel fabrication\", \"stainless steel sheet metal fabrication\", \"powder coated sheet metal parts\", \"precision sheet metal components Chennai\". Product searches such as control panels, racks, kiosks, cabinets and machine guards often bring the most valuable repeat buyers."
+        ]
+      },
+      {
+        "heading": "Process pages with real capacities",
+        "body": [
+          "We build pages for each process: laser or plasma cutting with the sheet sizes and thicknesses you handle for mild steel, stainless and aluminium; press brake bending with tonnage and bend length; punching; welding methods such as MIG, TIG and spot welding; hardware insertion; and assembly. Stating real capacities lets buyers qualify you without a phone call and filters out enquiries you cannot take."
+        ]
+      },
+      {
+        "heading": "Product pages for the things you make repeatedly",
+        "body": [
+          "Most fabricators have a few product types they make well and often: electrical enclosures and panel boxes, server and telecom racks, machine guards and covers, chassis and frames, ducting, kiosks or retail fixtures. A page for each, with sizes, materials, finishes, protection ratings where relevant and photographs of finished work, ranks for product searches and attracts buyers with ongoing requirements rather than one-off jobs."
+        ]
+      },
+      {
+        "heading": "Finishing and assembly",
+        "body": [
+          "Buyers prefer a single supplier who delivers finished, ready-to-fit parts. Pages on powder coating, painting, plating and other finishes you offer, along with assembly, wiring support or packing, increase the value of each enquiry. Explain colour options, coating thickness checks and how you protect finished parts in transit."
+        ]
+      },
+      {
+        "heading": "Prototypes, batches and production runs",
+        "body": [
+          "Some buyers need one prototype, others thousands of parts a month. Say clearly what you are set up for: quick-turn prototypes, low-volume batches, or high-volume production with dedicated tooling. Pages for each attract the right buyers, and a fast quote process for prototypes can turn small first jobs into long-term production orders."
+        ]
+      },
+      {
+        "heading": "Quality and drawings",
+        "body": [
+          "Sheet metal buyers worry about dimensional accuracy, weld quality, flatness, burrs and coating defects. Describe your inspection equipment and checks, how you work from 2D drawings and 3D models, whether you help with design for manufacturing, and certifications you hold. Buyers who see that you will catch problems in their drawings before cutting metal value that highly."
+        ]
+      },
+      {
+        "heading": "Local SEO matters more for fabricators",
+        "body": [
+          "Fabricated parts are bulky and often needed quickly, so many buyers choose suppliers within delivery range. A complete Google Business Profile with your exact location, services, photographs and reviews, plus pages naming the industrial areas and cities you serve, wins \"near me\" and city searches. For fabricators, local search is often the fastest source of enquiries."
+        ]
+      },
+      {
+        "heading": "Choosing pages from real search data",
+        "body": [
+          "Search Console shows the searches your site already appears for, often including specific products, materials and nearby locations. We look for searches where you are close to the first page and improve those pages first, then plan new product and process pages based on what buyers search and what you most want to make."
+        ]
+      },
+      {
+        "heading": "Reviews and photographs win local buyers",
+        "body": [
+          "Because so many sheet metal buyers choose suppliers nearby, your Google Business Profile often decides who gets the call. Add photographs of your machines, your shop floor and finished products regularly, list your services and the areas you cover, and keep hours and contact details accurate. Ask satisfied customers for a review that mentions what you made for them, such as enclosures, frames or laser cut parts, because those words help you appear for the same searches.",
+          "Reply to every review, including critical ones, briefly and professionally. Buyers read replies to judge how a supplier handles problems, which matters a great deal when parts are needed on a tight schedule."
+        ]
+      },
+      {
+        "heading": "Proof",
+        "body": [
+          "Our published case study is Iotaflow, a flow meter manufacturer, where two years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh. The approach was the one described on this page: find what buyers search, build pages that answer it, and track every enquiry to its source."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we review your website and Google profile, the searches you appear for, and the products and processes you want more of, then show which pages to build first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can a sheet metal fabrication company get more enquiries?",
+        "a": "Publish process pages with real capacities, product pages for what you make repeatedly, finishing and assembly pages, keep a strong Google Business Profile for local searches, and make RFQs with drawing upload easy."
+      },
+      {
+        "q": "Is local SEO important for fabricators?",
+        "a": "Very. Fabricated parts are bulky and often needed quickly, so buyers prefer nearby suppliers and search with \"near me\" or a city name."
+      },
+      {
+        "q": "Should fabricators list machine capacities online?",
+        "a": "Yes. Sheet sizes, thicknesses, bending tonnage and bend lengths let buyers qualify you quickly and reduce enquiries you cannot take."
+      },
+      {
+        "q": "Do product pages work better than service pages?",
+        "a": "Both matter. Product pages such as enclosures, racks and guards often attract buyers with repeat requirements, while process pages win searches for laser cutting, bending and welding."
+      },
+      {
+        "q": "How do we win prototype and small batch orders?",
+        "a": "Make it clear you take them, offer a fast quotation process, accept 3D models and drawings, and follow up promptly. Small first jobs often lead to production orders."
+      },
+      {
+        "q": "Should fabricators publish photos of finished work?",
+        "a": "Yes. Photographs of enclosures, frames, laser cut parts and finished coatings show quality better than any description, and they help your pages and Google profile attract buyers."
+      },
+      {
+        "q": "How long before a fabricator sees results from SEO?",
+        "a": "Local results from a well-kept Google Business Profile can come within weeks. Rankings for process and product pages usually take a few months and keep growing as more pages rank."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/industrial-seo/for/cnc-machining/",
+      "/services/website-design/",
+      "/digital-marketing/ranchi/engineering-fabrication/",
+      "/digital-marketing/mumbai/engineering-manufacturers/",
+      "/services/b2b-lead-generation/for/jigs-and-fixtures/"
+    ]
+  },
+  "/services/industrial-seo/for/auto-components/": {
+    "title": "SEO for Auto Components Manufacturers in India | Errorr",
+    "description": "SEO for auto component makers selling to OEMs, Tier 1s, the aftermarket and exporters: part, process and quality pages that win sourcing teams and distributors.",
+    "intro": "Auto component manufacturers sell to several very different buyers: OEM and Tier 1 sourcing teams who need approved suppliers for new programmes, aftermarket distributors and retailers who need reliable replacement parts, and overseas importers looking for Indian sources. Each searches differently and checks different things. SEO for an auto component company means building pages that serve each of them and make your capability easy to verify. This page explains how we approach it.",
+    "sections": [
+      {
+        "heading": "Three markets, three ways of searching",
+        "body": [
+          "OEM and Tier 1 engineers search for capabilities and processes: \"precision turned components for automotive\", \"IATF 16949 certified forging supplier\", \"brake parts manufacturer India\". Aftermarket buyers search by part and vehicle: \"clutch plate manufacturer\", \"two-wheeler spare parts supplier\", \"tractor parts wholesale\", often with a model name. Export buyers add \"India\" and their own standards. A website that speaks to only one of these leaves the others to competitors."
+        ]
+      },
+      {
+        "heading": "Pages for OEM and Tier 1 sourcing teams",
+        "body": [
+          "Sourcing teams evaluating a new supplier want to see processes and capacity, the vehicle segments and customers you already supply where you can name them, quality systems and certifications such as IATF 16949, how you handle APQP and PPAP documentation, testing and inspection facilities, and your approach to new part development and tooling. Clear pages on each, written in the language of automotive quality, help you reach the shortlist for RFQs."
+        ]
+      },
+      {
+        "heading": "Pages for aftermarket distributors and retailers",
+        "body": [
+          "The aftermarket rewards breadth and availability. A searchable catalogue by vehicle make, model and part type, with part numbers, cross-references where you can provide them, packaging and minimum order quantities, helps distributors find you and order repeatedly. Pages explaining your distributor terms, regions covered and how to become a dealer bring enquiries from businesses that want to stock your range."
+        ]
+      },
+      {
+        "heading": "Process and material depth",
+        "body": [
+          "Many auto component makers are defined by a process: forging, casting, machining, stamping, moulding, rubber products, fasteners, springs, electrical harnesses. Explain the processes you run, the materials you work with, capacities, tolerances and secondary operations such as heat treatment, plating and assembly. These pages rank for capability searches and reassure engineers that you can make their part."
+        ]
+      },
+      {
+        "heading": "The shift to electric vehicles",
+        "body": [
+          "Electric vehicles change what OEMs buy: fewer engine and exhaust parts, more motor, battery pack, power electronics and thermal management components, and new demand for lightweight aluminium parts. If you are developing products or capabilities for EVs, dedicated pages help you appear in searches from EV makers and their suppliers, and show sourcing teams that you are preparing for where the industry is going."
+        ]
+      },
+      {
+        "heading": "Automotive clusters and plant proximity",
+        "body": [
+          "OEM and Tier 1 buyers often prefer suppliers near their plants in clusters such as Pune and Chakan, Chennai and Sriperumbudur, Gurugram and Manesar, Aurangabad, Hosur, Jamshedpur and Pantnagar. Make your location, the plants you supply and your delivery capability clear on your website and Google Business Profile, so you appear for searches that include a cluster or state."
+        ]
+      },
+      {
+        "heading": "Building content from Search Console data",
+        "body": [
+          "Search Console shows the exact queries that already trigger your pages, often including part names, vehicle models and process terms. We group them by market and part type, find the ones where you rank just outside page one, and strengthen those pages first. New catalogue and capability pages are then planned around what buyers in your chosen markets search for."
+        ]
+      },
+      {
+        "heading": "Export markets",
+        "body": [
+          "Indian auto components are exported widely, to OEMs, Tier 1s and aftermarket distributors around the world. Export pages covering the markets you serve, standards and testing, packaging and labelling, documentation and shipping attract importers who search for Indian manufacturers, and give overseas buyers the confidence to make contact."
+        ]
+      },
+      {
+        "heading": "Trade fairs, programmes and timing",
+        "body": [
+          "New vehicle programmes and supplier nominations follow long cycles, and sourcing teams often shortlist suppliers months before RFQs are issued. Trade fairs and industry events bring a burst of attention, and buyers who meet you there usually check your website afterwards. Make sure the pages they land on answer the questions they will have: your processes, capacity, quality systems, customers and contacts for programme enquiries. Publishing news about new capabilities, certifications, machinery or approvals keeps your site current and gives sourcing teams evidence that your business is growing. For aftermarket buyers, seasonal demand and new vehicle launches create predictable search spikes for parts, so plan catalogue additions ahead of them."
+        ]
+      },
+      {
+        "heading": "Proof",
+        "body": [
+          "Our published case study is Iotaflow, a flow meter manufacturer, where two years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh. The approach was the one described on this page: find what buyers search, build pages that answer it, and track every enquiry to its source."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we review your website, which markets it currently speaks to, the searches you appear for and the parts and customers you most want to win, then show which pages to build first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can an auto component manufacturer get more enquiries online?",
+        "a": "Build separate pages for OEM and Tier 1 buyers, aftermarket distributors and export buyers, explain processes, quality systems and certifications, provide a searchable catalogue for the aftermarket, and make RFQs easy."
+      },
+      {
+        "q": "Should auto component websites mention IATF 16949 and PPAP?",
+        "a": "Yes, if they apply. OEM and Tier 1 sourcing teams look for quality systems, certifications and documentation capability before shortlisting suppliers."
+      },
+      {
+        "q": "How do aftermarket parts makers use SEO?",
+        "a": "With catalogue pages organised by vehicle and part type, part numbers and cross-references where possible, and clear distributor terms that bring dealer and distributor enquiries."
+      },
+      {
+        "q": "Do we need pages for EV components?",
+        "a": "If you make or are developing EV-related parts, dedicated pages help you appear in searches from EV makers and show sourcing teams you are prepared for the shift."
+      },
+      {
+        "q": "Is location important for auto component SEO?",
+        "a": "Yes. OEMs and Tier 1s often prefer nearby suppliers, so showing your cluster, the plants you supply and your delivery capability helps."
+      },
+      {
+        "q": "Can SEO help us reach new OEM customers?",
+        "a": "It helps sourcing teams find and evaluate you when they search for suppliers by process, part or certification. Many companies combine it with targeted LinkedIn outreach to named OEMs and Tier 1s."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/industrial-seo/for/forging/",
+      "/services/industrial-seo/for/die-casting/",
+      "/digital-marketing/delhi/auto-components/",
+      "/services/b2b-lead-generation/"
+    ]
+  },
+  "/services/industrial-seo/for/pumps/": {
+    "title": "SEO for Pump Manufacturers in India | Errorr",
+    "description": "SEO for pump manufacturers: pages by pump type, duty and application, with curves and certifications, to win dealers, EPC contractors, plants and export buyers.",
+    "intro": "Pump buyers range from a farmer replacing a borewell pump through a local dealer, to a consultant specifying fire pumps for a building, to a plant engineer selecting a chemical process pump, to an importer looking for an Indian range to distribute. Each searches for something specific: a type, a duty point, an application, a material of construction. SEO for a pump manufacturer means being found for those searches and giving buyers the technical detail they need to choose. This page explains how we approach it.",
+    "sections": [
+      {
+        "heading": "How pump buyers search",
+        "body": [
+          "Searches name a type and an application: \"submersible pump manufacturer\", \"openwell pump supplier\", \"self priming monoblock pump\", \"chemical process pump manufacturer India\", \"slurry pump for mining\", \"fire fighting pump set\", \"sewage submersible pump\", \"solar water pump for agriculture\", \"stainless steel centrifugal pump\". Engineers add flow, head, power or material. Dealers search for manufacturers offering distributorships. Your site needs pages that meet each of these intents."
+        ]
+      },
+      {
+        "heading": "Pages by pump type, duty and application",
+        "body": [
+          "We build a page for each pump family you make, with operating ranges for flow and head, power ratings, materials of construction, seal options, motor details and typical applications, along with performance curves and downloadable datasheets. Application pages, such as pumps for water supply schemes, building services, irrigation, dewatering, chemical plants, food processing or mining, connect your products to the problems buyers are solving."
+        ]
+      },
+      {
+        "heading": "Technical content that helps buyers select",
+        "body": [
+          "Pump selection involves duty point, efficiency, NPSH, fluid properties, solids content and operating conditions. Guides that explain how to select a pump for a given application, how to read a pump curve, or how to choose between pump types attract engineers early in their search and position you as the expert they want to buy from. These pages often rank for many long, specific searches."
+        ]
+      },
+      {
+        "heading": "Certifications, testing and efficiency",
+        "body": [
+          "Buyers check BIS certification and BEE star ratings where they apply to your products, approvals required by fire safety consultants for fire pumps, and the test facilities you use to verify performance. Describe your test bed, what is tested before dispatch, and the certificates and test reports you provide. For energy-conscious buyers, efficiency figures and lifetime operating cost explanations can tip the decision."
+        ]
+      },
+      {
+        "heading": "Dealer and distributor network",
+        "body": [
+          "Many pump companies sell through dealers. A dealer locator helps end customers find where to buy, and a page explaining how to become a dealer, the support you provide and the regions where you are looking for partners brings distributor enquiries. Each dealer location can also strengthen your local presence in searches made in those towns."
+        ]
+      },
+      {
+        "heading": "Solar pumps and government programmes",
+        "body": [
+          "Solar water pumps for agriculture have grown with government support such as the PM-KUSUM scheme, and buyers, installers and state agencies search for suppliers. If you make solar pumps or controllers, pages explaining your range, the system sizes you supply, approvals required under the relevant programmes and your installer network help you appear in this market. Keep scheme information current, since terms change."
+        ]
+      },
+      {
+        "heading": "Search data shows where demand already is",
+        "body": [
+          "If your site already appears in search, Search Console reveals the pump types, applications and specifications buyers typed. We group those searches, identify pages sitting just below the first page, and improve them first. Pump companies often discover strong demand for applications or models they barely mention on their website."
+        ]
+      },
+      {
+        "heading": "Pump clusters, projects and export",
+        "body": [
+          "Coimbatore, Ahmedabad and Rajkot are among India's major pump manufacturing centres, and competition in common pump types is intense. Specialised products and applications, clear technical content and strong export pages help a manufacturer stand out. Export pages should explain international standards, voltage and frequency options, approvals and shipping, so overseas distributors can assess your range."
+        ]
+      },
+      {
+        "heading": "After-sales service and spares",
+        "body": [
+          "Pump buyers think about what happens after installation: availability of spares, service response, warranty terms and whether a local technician can help. Pages explaining your service network, spares availability for each model, warranty and how to request service reassure buyers before they purchase and bring searches from existing users looking for spares and repairs. Those service enquiries often become replacement and upgrade orders, and they keep your brand in front of plant engineers who will buy again."
+        ]
+      },
+      {
+        "heading": "Proof from a close neighbour: flow meters",
+        "body": [
+          "Our published case study is Iotaflow, a flow meter manufacturer, where two years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh. The approach was the one described on this page: find what buyers search, build pages that answer it, and track every enquiry to its source. Flow meters are sold into many of the same water, chemical and process plants that buy pumps, so the buyers and their questions are closely related."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we review your website, product and application pages, the searches you appear for, and the pump types and markets you most want to grow, then show which pages to build first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can a pump manufacturer get more enquiries online?",
+        "a": "Publish pages for each pump family and application with operating ranges, curves and datasheets, add selection guides, explain certifications and testing, build a dealer locator and dealer enquiry page, and create export pages."
+      },
+      {
+        "q": "Should pump manufacturers publish performance curves online?",
+        "a": "Yes. Engineers use curves and datasheets to shortlist pumps, and pages with this detail rank for specific searches and bring better enquiries."
+      },
+      {
+        "q": "How do pump companies attract dealers through their website?",
+        "a": "With a clear page on becoming a dealer, the support offered, the regions where partners are wanted, and a dealer locator showing an active network."
+      },
+      {
+        "q": "Is it worth creating pages for solar pumps?",
+        "a": "If you make solar pumps, yes. Farmers, installers and agencies search for suppliers, and pages explaining your range, approvals and installer network help you reach them."
+      },
+      {
+        "q": "How can a pump company stand out in a crowded market?",
+        "a": "By focusing on specialised products and applications, publishing genuinely useful technical content, showing testing and certifications, and serving export buyers well."
+      },
+      {
+        "q": "How long does SEO take for a pump manufacturer?",
+        "a": "Pages for specific pump types and applications usually start ranking within a few months, and enquiries grow as more product, application and guide pages are published."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/industrial-seo/for/valves/",
+      "/case-studies/iotaflow/",
+      "/services/export-marketing/",
+      "/digital-marketing/mumbai/chemical-manufacturers/"
+    ]
+  },
+  "/services/industrial-seo/for/valves/": {
+    "title": "SEO for Valve Manufacturers in India | Errorr",
+    "description": "SEO for valve makers: pages by valve type, pressure class, material and standard, plus vendor approvals and export detail, to win EPC, plant and OEM buyers.",
+    "intro": "Valve buyers are specification-driven. An EPC contractor's procurement team needs gate valves to a particular standard, size and pressure class in a certain body material; a plant engineer needs a replacement control valve; a water utility needs butterfly valves for a pipeline scheme; a distributor needs a reliable range to stock. SEO for a valve manufacturer means appearing when these buyers search with their specifications and proving that you meet them. This page explains how we approach it.",
+    "sections": [
+      {
+        "heading": "Specification searches, not generic ones",
+        "body": [
+          "Valve searches are precise: \"cast steel gate valve manufacturer\", \"forged steel globe valve API 602\", \"triple offset butterfly valve India\", \"IBR approved valves supplier\", \"trunnion mounted ball valve manufacturer\", \"cryogenic valve manufacturer\", \"stainless steel ball valve 3 piece\", \"check valve for water pipeline\". Ranking for \"valves\" is neither realistic nor useful. Ranking for the valve types, standards and materials you actually make is both."
+        ]
+      },
+      {
+        "heading": "Product pages built around the data sheet",
+        "body": [
+          "For each valve type, we build a page that reads like a well-organised data sheet: size range, pressure classes, end connections, body, trim and seat materials, operation (manual, gear, actuated), design and testing standards, temperature range and typical services. Downloadable data sheets and general arrangement drawings let engineers check fit and specification without waiting for a reply."
+        ]
+      },
+      {
+        "heading": "Standards and approvals pages",
+        "body": [
+          "Buyers filter suppliers by standards: design standards such as API 600, API 602, API 608, API 609 and API 6D, ASME B16.34, testing to API 598, fire testing to API 607 where relevant, and approvals such as IBR for boiler and steam service. Pages explaining which standards each product line meets, and the certificates you supply with each valve, put you in the right searches and answer procurement questions before they are asked."
+        ]
+      },
+      {
+        "heading": "Vendor registrations with EPCs and end users",
+        "body": [
+          "Large projects buy only from approved vendors. If you are registered with EPC contractors, public sector companies or major end users, say so where permitted, and describe the industries and project types you have supplied. A clear page for procurement teams on how to register you as a vendor, with your documentation ready to download, removes friction from a process that often takes months."
+        ]
+      },
+      {
+        "heading": "Application pages for each industry",
+        "body": [
+          "Oil and gas, refineries and petrochemicals, power, water and wastewater, chemicals and pharmaceuticals, food processing and HVAC each have their own valve requirements. Application pages explaining which valves you supply for each, typical materials and standards, and relevant experience rank for sector searches and show engineers that you understand their service conditions."
+        ]
+      },
+      {
+        "heading": "Testing, quality and traceability",
+        "body": [
+          "Describe your hydrostatic and pneumatic testing, seat leakage classes, material testing and positive material identification, third-party inspection arrangements and the traceability from casting or forging to finished valve. Photographs of the test bench, inspection and finished valves are especially persuasive for buyers who cannot visit before ordering."
+        ]
+      },
+      {
+        "heading": "Search Console as the starting point",
+        "body": [
+          "Search Console already records the specific valve types, sizes and standards that show your website. We sort that data to find searches you nearly rank for and pages that need strengthening, then fill the gaps for products and standards you make but barely mention online."
+        ]
+      },
+      {
+        "heading": "Distributors, clusters and export buyers",
+        "body": [
+          "Valve manufacturing is concentrated in centres such as Ahmedabad and Vadodara, Coimbatore, Mumbai and Thane, and Kolkata. Many manufacturers sell through distributors at home and export to the Middle East, Africa, Europe and beyond. Distributor pages and export pages covering standards, inspection, packing, documentation and shipping help you reach both, and overseas buyers often search specifically for Indian valve manufacturers."
+        ]
+      },
+      {
+        "heading": "Actuated valves and automation",
+        "body": [
+          "Plants increasingly buy valves with electric, pneumatic or hydraulic actuators, positioners and limit switches already fitted, and automation engineers search for complete packages rather than bare valves. If you supply actuated valves or partner with actuator makers, create pages explaining the actuator types you fit, torque sizing, control options, fail-safe arrangements and the testing done on the assembled package. These pages attract system integrators and plant engineers working on automation projects, and they raise the value of each order compared with supplying the valve alone."
+        ]
+      },
+      {
+        "heading": "Proof from process instrumentation",
+        "body": [
+          "Our published case study is Iotaflow, a flow meter manufacturer, where two years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh. The approach was the one described on this page: find what buyers search, build pages that answer it, and track every enquiry to its source. Flow meters and valves are specified by the same process engineers and bought for the same plants, so the approach carries over closely."
+        ]
+      },
+      {
+        "heading": "Getting started",
+        "body": [
+          "In the audit we review your product pages, standards coverage, the searches you appear for and the valve types and markets you want to grow, then show which pages to build first. Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How can a valve manufacturer get more enquiries online?",
+        "a": "Build product pages organised like data sheets, explain the standards and approvals each line meets, add application and vendor registration pages, show testing and traceability, and create distributor and export pages."
+      },
+      {
+        "q": "Which standards should valve manufacturers mention on their website?",
+        "a": "The design, testing and fire-safe standards your products actually meet, such as relevant API and ASME standards, and approvals like IBR for boiler and steam service."
+      },
+      {
+        "q": "Do valve companies need downloadable data sheets?",
+        "a": "Yes. Engineers and procurement teams check data sheets and drawings before shortlisting, and providing them online speeds up decisions."
+      },
+      {
+        "q": "How can SEO help with EPC vendor registration?",
+        "a": "Pages describing your approvals, project experience and industries, with documentation ready to download, make it easier for procurement teams to evaluate and register you."
+      },
+      {
+        "q": "Can valve manufacturers win export buyers through SEO?",
+        "a": "Yes. Export pages with standards, inspection, packing and shipping details attract overseas buyers who search specifically for Indian valve manufacturers."
+      },
+      {
+        "q": "Should valve manufacturers write technical articles?",
+        "a": "Yes. Articles on selecting valve types for a service, comparing materials, or understanding pressure classes and testing standards attract engineers early in a project and build trust before an enquiry is sent."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/services/industrial-seo/for/pumps/",
+      "/case-studies/iotaflow/",
+      "/services/linkedin-abm/",
+      "/digital-marketing/kolkata/engineering-foundries/"
     ]
   }
 }
