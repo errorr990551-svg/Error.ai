@@ -15,6 +15,12 @@ When a fresh Search Console export arrives, move pages with impressions to the t
 - [x] https://errorr.in/services/industrial-seo/ (2026-12-28)
 - [x] https://errorr.in/services/b2b-lead-generation/for/cables-and-wires/ (2026-12-28)
 - [x] https://errorr.in/services/b2b-lead-generation/for/jigs-and-fixtures/ (2026-12-28)
+- [x] https://errorr.in/resources/ (new, 2026-12-28)
+- [x] https://errorr.in/resources/search-console-regex-buyer-questions/ (new, 2026-12-28)
+- [x] https://errorr.in/resources/product-page-checklist-manufacturers/ (new, 2026-12-28)
+- [x] https://errorr.in/resources/rfq-checklist-industrial-products/ (new, 2026-12-28)
+- [x] https://errorr.in/resources/ranking-but-no-clicks/ (new, 2026-12-28)
+- [x] https://errorr.in/resources/manufacturer-website-mistakes/ (new, 2026-12-28)
 
 ## Next
 

@@ -132,7 +132,9 @@
       "/tools/cost-per-enquiry-calculator/",
       "/case-studies/iotaflow/",
       "/services/google-ads/",
-      "/services/website-design/"
+      "/services/website-design/",
+      "/resources/search-console-regex-buyer-questions/",
+      "/resources/ranking-but-no-clicks/"
     ]
   },
   "/services/b2b-lead-generation/": {
@@ -273,7 +275,8 @@
       "/case-studies/iotaflow/",
       "/services/b2b-lead-generation/for/cables-and-wires/",
       "/services/b2b-lead-generation/for/wire-harness/",
-      "/services/b2b-lead-generation/for/jigs-and-fixtures/"
+      "/services/b2b-lead-generation/for/jigs-and-fixtures/",
+      "/resources/rfq-checklist-industrial-products/"
     ]
   },
   "/compare/indiamart-alternatives/": {
@@ -533,7 +536,8 @@
       "/tools/cost-per-enquiry-calculator/",
       "/services/industrial-seo/",
       "/services/b2b-lead-generation/",
-      "/services/google-ads/"
+      "/services/google-ads/",
+      "/resources/rfq-checklist-industrial-products/"
     ]
   },
   "/compare/alibaba-alternatives/": {
@@ -8598,7 +8602,9 @@
       "/services/google-ads/",
       "/services/export-marketing/",
       "/case-studies/iotaflow/",
-      "/services/industrial-seo/for/cnc-machining/"
+      "/services/industrial-seo/for/cnc-machining/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/resources/manufacturer-website-mistakes/"
     ]
   },
   "/services/linkedin-abm/": {
@@ -9450,6 +9456,1069 @@
       "/case-studies/iotaflow/",
       "/services/linkedin-abm/",
       "/digital-marketing/kolkata/engineering-foundries/"
+    ]
+  },
+  "/resources/search-console-regex-buyer-questions/": {
+    "title": "Search Console Regex to Find Buyer Questions | Errorr",
+    "description": "Six Search Console filters you can copy to find the questions, sizes and standards buyers search for, and what to do with each list. Free guide.",
+    "intro": "Google Search Console keeps a list of the searches that showed your website. The questions your buyers ask are in there, mixed in with everything else. This guide gives you six filters that pull them out, and shows what to do with each list. It is the method we used for Iotaflow, a flow meter manufacturer: more than 300 enquiries in two years, with an average order value above ₹2 lakh.",
+    "sections": [
+      {
+        "heading": "Where to put the filters",
+        "body": [
+          "Search Console is free. You need access to the property for your own website. If nobody has set it up yet, do that first and come back when it has some data.",
+          {
+            "steps": [
+              "Open Search Console and go to the Performance report for search results.",
+              "Set the date range as wide as it goes. Google keeps the last 16 months.",
+              "Click \"Add filter\" and choose the option for queries.",
+              "Change the filter type to \"Custom (regex)\" and paste one of the filters below.",
+              "Click Apply, open the Queries tab and sort by impressions.",
+              "Export the list, then repeat with the next filter."
+            ]
+          },
+          "A regex is just a pattern. You do not need to know how to write one. Copy, paste, and read the results. Capital letters make no difference, because Google ignores them unless you tell it not to."
+        ]
+      },
+      {
+        "heading": "Six filters to copy",
+        "body": [
+          "We tested each of these in RE2, the pattern language Search Console uses.",
+          "1. Questions. Finds searches that start with a question word, such as \"which flow meter should I choose\".",
+          {
+            "code": "^(how|what|which|why|when|where|who|can|does|do|is|are|should)\\b"
+          },
+          "2. Comparisons. Finds buyers who are choosing between two things, such as \"bright annealed vs electropolished\".",
+          {
+            "code": "\\b(vs|versus|or|difference|compare|better|best|alternative)\\b"
+          },
+          "3. Sizes and ratings. Finds searches such as \"2 inch flow meter\", \"pipe sch 40\" or \"flange class 300\". These people usually have a real requirement.",
+          {
+            "code": "\\d+(\\.\\d+)?\\s?(mm|inch|inches|nb|bar|hp|kw|kg)\\b|\\b(dn|nb|pn|sch|schedule|class)\\s?\\d+"
+          },
+          "4. Standards. Finds searches such as \"astm a270\" or \"en 1092-1\". Add the standards used in your own trade.",
+          {
+            "code": "\\b(astm|asme|ansi|din|iso|api|bs|jis|en|is)\\s?[a-z]?\\d+"
+          },
+          "5. Buying words. Finds people looking for a supplier or a price.",
+          {
+            "code": "\\b(manufacturer|supplier|exporter|dealer|stockist|price|cost|quotation|buy)s?\\b"
+          },
+          "6. Long searches. Finds anything of six words or more. Few people type each one, but they tell you exactly what they need.",
+          {
+            "code": "^(\\S+\\s+){5,}\\S+$"
+          },
+          "Some results will not belong. \"IS 1554 cable\" is a standard, yet the question filter catches it because it starts with \"is\". Delete those by hand."
+        ]
+      },
+      {
+        "heading": "What each list tells you to do",
+        "body": [
+          {
+            "table": {
+              "head": [
+                "List",
+                "What the buyer is doing",
+                "What to publish"
+              ],
+              "rows": [
+                [
+                  "Questions",
+                  "Learning, or checking a detail before asking for a quote",
+                  "A short answer on the product page. A full guide if several questions belong together."
+                ],
+                [
+                  "Comparisons",
+                  "Choosing between two types, grades or finishes",
+                  "One page that compares them in a table and says when to use each"
+                ],
+                [
+                  "Sizes and ratings",
+                  "Checking whether you supply what they need",
+                  "A size table on the product page, as text and not only in a PDF"
+                ],
+                [
+                  "Standards",
+                  "Matching a specification they were given",
+                  "The exact standard number on the page, and what you supply to it"
+                ],
+                [
+                  "Buying words",
+                  "Looking for a supplier now",
+                  "A clear product page with a quote form, a phone number and proof"
+                ],
+                [
+                  "Long searches",
+                  "Describing their exact job",
+                  "A section or a question and answer that uses their words"
+                ]
+              ]
+            }
+          },
+          "Work on products with the highest order value first. One good page for a product that sells in lakhs is worth more than ten articles about small items."
+        ]
+      },
+      {
+        "heading": "A real example: electropolished pipe",
+        "body": [
+          "Sakshi Forge makes electropolished stainless pipes and tubes. These are searches Google itself suggests around that product, and the kind of page that answers each one.",
+          {
+            "table": {
+              "head": [
+                "Search",
+                "What it needs"
+              ],
+              "rows": [
+                [
+                  "electropolished pipe manufacturer in india",
+                  "A product page with grades, sizes, finish, certificates and a quote form"
+                ],
+                [
+                  "bright annealed vs electropolished",
+                  "A comparison with a clear answer on when each one is right"
+                ],
+                [
+                  "asme bpe surface finish table",
+                  "A table on the page that can be read without downloading anything"
+                ],
+                [
+                  "ss dairy pipe weight chart",
+                  "A chart or a calculator"
+                ],
+                [
+                  "is passivation required after electropolishing",
+                  "A direct answer in two or three sentences, then the detail"
+                ]
+              ]
+            }
+          },
+          "Notice that only one of the five asks for a manufacturer. The other four come from people who may be writing the specification that decides who gets to quote."
+        ]
+      },
+      {
+        "heading": "Traps to know about",
+        "body": [
+          {
+            "list": [
+              "The table shows at most 1,000 rows. Use one filter at a time so that each list fits.",
+              "Google leaves out very rare searches to protect privacy, so the rows will not add up to the total on the chart.",
+              "A mistake in the pattern gives an empty list, not a warning. If you see nothing, check that you copied all of it.",
+              "Patterns that exclude words, written with (?!...), do not work here. To leave out your own company name, choose \"Doesn't match regex\" and type the name.",
+              "Short trade names can mean something else to Google. \"EP tube\" is also a small laboratory tube, and \"SF4\" is also a chemical. Use the full product name in your headings."
+            ]
+          },
+          "The biggest limit is this: Search Console only lists searches where your site already appeared. To find the topics you are missing completely, write down what buyers ask on calls and WhatsApp, and read the suggestions Google shows as you type your product name."
+        ]
+      },
+      {
+        "heading": "A simple monthly routine",
+        "body": [
+          {
+            "steps": [
+              "Run the six filters for the last three months and export them.",
+              "Group the searches by product.",
+              "Mark each one: answered well, answered badly, or not answered.",
+              "Pick the five that matter most to your sales team.",
+              "Improve or write those pages, and note the date.",
+              "Next month, check whether impressions and clicks moved for those searches, and count the enquiries."
+            ]
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a developer to use these filters?",
+        "a": "No. You paste them into a box in Search Console. You only need permission to view the property for your website."
+      },
+      {
+        "q": "My website is new and shows almost no searches. What should I do?",
+        "a": "Start from people instead of data. List the questions your sales team answered in the last month, add the suggestions Google shows when you type your product name, and write those pages first. Search Console will become useful once Google starts showing them."
+      },
+      {
+        "q": "Should every question get its own page?",
+        "a": "No. Most questions deserve a few sentences on the product page they belong to. Give a question its own page only when a proper answer needs a table, a chart or several sections."
+      },
+      {
+        "q": "Can I use the same filters for pages as well as searches?",
+        "a": "Yes. Search Console accepts a regex on page addresses too. For example, a filter on /products/ shows only your product pages."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/case-studies/iotaflow/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/resources/ranking-but-no-clicks/",
+      "/resources/"
+    ]
+  },
+  "/resources/product-page-checklist-manufacturers/": {
+    "title": "Product Page Checklist for Manufacturers | Errorr",
+    "description": "What an engineer or purchase manager needs to see on a product page: sizes, grades, standards, certificates and proof, with worked examples to copy.",
+    "intro": "A technical buyer opens your product page with a requirement in hand: a size, a grade, a standard, a date. The page has one job, which is to show whether you can meet it. This checklist comes from product pages we have worked on for makers of flow meters and electropolished pipe.",
+    "sections": [
+      {
+        "heading": "The test: can a buyer rule you in without calling?",
+        "body": [
+          "Take a real enquiry from last month. Open your product page on a phone and try to answer it from the page alone. If you cannot tell whether you supply that size, grade and standard, neither can the buyer. Many will not call to find out. They will open the next result."
+        ]
+      },
+      {
+        "heading": "The parts every product page needs",
+        "body": [
+          {
+            "table": {
+              "head": [
+                "Part",
+                "What to write",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "Name",
+                  "What it is, the way buyers say it",
+                  "316L electropolished tube, ASTM A270"
+                ],
+                [
+                  "First two lines",
+                  "What you supply and who it is for",
+                  "Seamless and welded tube for pharmaceutical and dairy lines"
+                ],
+                [
+                  "Sizes",
+                  "The full range in a table, in the units buyers use",
+                  "Outside diameter and wall, in mm and inches"
+                ],
+                [
+                  "Material",
+                  "Exact grades, not \"stainless steel\"",
+                  "304L, 316L, duplex 2205"
+                ],
+                [
+                  "Standards",
+                  "Number of the standard you supply to",
+                  "ASTM A270, ASTM A269, ASME BPE"
+                ],
+                [
+                  "Limits",
+                  "The figure an engineer has to check",
+                  "Maximum roughness of the inside surface, with the unit"
+                ],
+                [
+                  "Documents",
+                  "What comes with the goods",
+                  "EN 10204 3.1 certificate with every lot"
+                ],
+                [
+                  "Uses, and where not to use it",
+                  "Honest guidance on fit",
+                  "Which fluids, temperatures or duties need something else"
+                ],
+                [
+                  "Proof",
+                  "Your own photographs, test equipment and certificates",
+                  "The actual product on the actual machine"
+                ],
+                [
+                  "Next step",
+                  "A quote form, a phone number and WhatsApp",
+                  "With a place to attach a drawing"
+                ]
+              ]
+            }
+          },
+          "The examples are for tube. Write only the sizes, grades and certificates you can really supply."
+        ]
+      },
+      {
+        "heading": "Put the specification on the page, and keep the PDF",
+        "body": [
+          "Many manufacturers keep every useful detail inside a catalogue PDF. Google can read PDF files, so that is not wasted. But a PDF has no quote form, it is hard to read on a phone, and a buyer who lands in the middle of one does not see the rest of your site.",
+          "Use both. The page is for finding you and deciding. The datasheet is for forwarding to a colleague or attaching to a file. For Iotaflow we published deep pages with the product PDFs and datasheets alongside them."
+        ]
+      },
+      {
+        "heading": "Get names and units exactly right",
+        "body": [
+          "An engineer who finds one wrong number stops trusting the rest. Two examples from tube and pipe:",
+          {
+            "list": [
+              "Pipe and tube are measured differently. A 1 inch pipe (NPS 1) has an outside diameter of 33.4 mm. A 1 inch tube has an outside diameter of 25.4 mm. Say which one your table shows.",
+              "Surface finish needs its unit and its process. In ASME BPE, finish SF1 is mechanically polished to a maximum Ra of 20 µin (0.51 µm). SF4 is polished and electropolished, to a maximum of 15 µin (0.38 µm). \"Mirror finish\" tells the buyer nothing."
+            ]
+          },
+          "Ask an engineer in your company to read each page before it goes live. It is the cheapest check you will ever do."
+        ]
+      },
+      {
+        "heading": "One page or many?",
+        "body": [
+          "Make a separate page when the buyer's answer changes, not when only the keyword changes.",
+          {
+            "table": {
+              "head": [
+                "Situation",
+                "What to do"
+              ],
+              "rows": [
+                [
+                  "Same product, different sizes",
+                  "One page with a size table"
+                ],
+                [
+                  "Different product type, such as electromagnetic and ultrasonic flow meters",
+                  "A page each. They suit different fluids and different buyers."
+                ],
+                [
+                  "Different grade with its own standard and uses",
+                  "A page each, if you can fill it with facts about that grade"
+                ],
+                [
+                  "Different grade, same text",
+                  "One page with a grade table"
+                ],
+                [
+                  "Same product in another city",
+                  "No new page unless you have something true and useful to say about supplying that city"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Questions to answer before the buyer asks",
+        "body": [
+          "Add the ones your sales team hears most. Answer in plain words, and answer the question that was asked.",
+          {
+            "list": [
+              "What is the minimum order?",
+              "What is the usual lead time, and what changes it?",
+              "Which certificate comes with the goods, and can I ask for a third-party inspection?",
+              "Do you price by piece, by metre or by kilogram?",
+              "Can you make it to my drawing?",
+              "Can I get a sample or a trial quantity?",
+              "What are the payment terms, and the delivery terms for export?"
+            ]
+          },
+          "If the honest answer is \"it depends\", say what it depends on. That is still useful."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should I show prices on the page?",
+        "a": "Show them if they are fixed. If the price depends on size, grade and quantity, say so and list what changes it. Never publish an invented range to fill the space, on the page or in the hidden product data."
+      },
+      {
+        "q": "How long should a product page be?",
+        "a": "Long enough to answer the buyer, and no longer. A complete specification table with a few honest answers is better than a thousand words about quality and commitment."
+      },
+      {
+        "q": "Who should write it?",
+        "a": "Someone who can write, working with someone who knows the product. The writer collects the facts from catalogues, datasheets and past enquiries. The engineer checks every number before the page goes live."
+      },
+      {
+        "q": "Which product should I start with?",
+        "a": "The one with the best margin that buyers already search for. Finish that page properly, then use it as the pattern for the rest."
+      }
+    ],
+    "links": [
+      "/services/website-design/",
+      "/case-studies/sakshi-forge/",
+      "/case-studies/iotaflow/",
+      "/resources/rfq-checklist-industrial-products/",
+      "/resources/manufacturer-website-mistakes/",
+      "/resources/"
+    ]
+  },
+  "/resources/rfq-checklist-industrial-products/": {
+    "title": "RFQ Checklist: Flow Meters, Pipes and Flanges | Errorr",
+    "description": "What to ask before quoting flow meters, stainless pipes and tubes, flanges or parts made to drawing, plus a reply you can copy and send to the buyer.",
+    "intro": "\"Please send best price for flange.\" Most manufacturers know this kind of enquiry. You cannot quote it, and a slow exchange of emails can lose the order. These lists show what to ask for each type of product, so that one reply gets you everything. Buyers can use them too: a complete enquiry gets a faster, more accurate quote.",
+    "sections": [
+      {
+        "heading": "Details that every enquiry needs",
+        "body": [
+          {
+            "list": [
+              "Product, and the standard it must meet",
+              "Size, with units",
+              "Material and grade",
+              "Quantity, and whether it is a one-time or a repeat need",
+              "Drawing, with its revision number, if the part is not standard",
+              "Testing and certificates required",
+              "Delivery place and the date it is needed",
+              "For export, the delivery term (Incoterm) and the port or address",
+              "Company name, contact person, phone and email"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Flow meters",
+        "body": [
+          {
+            "table": {
+              "head": [
+                "Ask for",
+                "Why it matters"
+              ],
+              "rows": [
+                [
+                  "Fluid: liquid, gas or steam, and whether it is clean, dirty or corrosive",
+                  "It decides which type of meter can work at all"
+                ],
+                [
+                  "For liquids, whether it conducts electricity",
+                  "An electromagnetic meter needs a conductive liquid. Many oils and solvents do not conduct enough."
+                ],
+                [
+                  "Minimum, normal and maximum flow",
+                  "The meter must read correctly at the low end, not only at the normal rate"
+                ],
+                [
+                  "Working pressure and temperature",
+                  "They affect the choice of material, seals and body rating"
+                ],
+                [
+                  "Pipe size, pipe material and connection",
+                  "It decides whether the meter is flanged, threaded, clamp-on or insertion"
+                ],
+                [
+                  "Straight pipe available before and after the meter",
+                  "A bend or valve too close disturbs the flow and the reading"
+                ],
+                [
+                  "Accuracy needed, and what the reading is for",
+                  "Billing needs more than a rough check does"
+                ],
+                [
+                  "Output signal and power supply",
+                  "So that it connects to the control system already on site"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Stainless steel pipes and tubes",
+        "body": [
+          {
+            "table": {
+              "head": [
+                "Ask for",
+                "Why it matters"
+              ],
+              "rows": [
+                [
+                  "Pipe or tube",
+                  "A 1 inch pipe is 33.4 mm across the outside. A 1 inch tube is 25.4 mm."
+                ],
+                [
+                  "Size: nominal size and schedule for pipe, outside diameter and wall for tube",
+                  "Mixing the two is one of the easiest ways to supply the wrong item"
+                ],
+                [
+                  "Grade",
+                  "304, 304L, 316 and 316L are different grades. \"SS\" is not enough."
+                ],
+                [
+                  "Standard",
+                  "It sets the sizes, limits and tests. For example, ASTM A312 for pipe, or ASTM A269 or A270 for tube."
+                ],
+                [
+                  "Seamless or welded",
+                  "It changes the price and sometimes the approval"
+                ],
+                [
+                  "Inside and outside finish, with the maximum Ra",
+                  "It matters most in pharmaceutical, dairy and food lines"
+                ],
+                [
+                  "Length, and whether ends are plain or prepared",
+                  "It affects cutting, packing and freight"
+                ],
+                [
+                  "Quantity in metres, pieces or kilograms",
+                  "State one, so that both sides price the same thing"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Flanges",
+        "body": [
+          {
+            "table": {
+              "head": [
+                "Ask for",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "Type",
+                  "Weld neck, slip-on, blind, socket weld, threaded, lap joint"
+                ],
+                [
+                  "Standard",
+                  "ASME B16.5 up to NPS 24, ASME B16.47 from NPS 26 to 60, or EN 1092-1"
+                ],
+                [
+                  "Size and pressure class",
+                  "NPS 6, Class 300, or DN 150, PN 40"
+                ],
+                [
+                  "Facing",
+                  "Raised face, flat face or ring joint"
+                ],
+                [
+                  "Bore or pipe schedule, for weld neck and socket weld",
+                  "Schedule 40. The bore has to suit the pipe it is welded to."
+                ],
+                [
+                  "Material",
+                  "ASTM A105, ASTM A350 LF2, ASTM A182 F316L"
+                ],
+                [
+                  "Certificate and extra tests",
+                  "EN 10204 3.1, with any extra testing the project asks for"
+                ]
+              ]
+            }
+          },
+          "A complete line looks like this: Weld neck flange, ASME B16.5, NPS 6, Class 300, raised face, schedule 40 bore, ASTM A105, EN 10204 3.1, quantity 20."
+        ]
+      },
+      {
+        "heading": "Parts made to drawing",
+        "body": [
+          "For machined, cast, forged or fabricated parts, the drawing answers most questions. Ask for what it often leaves out.",
+          {
+            "list": [
+              "The latest revision, as a PDF, and the 3D file if there is one",
+              "Which dimensions are critical",
+              "Material condition or heat treatment",
+              "Surface finish and coating",
+              "Quantity per batch and per year, because tooling cost is spread over it",
+              "Inspection report needed with the first lot",
+              "A target price, if the buyer is willing to share one"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Which certificate is the buyer asking for?",
+        "body": [
+          "Buyers of metal products often write \"with MTC\" and leave it there. EN 10204 describes four kinds of document, and they do not cost the same.",
+          {
+            "table": {
+              "head": [
+                "Type",
+                "What it is"
+              ],
+              "rows": [
+                [
+                  "2.1",
+                  "The manufacturer declares that the goods match the order. No test results."
+                ],
+                [
+                  "2.2",
+                  "The same declaration with test results, but from tests that are not specific to the lot supplied"
+                ],
+                [
+                  "3.1",
+                  "Test results from the lot supplied, validated by the manufacturer's own inspection representative, who is independent of production"
+                ],
+                [
+                  "3.2",
+                  "As 3.1, and also validated by the buyer's representative or an official inspector"
+                ]
+              ]
+            }
+          },
+          "Settle this before you quote. Arranging a 3.2 after the goods are made may not be possible."
+        ]
+      },
+      {
+        "heading": "Do not put all of this in your website form",
+        "body": [
+          "A form with twenty fields scares off good buyers. Ask for name, company, phone or email, product, quantity and a file. Then send one reply that asks for the rest, all at once. Here is one to copy.",
+          {
+            "code": "Hello [name],\n\nThank you for your enquiry about [product]. To send you a correct price, please confirm:\n\n1. Size and standard:\n2. Material grade:\n3. Quantity, and whether this will repeat:\n4. Certificate or testing required:\n5. Delivery place and date needed:\n\nIf you have a drawing, a datasheet or an earlier purchase order, please attach it. You will have our quotation by [day] once we have these details.\n\n[Your name, company, phone]"
+          },
+          "Send it the same day, by the channel the buyer used. If they wrote on WhatsApp, reply on WhatsApp."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What if the buyer does not know the answers?",
+        "a": "Offer to help. Ask what the part does, what it connects to, or for a photograph of the old one. A buyer who gets help writing the specification has a good reason to order from the company that helped."
+      },
+      {
+        "q": "Should I send a rough price first?",
+        "a": "Only if you state your assumptions in writing, such as size, grade and quantity. A rough price without assumptions gets treated as a promise."
+      },
+      {
+        "q": "How do I know which enquiries deserve time?",
+        "a": "Look for a real company, a specific product, a quantity and a date. An enquiry with three of these deserves a call. One with none deserves the copied reply above, and you will soon see who answers."
+      },
+      {
+        "q": "Can I use these lists in my own forms?",
+        "a": "Yes. Copy them, change them for your products, and give them to your sales team."
+      }
+    ],
+    "links": [
+      "/services/b2b-lead-generation/",
+      "/tools/cost-per-enquiry-calculator/",
+      "/compare/indiamart-is-worth-it/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/resources/"
+    ]
+  },
+  "/resources/ranking-but-no-clicks/": {
+    "title": "Impressions but No Clicks? What to Fix First | Errorr",
+    "description": "Search Console shows impressions but no clicks? How to find those pages, tell a title problem from a ranking problem, and rewrite titles buyers click.",
+    "intro": "We often see this on industrial websites: pages that Google already shows to people, and that nobody opens. It can be one of the quicker things to improve, because the page is already being shown. Here is how to find those pages and decide what each one needs.",
+    "sections": [
+      {
+        "heading": "Find the pages first",
+        "body": [
+          {
+            "steps": [
+              "Open the Performance report in Search Console and choose the last three months.",
+              "Turn on all four numbers at the top: clicks, impressions, CTR and position.",
+              "Open the Pages tab and sort by impressions.",
+              "Write down pages with many impressions and few or no clicks.",
+              "Click one page, then open the Queries tab. Now you see the searches it was shown for."
+            ]
+          },
+          "The last step matters most. A page has no single position. It has one for each search, and the average can hide both good news and bad."
+        ]
+      },
+      {
+        "heading": "Is it a title problem or a ranking problem?",
+        "body": [
+          {
+            "table": {
+              "head": [
+                "Average position for the search",
+                "What it usually means",
+                "What to do"
+              ],
+              "rows": [
+                [
+                  "1 to 10, with few or no clicks",
+                  "People see you and choose someone else",
+                  "Fix the title and description. Check that the page matches the search."
+                ],
+                [
+                  "11 to 20",
+                  "You are mostly on the second page of results",
+                  "Improve the page itself: missing sizes, standards, answers, and links from your other pages"
+                ],
+                [
+                  "Beyond 20",
+                  "Few people ever see the result",
+                  "Leave the title. Decide whether the page deserves a full rewrite."
+                ],
+                [
+                  "Any position, with only a handful of impressions",
+                  "Too little data to judge",
+                  "Wait, or look at a longer period"
+                ]
+              ]
+            }
+          },
+          "These bands are our rule of thumb, not a Google rule."
+        ]
+      },
+      {
+        "heading": "Five reasons people do not click",
+        "body": [
+          {
+            "items": [
+              [
+                "The title says nothing specific",
+                "\"Products\" or \"Welcome to ABC Industries\" gives an engineer no reason to open it. The product, standard and size range do."
+              ],
+              [
+                "The searcher wanted something else",
+                "A student looking for a definition will not click a supplier page, and a buyer will not click an essay. Look at the search and ask who would type it."
+              ],
+              [
+                "Google already answered it",
+                "Simple facts are often shown on the results page. Those searches bring few clicks to anyone. Put your effort into the ones that need a table, a comparison or a supplier."
+              ],
+              [
+                "The wrong page is showing",
+                "If a blog post and a product page cover the same thing, Google may show the weaker one. Give each page one clear purpose and link the article to the product."
+              ],
+              [
+                "The words have another meaning",
+                "Short trade names often do. If the searches listed for a page have nothing to do with your product, the impressions are worth nothing. Ignore them."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How to rewrite the title",
+        "body": [
+          "Put the product first, then the detail that proves you fit, then your name. Write for the person comparing ten results on a phone.",
+          {
+            "table": {
+              "head": [
+                "Before",
+                "After"
+              ],
+              "rows": [
+                [
+                  "Home",
+                  "Electromagnetic Flow Meter Manufacturer in India | ABC"
+                ],
+                [
+                  "Flanges - ABC Industries",
+                  "Weld Neck Flanges, ASME B16.5, Class 150 to 2500 | ABC"
+                ],
+                [
+                  "Everything you need to know about tubes",
+                  "Bright Annealed vs Electropolished Tube: Which to Use"
+                ],
+                [
+                  "Quality CNC Services",
+                  "CNC Turned Parts in Brass and Steel, to Your Drawing | ABC"
+                ]
+              ]
+            }
+          },
+          "Google sets no maximum length, but it cuts long titles to fit the screen. We keep ours to about 60 characters and put the important words first. Google can also write its own title from your headings, so make the main heading on the page say the same thing.",
+          "For the description, write one or two plain sentences with facts: what you supply, to which standard, and what happens when the buyer contacts you. Google may show other text from the page instead, which is one more reason to have clear text there."
+        ]
+      },
+      {
+        "heading": "Do not promise what the page cannot keep",
+        "body": [
+          "It is easy to win a click with \"lowest price\", \"ready stock\" or \"quote in 30 minutes\". If it is not true every time, the buyer finds out in one phone call. Promise only what your team really does. \"Every lot with a 3.1 certificate\" is a stronger line anyway, if you do it."
+        ]
+      },
+      {
+        "heading": "Check whether it worked",
+        "body": [
+          {
+            "steps": [
+              "Change the title and description of a few pages, not the whole site.",
+              "Write down the date and the old text.",
+              "Ask Google to index the page again from Search Console. The new title can take days or weeks to appear.",
+              "After four weeks with the new title showing, compare the same searches with the four weeks before the change.",
+              "Keep what worked. If a page got worse, put the old title back."
+            ]
+          },
+          "Compare like with like. If the position changed too, the clicks may have moved because of that."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is a good click-through rate?",
+        "a": "There is no single number. It depends on the position, the search and what else is on the results page. Compare each page with your own pages at a similar position, and start with the ones far below the rest."
+      },
+      {
+        "q": "Does FAQ markup still get me a bigger result on Google?",
+        "a": "No. Google stopped showing FAQ rich results on 7 May 2026. Questions and answers are still worth writing for your visitors, but the markup will not enlarge your listing."
+      },
+      {
+        "q": "Can I lose rankings by changing a title?",
+        "a": "It is possible, because the title helps Google understand the page. Keep the main product name in it, change a few pages at a time, and keep a note of the old version."
+      },
+      {
+        "q": "Impressions went up but clicks did not. Is that bad?",
+        "a": "Not always. A page that starts showing for many new searches usually begins low down, where few people click. Look at which searches were added before you change anything."
+      }
+    ],
+    "links": [
+      "/services/industrial-seo/",
+      "/free-audit/",
+      "/resources/search-console-regex-buyer-questions/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/resources/"
+    ]
+  },
+  "/resources/manufacturer-website-mistakes/": {
+    "title": "12 Mistakes on Manufacturers' Websites | Errorr",
+    "description": "Twelve real mistakes from industrial websites we have audited: false stock claims, copied city pages, mismatched details, and how to fix each one.",
+    "intro": "Every mistake on this page comes from a real industrial website we have audited or worked on. We do not name the sites. These things creep in when pages are made quickly or by several people. Most can be fixed without a new website.",
+    "sections": [
+      {
+        "heading": "Claims nobody can back up",
+        "body": [
+          {
+            "items": [
+              [
+                "1. Invented prices in the hidden product data",
+                "Websites carry structured data, a hidden description that search engines read. We have found price ranges, \"in stock\" and free returns there that nobody at the company had confirmed. Google's rules forbid misleading markup. Fix: remove anything a visitor cannot see on the page, and anything that is not true."
+              ],
+              [
+                "2. \"Ready stock\" and \"same-day delivery\" everywhere",
+                "We have seen same-day or next-day delivery promised to cities on the other side of the country. Fix: give a real dispatch time for the items you do keep, and write \"confirmed with your quote\" for the rest."
+              ],
+              [
+                "3. Approvals that cannot be shown",
+                "A logo or an approval number brings in serious buyers, and their first question is for the certificate. Fix: list only approvals you hold, with the number and the validity date. Remove the rest today."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pages that say the same thing",
+        "body": [
+          {
+            "items": [
+              [
+                "4. City pages with only the city name changed",
+                "We find this one often. Google's spam policies name pages aimed at particular cities, made to send people to one place, as an example of doorway abuse. Many of these pages never get indexed. Fix: keep the cities where you have something true to say, such as local industries you supply or how goods get there, and merge the rest."
+              ],
+              [
+                "5. A page for every grade, with the same text",
+                "If only the grade number changes, the buyer learns nothing. Fix: use one page with a grade table, and separate pages only for grades you can write about properly."
+              ],
+              [
+                "6. Two pages fighting for the same search",
+                "An article and a product page about the same item confuse Google and buyers. Fix: decide which one should rank, make the other clearly different, and link them."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Details that do not agree",
+        "body": [
+          {
+            "items": [
+              [
+                "7. Two addresses, or two founding years",
+                "We have found two business addresses on one website, and an About page that gave two different founding years. A purchase manager checking a new supplier notices. Fix: write your company facts once, then make the website, Google Business Profile and marketplaces match."
+              ],
+              [
+                "8. Answers that do not answer the question",
+                "On template pages the questions and answers can slip out of step, or the answer simply repeats the question. Fix: read every one aloud. If it does not help, delete it."
+              ],
+              [
+                "9. A home page about the wrong product",
+                "We have seen a home page lead with one product when the company mainly wanted to sell another. Fix: the first line should name what you most want to sell."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Things visitors and Google trip over",
+        "body": [
+          {
+            "items": [
+              [
+                "10. Notes to yourself, published",
+                "Planning notes, template labels and placeholder text can end up on live pages, because nobody opens them after launch. Fix: open one page of every type on a phone and read it from top to bottom."
+              ],
+              [
+                "11. Old addresses that lead nowhere",
+                "After a redesign, old links are often redirected to pages that do not exist, or through several hops. Fix: send each old address straight to the closest live page, in one step. If there is no close match, let it show a proper \"not found\" page."
+              ],
+              [
+                "12. A sitemap that says everything changed today",
+                "Some websites put today's date on every page each time the site is updated. Google uses that date only if it has proved accurate. Fix: change a page's date only when its content changes."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What to fix first",
+        "body": [
+          {
+            "steps": [
+              "The enquiry form, phone number and WhatsApp link. Send yourself a test enquiry from a phone and see who receives it.",
+              "False claims. They can cost you a customer, and they are quick to remove.",
+              "Company details that disagree.",
+              "The product page for your most profitable product.",
+              "Copied pages: improve, merge or remove them.",
+              "Technical clean-up, such as redirects and the sitemap."
+            ]
+          },
+          "The form comes first because nothing else matters if enquiries do not arrive. Test it after every update to the website, not once a year."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a new website to fix these?",
+        "a": "Usually not. Most are changes to words, details and settings. A new website makes sense when the current one cannot be edited, is very slow, or does not work on phones."
+      },
+      {
+        "q": "Should I delete my city pages?",
+        "a": "Not in one go. Check in Search Console which ones bring clicks or enquiries. Improve those, and redirect the empty ones to the closest useful page, such as the state or product page."
+      },
+      {
+        "q": "How can I check my own site for copied pages?",
+        "a": "Take one sentence from a page, put it in quotation marks and search for it on Google. If several of your own pages come back, they share that text. Do this for five pages and you will know how big the problem is."
+      },
+      {
+        "q": "Can you check my website for these?",
+        "a": "Yes. Our 30-minute audit is free. We look at your website, your search visibility and how enquiries reach you, and tell you what we would fix first."
+      }
+    ],
+    "links": [
+      "/services/website-design/",
+      "/free-audit/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/resources/ranking-but-no-clicks/",
+      "/resources/"
+    ]
+  },
+  "/resources/": {
+    "title": "Free Marketing Guides for Manufacturers | Errorr",
+    "description": "Free, practical guides from our work with manufacturers: find what buyers search for, write better product pages, collect complete RFQs, fix your site.",
+    "intro": "These guides explain how we work, in enough detail for you to do it yourself. They come from real projects with makers of flow meters, electropolished pipe and other industrial products. You can read all of them without giving us your email.",
+    "sections": [
+      {
+        "heading": "The guides",
+        "body": [
+          {
+            "links": [
+              [
+                "/resources/search-console-regex-buyer-questions/",
+                "Find the questions your buyers ask",
+                "Six Search Console filters to copy, and what to do with each list. This is the method behind our Iotaflow project."
+              ],
+              [
+                "/resources/product-page-checklist-manufacturers/",
+                "What to put on a product page",
+                "The ten parts a technical buyer looks for, with examples, and when to make a separate page."
+              ],
+              [
+                "/resources/rfq-checklist-industrial-products/",
+                "RFQ checklist",
+                "What to ask before quoting flow meters, pipes, tubes, flanges and parts made to drawing, with a reply to copy."
+              ],
+              [
+                "/resources/ranking-but-no-clicks/",
+                "Shown on Google but no clicks",
+                "How to find those pages, tell a title problem from a ranking problem, and rewrite the title."
+              ],
+              [
+                "/resources/manufacturer-website-mistakes/",
+                "12 mistakes on manufacturers' websites",
+                "Real problems from sites we have audited, how to fix each one, and what to fix first."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Start with the problem you have",
+        "body": [
+          {
+            "table": {
+              "head": [
+                "If this sounds like you",
+                "Read this first"
+              ],
+              "rows": [
+                [
+                  "We get no enquiries from the website",
+                  "12 mistakes on manufacturers' websites. Test your own form before anything else."
+                ],
+                [
+                  "We get enquiries, but we cannot quote them",
+                  "RFQ checklist"
+                ],
+                [
+                  "Google shows our pages, but few people visit",
+                  "Shown on Google but no clicks"
+                ],
+                [
+                  "We do not know what to write about",
+                  "Find the questions your buyers ask"
+                ],
+                [
+                  "Buyers visit the product page and leave",
+                  "What to put on a product page"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Work out what an enquiry costs you",
+        "body": [
+          "Before you spend more on any channel, find out what each one costs you per enquiry today. Our calculator does the sum, and the IndiaMART pages help you compare a marketplace with your own website.",
+          {
+            "links": [
+              [
+                "/tools/cost-per-enquiry-calculator/",
+                "Cost per enquiry calculator",
+                "Enter what you spend and how many enquiries you get."
+              ],
+              [
+                "/compare/indiamart-is-worth-it/",
+                "Is IndiaMART worth it?",
+                "How to decide from your own numbers."
+              ],
+              [
+                "/compare/indiamart-alternatives/",
+                "IndiaMART alternatives",
+                "Other places Indian manufacturers can find buyers."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "See the work behind the guides",
+        "body": [
+          {
+            "links": [
+              [
+                "/case-studies/iotaflow/",
+                "Iotaflow, flow meters",
+                "More than 300 enquiries in two years, with an average order value above ₹2 lakh."
+              ],
+              [
+                "/case-studies/sakshi-forge/",
+                "Sakshi Forge, electropolished pipes and tubes",
+                "A website built around the grades, finishes and standards its buyers search for."
+              ]
+            ]
+          },
+          "If a question about your own website is not answered here, send it to us on WhatsApp or by email. It may become the next guide."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are the guides really free?",
+        "a": "Yes. You can read and use all of them without giving us any details. Copy the checklists and filters into your own documents."
+      },
+      {
+        "q": "Who writes them?",
+        "a": "The Errorr team, from projects we have worked on. Facts about standards and Google's rules are checked before we publish, and we leave out anything we cannot confirm."
+      },
+      {
+        "q": "Can we do this ourselves instead of hiring an agency?",
+        "a": "Yes, if someone in your company has time for it every month. The method is not secret. An agency makes sense when nobody has the hours."
+      }
+    ],
+    "links": [
+      "/services/",
+      "/services/industrial-seo/",
+      "/services/b2b-lead-generation/",
+      "/free-audit/"
     ]
   }
 }

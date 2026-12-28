@@ -56,6 +56,7 @@ const Footer = () => (
                         <li><Link to="/free-audit/" className="hover:text-[#FF4D00] transition-colors">Contact</Link></li>
                         <li><Link to="/case-studies/iotaflow/" className="hover:text-[#FF4D00] transition-colors">Case Studies</Link></li>
                         <li><Link to="/case-studies/sakshi-forge/" className="hover:text-[#FF4D00] transition-colors">Sakshi Forge Project</Link></li>
+                        <li><Link to="/resources/" className="hover:text-[#FF4D00] transition-colors">Guides for Manufacturers</Link></li>
                         <li><Link to="/digital-marketing/ranchi/" className="hover:text-[#FF4D00] transition-colors">Digital Marketing in Ranchi</Link></li>
                         <li><Link to="/digital-marketing/mumbai/" className="hover:text-[#FF4D00] transition-colors">Digital Marketing in Mumbai</Link></li>
                         <li><Link to="/digital-marketing/delhi/" className="hover:text-[#FF4D00] transition-colors">Digital Marketing in Delhi NCR</Link></li>
