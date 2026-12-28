@@ -1,7 +1,7 @@
 {
   "/services/industrial-seo/": {
     "title": "Industrial SEO for Manufacturers in India | Errorr",
-    "description": "Industrial SEO that brings RFQs, not vanity traffic. One manufacturer got 300+ enquiries worth ₹2L+ each in 2 years. Book a free 30-min audit.",
+    "description": "Industrial SEO that brings RFQs, not vanity traffic. One client: 300+ enquiries in 2 years, average order value above ₹2 lakh. Book a free 30-min audit.",
     "intro": "Industrial SEO is the work of getting your products in front of engineers, purchase managers and distributors at the exact moment they search for them on Google. For a manufacturer, the goal is not traffic; it is qualified enquiries for orders worth lakhs. This page explains how we do it, what it involves month to month, and the results one of our manufacturing clients has seen: more than 300 enquiries in two years, with an average order value above ₹2 lakh.",
     "sections": [
       {
@@ -17,6 +17,13 @@
         "body": [
           "In practice, industrial SEO is four things done well and kept up month after month. First, product and category pages that a buyer can actually decide from: specifications, sizes, materials, standards, applications, photos and downloadable datasheets, with a clear way to ask for a quote. Second, content that answers the questions buyers ask before they buy, such as how to choose between two product types, which material suits a particular fluid or temperature, or what a standard means in practice. Third, technical health: a fast, mobile-friendly site that Google can crawl, with clean URLs, correct titles and structured data. Fourth, measurement: tracking enquiries, calls and WhatsApp messages back to the pages and searches that produced them.",
           "None of this is glamorous, and none of it works as a one-off project. Rankings for industrial terms are earned through depth and consistency: the manufacturer whose website answers the most buyer questions, most clearly, tends to win the enquiry."
+        ]
+      },
+      {
+        "heading": "Which page should you improve first?",
+        "body": [
+          "Start where money is closest. Take your most profitable product and look at its page the way a buyer would. Does it state the sizes, materials, standards and applications? Is there a datasheet and a real photograph? Can someone ask for a quotation from a phone in under a minute? If not, that page comes before any blog article.",
+          "Next, look for pages that already appear on the second or third page of Google. They are close to working, and a clearer title, the missing specifications and a few honest answers can move them. Brand new pages for new searches come third."
         ]
       },
       {
@@ -48,6 +55,13 @@
         "body": [
           "Traffic and rankings are useful signals, but they are not the goal. We report on them because they show whether the work is moving in the right direction, and we judge ourselves on enquiries and the quality of those enquiries. A page that ranks first for a term nobody buys from is worth less than a page on the second page of results for a term that brings one serious RFQ a month.",
           "This also shapes which pages we work on first. We prioritise products with the highest order values and margins, and the searches closest to a purchase decision, so the results show up where they matter most to your business."
+        ]
+      },
+      {
+        "heading": "Will AI answers replace Google for industrial buyers?",
+        "body": [
+          "Buyers now see AI summaries in Google and ask tools such as ChatGPT to suggest suppliers. For a manufacturer, the work that helps is mostly the same: clear pages that state facts plainly. Google says there are no additional requirements and no special optimisation needed to appear in its AI Overviews. A page has to be indexed and able to show a normal search snippet. Google's guide also says a site must be included in the generative AI features setting in Search Console, so check that yours is.",
+          "So write specifications as text, not only inside images or PDF files. Answer one question under one heading. Say who you are, what you make and where you supply. And keep your company details the same everywhere. Nobody can promise that an AI tool will recommend you, and we do not."
         ]
       },
       {
@@ -92,6 +106,22 @@
       {
         "q": "How do you report results?",
         "a": "You get a monthly report covering rankings, impressions and clicks from Google Search Console, and, most importantly, enquiries from forms, calls and WhatsApp, along with what we did that month and what we plan to do next."
+      },
+      {
+        "q": "How much does industrial SEO cost in India?",
+        "a": "It depends on how many products you want to rank, how much content must be written and the condition of your website. Our industrial SEO pricing page explains what drives the cost, and after a free audit we send a proposal with fixed deliverables."
+      },
+      {
+        "q": "Can you guarantee a first-page ranking?",
+        "a": "No, and nobody honestly can. Google itself says that no one can guarantee a number one ranking. We commit to agreed work each month, clear reporting and enquiries that you can trace to a page and a search."
+      },
+      {
+        "q": "What is the difference between SEO and Google Ads?",
+        "a": "With Google Ads you pay for each click and enquiries can start quickly, but they stop when you stop paying. SEO earns unpaid positions, takes months, and keeps working afterwards. Many manufacturers start with both."
+      },
+      {
+        "q": "Do we have to write the technical content ourselves?",
+        "a": "No. We write it from your catalogues, drawings and short interviews with your engineers, and your team checks it for accuracy before it goes live."
       }
     ],
     "links": [
@@ -100,7 +130,9 @@
       "/pricing/service/industrial-seo/",
       "/compare/indiamart-alternatives/",
       "/tools/cost-per-enquiry-calculator/",
-      "/case-studies/iotaflow/"
+      "/case-studies/iotaflow/",
+      "/services/google-ads/",
+      "/services/website-design/"
     ]
   },
   "/services/b2b-lead-generation/": {
@@ -146,6 +178,20 @@
         ]
       },
       {
+        "heading": "Enquiry, qualified enquiry, quotation, order: count all four",
+        "body": [
+          "Many disagreements between a sales team and its marketing agency come from one word: lead. We agree the meanings at the start. An enquiry is anyone who contacts you. A qualified enquiry is one you could supply: the right product, a sensible quantity, a real company and a place you deliver to. A quotation is a price you have sent. An order is an order.",
+          "When all four are counted for each channel, problems are easy to find. Plenty of enquiries but few qualified ones means the wrong searches or an unclear page. Many quotations but few orders points to price, delivery time or follow-up, and more advertising will not fix that."
+        ]
+      },
+      {
+        "heading": "Should you buy a list of leads instead?",
+        "body": [
+          "Lists of company names and phone numbers are cheap and quick to buy, and they usually disappoint. The people on them have not asked to hear from you, the details are often out of date, and the same list has been sold to others. Sending bulk messages to people who did not agree to them can also get your WhatsApp number or email address blocked.",
+          "A small list you build yourself is different. Fifty companies that you know use your product, with the name of the right engineer or buyer and a personal message, is honest outreach, and it works well next to the enquiries that come in from search."
+        ]
+      },
+      {
         "heading": "Speed of response matters as much as the lead itself",
         "body": [
           "One of the most common leaks we see is not in marketing at all. It is in what happens after an enquiry arrives. If a buyer has contacted three suppliers, the first one to respond with a clear, useful answer has a real advantage.",
@@ -153,10 +199,24 @@
         ]
       },
       {
+        "heading": "What to do with enquiries that go quiet",
+        "body": [
+          "Industrial orders are often delayed rather than lost: the project is on hold, the budget is waiting for approval, or the buyer is still comparing samples. Send a short follow-up a few days after the quotation, another after two weeks, and then one a month, each time with something useful such as a datasheet, a similar application or a delivery update.",
+          "Ask one direct question: \"Is this still planned, and when do you expect to decide?\" The answer tells you whether to keep the enquiry open. Write down why each one was lost as well. After a few months, the reasons show you what to fix on the website, in the price or in the way you quote."
+        ]
+      },
+      {
         "heading": "How an engagement runs",
         "body": [
           "We start with a free audit of your website, Search Console data and current enquiry sources, so we know where leads come from today. From there we agree on the channel mix: usually SEO as the foundation, Google Ads for faster results, and LinkedIn where you have a clear list of target accounts.",
           "A dedicated project manager runs the work day to day. Our paid-media specialist manages Google Ads and Meta Ads, our in-house developer makes website and tracking changes directly, and strategy is led by our founder, Akshat Raj. Every month you get a report showing enquiries by channel, what they cost, and what we plan to change next."
+        ]
+      },
+      {
+        "heading": "What affects the cost",
+        "body": [
+          "The cost depends on how many products and regions you want to cover, how many pages have to be written, which channels are used, and whether the website needs repairs first. Advertising spend is separate from our fee, because it goes to Google or LinkedIn. After the free audit we send a written proposal with fixed deliverables, so you can see what is included before you decide.",
+          "To judge any proposal, ours included, work backwards. Take the profit on an average order, estimate how many qualified enquiries you need for one order, and you know the most you can afford to pay for an enquiry. Our cost per enquiry calculator does this arithmetic."
         ]
       },
       {
@@ -186,6 +246,22 @@
       {
         "q": "How do we contact you?",
         "a": "Book a free 30-minute audit through the form on this page, call or WhatsApp +91 62875 43232, or email info@errorr.in."
+      },
+      {
+        "q": "How much does B2B lead generation cost for a manufacturer?",
+        "a": "It depends on the number of products, regions and channels, and the state of your website. Ad spend is separate from the agency fee. After a free audit we send a written proposal with fixed deliverables."
+      },
+      {
+        "q": "What is a good cost per lead for a manufacturer?",
+        "a": "There is no single good number, because it depends on your order value and margin. Work out the profit on an average order and how many qualified enquiries it takes to win one. If the cost of those enquiries is well below the profit, it is working."
+      },
+      {
+        "q": "Are the leads shared with other companies?",
+        "a": "No. Buyers contact you directly through your own website, phone, WhatsApp or ads, so the enquiries belong only to you."
+      },
+      {
+        "q": "Should we buy a B2B leads database?",
+        "a": "Usually not. The people on bought lists have not asked to hear from you, and the details are often old. A short list of target companies that you research yourself works better."
       }
     ],
     "links": [
@@ -211,6 +287,17 @@
           "IndiaMART is the largest B2B marketplace in India, and for many manufacturers it was the first place they ever received an online enquiry. It is easy to get listed, and buyers use it heavily. Those are real advantages.",
           "The common frustrations are also real. The same buyer requirement is often sent to several suppliers, so you are competing on the same request from the first minute. Many enquiries are small, vague or purely price-driven. Your listing sits on a page next to competitors, and your brand is secondary to the platform's. And as you pay for a higher listing or more leads, the cost per useful enquiry is not always clear, because most manufacturers never track how many of those enquiries actually became orders.",
           "None of this means IndiaMART is useless. It means it works best as one channel among several, measured against the others, rather than as the only source of leads."
+        ]
+      },
+      {
+        "heading": "The seven alternatives at a glance",
+        "body": [
+          "Fastest to start: Google Ads. Enquiries can begin in the first weeks, and they stop when you stop paying.",
+          "Best long-term value: your own website with SEO. It is slow at first, but the enquiries are yours alone and keep coming.",
+          "Best when you can name your customers: LinkedIn outreach to a list of target companies.",
+          "Closest to what you have now: other Indian marketplaces, with much the same strengths and weaknesses.",
+          "Best for foreign buyers: international marketplaces and directories, next to an export-ready website.",
+          "Best for trust and repeat business: trade shows and distributors. Best for government buyers: the GeM portal."
         ]
       },
       {
@@ -252,10 +339,24 @@
         ]
       },
       {
+        "heading": "Alternative 7: Selling to government buyers on GeM",
+        "body": [
+          "The Government e-Marketplace (GeM) is where central and state departments and public sector companies buy goods and services. It is a buying portal rather than a lead portal: buyers place orders and run bids there. GeM describes its sellers as original equipment manufacturers and their authorised resellers, so a manufacturer can register directly.",
+          "It suits products with clear specifications that government offices, hospitals, railways or public sector plants buy regularly. Be ready for bids decided largely on price, strict delivery terms and paperwork. Charges and registration rules have changed over the years, so read the current terms on gem.gov.in before you plan around them."
+        ]
+      },
+      {
         "heading": "When IndiaMART is still the right choice",
         "body": [
           "To be fair, there are situations where we would tell a manufacturer to keep IndiaMART: when you are just starting and need enquiries immediately; when your products are standard, high-volume items that buyers genuinely compare on price; when your website is not ready yet; or when IndiaMART is already producing orders at a cost you are happy with.",
           "The smarter question is not \"IndiaMART or something else?\" but \"what does each channel cost per real enquiry and per order?\" Once you know that, the decision usually makes itself."
+        ]
+      },
+      {
+        "heading": "Which alternative should you try first?",
+        "body": [
+          "If you need orders this quarter, start with Google Ads for your two or three most profitable products, and send the clicks to a proper product page. If your order book is steady and you want better enquiries next year, put the money into SEO and product pages. If you sell to fewer than a hundred companies in total, make the list and reach them on LinkedIn, by phone and in person.",
+          "If your budget is very small, begin with what costs only time: a complete Google Business Profile, free marketplace listings, and one excellent page for your best product. Do one of these properly before adding the next. Five half-finished channels bring fewer enquiries than one good one."
         ]
       },
       {
@@ -286,6 +387,22 @@
       {
         "q": "How can I compare the cost of each lead source?",
         "a": "Divide what you spend on each channel, including subscription, ad spend and staff time, by the enquiries it brings, then by the orders. Our free cost per enquiry calculator does this for you."
+      },
+      {
+        "q": "Is there a free alternative to IndiaMART?",
+        "a": "Yes. A Google Business Profile, free listings on other directories and a LinkedIn company page cost only time. Your own website is not free, but the enquiries it brings are not shared with other suppliers."
+      },
+      {
+        "q": "What is the best IndiaMART alternative for exporters?",
+        "a": "An export-ready website that ranks for your product in the countries you want, supported by Google Ads there. International marketplaces can add enquiries, but price competition on them is strong."
+      },
+      {
+        "q": "Can a manufacturer sell directly to the government?",
+        "a": "Yes, through the Government e-Marketplace (GeM), where manufacturers can register as sellers. Check the current registration terms and charges on gem.gov.in first."
+      },
+      {
+        "q": "How long does it take to replace IndiaMART enquiries?",
+        "a": "It depends on your products and competition. Google Ads can bring direct enquiries within weeks, while SEO takes months. Keep your listing until your own channels bring orders at a cost you are happy with."
       }
     ],
     "links": [
@@ -293,7 +410,10 @@
       "/services/industrial-seo/",
       "/services/b2b-lead-generation/",
       "/compare/alibaba-alternatives/",
-      "/tools/cost-per-enquiry-calculator/"
+      "/tools/cost-per-enquiry-calculator/",
+      "/services/google-ads/",
+      "/services/linkedin-abm/",
+      "/services/export-marketing/"
     ]
   },
   "/compare/indiamart-is-worth-it/": {
@@ -899,7 +1019,7 @@
       {
         "heading": "How cable buyers actually search",
         "body": [
-          "Most cable searches are built from the specification. Buyers combine the number of cores, the cross-section in square millimetres, the conductor (copper or aluminium), the insulation (PVC, XLPE or rubber), armoured or unarmoured, and the voltage grade: \"3.5 core 95 sq mm aluminium armoured cable\", \"multicore control cable 1.5 sq mm\", \"instrumentation cable with individual pair shielding\". Others search by standard. IS 694 covers PVC-insulated house wires and flexible cables up to 450/750 V, IS 1554 covers heavy-duty PVC power cables up to 1,100 V, IS 7098 covers XLPE cables, IS 14255 covers aerial bunched cables, and EN 50618 and IEC 62930 cover solar photovoltaic cables such as the H1Z2Z2-K type. Many add a property: FR, FRLS, LSZH or zero-halogen, UV-resistant, oil-resistant or submersible.",
+          "Most cable searches are built from the specification. Buyers combine the number of cores, the cross-section in square millimetres, the conductor (copper or aluminium), the insulation (PVC, XLPE or rubber), armoured or unarmoured, and the voltage grade: \"3.5 core 95 sq mm aluminium armoured cable\", \"multicore control cable 1.5 sq mm\", \"instrumentation cable with individual pair shielding\". Others search by standard. IS 694 covers PVC-insulated house wires and flexible cables up to 450/750 V, IS 1554 covers heavy-duty PVC-insulated cables (Part 1 for voltages up to 1,100 V, Part 2 for 3.3 kV to 11 kV), IS 7098 covers XLPE cables, IS 14255 covers aerial bunched cables, and EN 50618 and IEC 62930 cover solar photovoltaic cables such as the H1Z2Z2-K type. Many add a property: FR, FRLS, LSZH or zero-halogen, UV-resistant, oil-resistant or submersible.",
           "Then there are commercial searches: \"price per metre\", \"price list\", \"manufacturer in\" a city, \"dealership\" and \"distributorship\". Each specific search is small, but there are thousands of combinations, and the people typing them are close to buying. We do not quote search volumes we have not checked. In the audit, we pull real numbers for your own product range from keyword tools and from your Search Console data, and rank them by how likely they are to turn into orders."
         ]
       },
@@ -911,11 +1031,32 @@
         ]
       },
       {
+        "heading": "BIS certification: say it clearly on every page",
+        "body": [
+          "BIS lists common cable standards, including IS 694, IS 1554 and IS 7098, among the products under compulsory certification, so a serious buyer expects to see the ISI mark and your licence number. Put the licence number, the standard and the size range it covers on the product page itself, not only on a certificates page. Quality control orders are revised from time to time, so check the current list on the BIS website for your exact product.",
+          "Be precise about what each licence covers. If your licence is for sizes up to 240 sq mm, say so. Consultants check, and a claim that turns out to be wider than the licence can cost you a place on the approved list."
+        ]
+      },
+      {
         "heading": "The pages we build for a cable and wire manufacturer",
         "body": [
           "Product family pages for each range you make: LT and HT power cables, control cables, instrumentation cables, flexible cables, house wires, solar cables, submersible cables and aerial bunched cables. Each page carries a construction table, the size range, the applicable standards, typical applications and a downloadable datasheet PDF, so a buyer can check your product against their specification without calling.",
           "A standards and approvals page listing your BIS licences, the type test reports you hold (for example from CPRI or ERDA), ISO certifications, and the consultants, PSUs and EPC companies whose approved-make lists include you. Procurement teams look for this before they shortlist a supplier, and it is often missing from cable websites.",
           "Specification pages for your highest-value sizes, application pages (solar plants, commercial buildings, industrial plants, infrastructure), a dealer and distributor page with a separate enquiry form, and a request-for-quote form that accepts a BOQ upload. Each form is tagged so you can see which page produced which enquiry."
+        ]
+      },
+      {
+        "heading": "What to ask a cable buyer in the enquiry form",
+        "body": [
+          "A cable quotation goes wrong when one detail is missing. Ask for the number of cores and size, copper or aluminium, insulation and sheath, armoured or unarmoured, voltage grade, the standard, total length and preferred drum length, delivery location, and the date the material is needed on site. Let the buyer upload a BOQ instead of typing all of this.",
+          "Two more questions help your sales team decide how to reply: is the order for a running project or for a tender estimate, and is there an approved list of makes? A tender estimate still deserves an answer, but a site that needs cable next week should be called first."
+        ]
+      },
+      {
+        "heading": "Getting on to approved make lists",
+        "body": [
+          "Many project orders are decided before anyone asks for a price, because the consultant's specification names the makes that are allowed. Getting on that list is slow work, but every approval can bring orders for years. Consultants and EPC companies usually want a company profile, licences, type test reports, a list of completed supplies and sometimes a factory visit.",
+          "Your website can do half of this work. Keep those documents together on one page, let visitors ask for a full approval file, and add a separate \"vendor registration\" contact so these requests are not mixed up with price enquiries. Then approach consultants directly, one region at a time."
         ]
       },
       {
@@ -976,6 +1117,18 @@
       {
         "q": "How long does it take to see results?",
         "a": "Google Ads can bring enquiries within weeks. SEO builds over months: specification and product pages usually start appearing first, followed by clicks and quotation requests as more pages rank."
+      },
+      {
+        "q": "Is BIS certification compulsory for cables in India?",
+        "a": "BIS lists widely used cable standards such as IS 694, IS 1554 and IS 7098 under compulsory certification. Check the current list on the BIS website for your exact product, and show your licence number on the product page."
+      },
+      {
+        "q": "How can a cable manufacturer get on an approved make list?",
+        "a": "Approach consultants, EPC companies and utilities with a complete file: company profile, BIS licences, type test reports, a supply list and quality documents. A website page that holds these together makes the request easy to approve."
+      },
+      {
+        "q": "What details should a cable enquiry form ask for?",
+        "a": "Cores and size, conductor, insulation, armour, voltage grade, standard, total length, delivery location and the date needed, with an option to upload a BOQ."
       }
     ],
     "links": [
@@ -984,7 +1137,9 @@
       "/services/google-ads/for/cables-and-wires/",
       "/services/b2b-lead-generation/for/wire-harness/",
       "/compare/indiamart-is-worth-it/",
-      "/case-studies/iotaflow/"
+      "/case-studies/iotaflow/",
+      "/services/google-ads/",
+      "/services/linkedin-abm/"
     ]
   },
   "/services/b2b-lead-generation/for/jigs-and-fixtures/": {
@@ -1022,9 +1177,30 @@
         ]
       },
       {
+        "heading": "What an engineer should be able to send you",
+        "body": [
+          "The more you know before the first call, the better your concept and price will be. Ask for the part drawing or 3D model with its datums, the operation (welding, milling, drilling, assembly or checking), the machine or robot it will run on, the parts needed per shift, how the part is loaded, and the target date for trials. For a checking fixture, ask which dimensions must be checked and whether a gauge study is expected.",
+          "Offer to sign a confidentiality agreement before drawings are shared, and say so next to the upload button. Engineers at vehicle and component plants often cannot send a drawing of an unreleased part without one, and many will leave quietly instead of asking."
+        ]
+      },
+      {
+        "heading": "Explaining the price of a fixture",
+        "body": [
+          "Every fixture is different, so a price list makes no sense, but silence about price costs you enquiries. Explain what moves it: the size and number of parts held at once, manual or hydraulic clamping, the accuracy required, sensors and error-proofing, the material and hardening of the wear parts, inspection reports, and trials at your works or theirs.",
+          "It also helps to say what a very cheap fixture tends to cost later: rejected parts, slow loading and locators that wear out early. Buyers have to defend the price to their own purchase department, and a page like this gives them the words."
+        ]
+      },
+      {
         "heading": "Account-based outreach to the plants you want",
         "body": [
           "Because buyers are concentrated, we start with a list of target plants in and around your cluster and identify the tooling, process and NPD engineers there. On LinkedIn we keep you in front of them with short project stories, design tips and evidence of capability, followed by direct outreach when there is a reason to talk, such as a new model launch at their plant. Engineers who see you on LinkedIn will look you up on Google, so your website needs to back up what they have seen."
+        ]
+      },
+      {
+        "heading": "Turning one fixture into regular work",
+        "body": [
+          "The second order is easier to win than the first. After a fixture is accepted, ask how it is running after a month, offer spare locators and clamps, and keep the design on file so that a repeat or a modified version can be quoted in a day. Ask who else in the plant orders tooling, because the machining, welding and quality teams often buy separately.",
+          "Plants also keep a list of registered tooling suppliers. Ask what is needed to join it, and keep the usual documents ready: company profile, machine list, inspection equipment, quality certificates and two or three project summaries."
         ]
       },
       {
@@ -1073,6 +1249,22 @@
       {
         "q": "How long does it take to get enquiries?",
         "a": "Google Ads and LinkedIn outreach can start conversations within weeks. SEO builds over months, with fixture type pages and design articles usually appearing first."
+      },
+      {
+        "q": "What should an RFQ for a jig or fixture include?",
+        "a": "The part drawing or 3D model with datums, the operation, the machine it will run on, the output needed per shift, the clamping preference and the target date. If some of this is not ready, a sample part and a phone call are enough to start."
+      },
+      {
+        "q": "Can we show our projects if we have signed an NDA?",
+        "a": "Only what the agreement allows. You can usually describe the type of part, the problem and the result without naming the customer or showing the part, but ask for written permission if you are unsure."
+      },
+      {
+        "q": "How do we become a registered tooling supplier at a large plant?",
+        "a": "Ask the purchase or tooling department for its supplier registration requirements. Expect to give a company profile, machine and inspection lists, quality certificates and examples of similar work. A small first order done well is often the real test."
+      },
+      {
+        "q": "Should a fixture manufacturer publish prices?",
+        "a": "Not as a list, because every fixture is different. Explain what affects the price and how quickly you quote after receiving a drawing. That answers the question and still brings the enquiry to you."
       }
     ],
     "links": [

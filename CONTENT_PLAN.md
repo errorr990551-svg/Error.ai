@@ -10,14 +10,14 @@ When a fresh Search Console export arrives, move pages with impressions to the t
 - [x] https://errorr.in/services/google-ads/ (2026-12-27)
 - [x] https://errorr.in/services/website-design/ (2026-12-27)
 - [x] https://errorr.in/services/b2b-lead-generation/for/wire-harness/ (2026-12-27)
+- [x] https://errorr.in/compare/indiamart-alternatives/ (2026-12-28)
+- [x] https://errorr.in/services/b2b-lead-generation/ (2026-12-28)
+- [x] https://errorr.in/services/industrial-seo/ (2026-12-28)
+- [x] https://errorr.in/services/b2b-lead-generation/for/cables-and-wires/ (2026-12-28)
+- [x] https://errorr.in/services/b2b-lead-generation/for/jigs-and-fixtures/ (2026-12-28)
 
 ## Next
 
-- [ ] https://errorr.in/compare/indiamart-alternatives/
-- [ ] https://errorr.in/services/b2b-lead-generation/
-- [ ] https://errorr.in/services/industrial-seo/
-- [ ] https://errorr.in/services/b2b-lead-generation/for/cables-and-wires/
-- [ ] https://errorr.in/services/b2b-lead-generation/for/jigs-and-fixtures/
 - [ ] https://errorr.in/
 - [ ] https://errorr.in/services/
 - [ ] https://errorr.in/about/
