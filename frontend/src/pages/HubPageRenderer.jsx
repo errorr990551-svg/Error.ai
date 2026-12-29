@@ -60,7 +60,7 @@ const HubPageRenderer = ({ route }) => {
             <span className="w-8 h-[2px] bg-brand-orange mr-3"></span>
             {childPages.length} pages
           </div>
-          <h1 className="text-3xl md:text-5xl font-black text-brand-dark mb-4 leading-tight font-heading tracking-tight">
+          <h1 className="text-[min(7vw,1.875rem)] md:text-5xl font-black text-brand-dark mb-4 leading-tight font-heading tracking-tight">
             {hubData.H1 || hubData['Title Tag']}
           </h1>
           <p className="text-gray-600 text-base md:text-lg max-w-3xl leading-relaxed font-medium">

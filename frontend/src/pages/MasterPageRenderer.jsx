@@ -15,7 +15,7 @@ const MasterPageRenderer = ({ route }) => {
 
       <section className="px-4 py-16 mb-12 bg-white border-b border-gray-100">
         <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-5xl font-black text-brand-dark mb-6 leading-tight font-heading tracking-tight">
+          <h1 className="text-[min(7vw,1.875rem)] md:text-5xl font-black text-brand-dark mb-6 leading-tight font-heading tracking-tight">
             {pageData.H1 || pageData['Title Tag']}
           </h1>
           <p className="text-gray-600 text-base md:text-lg max-w-3xl leading-relaxed font-medium">

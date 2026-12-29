@@ -24,11 +24,11 @@ When a fresh Search Console export arrives, move pages with impressions to the t
 
 ## Next
 
-- [ ] https://errorr.in/
-- [ ] https://errorr.in/services/
-- [ ] https://errorr.in/about/
-- [ ] https://errorr.in/case-studies/iotaflow/
-- [ ] https://errorr.in/free-audit/
+- [x] https://errorr.in/ (2026-12-29)
+- [x] https://errorr.in/services/ (2026-12-29)
+- [x] https://errorr.in/about/ (2026-12-29)
+- [x] https://errorr.in/case-studies/iotaflow/ (2026-12-29)
+- [x] https://errorr.in/free-audit/ (2026-12-29)
 - [ ] https://errorr.in/services/linkedin-abm/
 - [ ] https://errorr.in/services/export-marketing/
 - [ ] https://errorr.in/compare/alibaba-alternatives/

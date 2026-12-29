@@ -6,7 +6,7 @@ const TEXT = 'text-gray-600 leading-relaxed text-sm sm:text-base';
 // A body item is a paragraph (string) or one of:
 //   { list: [] }  { steps: [] }  { code: '' }  { items: [[title, text]] }
 //   { links: [[path, label, text]] }  { table: { head: [], rows: [[]] } }
-const Block = ({ item }) => {
+export const Block = ({ item }) => {
   if (typeof item === 'string') return <p className={TEXT}>{item}</p>;
   if (item.list) {
     return (

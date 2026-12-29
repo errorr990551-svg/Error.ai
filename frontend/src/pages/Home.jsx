@@ -1,24 +1,7 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { BUSINESS, STATIC_PAGES } from '../seo/config';
-import {
-  ArrowRight,
-  Search,
-  Code,
-  Users,
-  TrendingUp,
-  PenTool,
-  Monitor,
-  Phone,
-  Mail,
-  MapPin,
-  CheckCircle,
-  Award,
-  Globe,
-  BarChart,
-  Zap
-} from 'lucide-react';
+import { ArrowRight, Search, BarChart, Zap } from 'lucide-react';
 
 /* --- Hero Section --- */
 const Hero = () => (
@@ -27,14 +10,14 @@ const Hero = () => (
     <div className="absolute top-0 right-0 w-1/2 h-full bg-[#EAE8DE] -skew-x-12 translate-x-24 z-0 hidden lg:block"></div>
 
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-      <div className="lg:grid lg:grid-cols-2 lg:gap-8 items-center">
+      <div className="lg:grid lg:grid-cols-[3fr_2fr] lg:gap-8 items-center">
         {/* Left Side Content */}
         <div className="mb-12 lg:mb-0">
           <div className="flex items-center text-[#FF4D00] text-[10px] font-bold tracking-[0.2em] uppercase mb-6">
             <span className="w-8 h-[2px] bg-[#FF4D00] mr-3"></span>
             Industrial SEO &amp; B2B Lead Generation — Since 2023
           </div>
-          <h1 className="text-[42px] md:text-[5rem] font-[800] text-[#0A0A0A] tracking-[-0.05em] mb-6 leading-[0.9] font-heading">
+          <h1 className="text-[7.4vw] lg:text-[min(4.6vw,3.75rem)] font-[800] text-[#0A0A0A] tracking-[-0.05em] mb-6 leading-[1] font-heading">
             Industrial SEO <br />
             &amp; B2B Leads for <br />
             <span className="text-[#FF4D00]">Manufacturers.</span>
@@ -92,7 +75,7 @@ const Hero = () => (
               </div>
               <div>
                 <p className="text-3xl font-black text-[#0A0A0A] font-heading tracking-tighter">₹2L+</p>
-                <p className="text-xs text-gray-400 font-medium mt-0.5">Average order value</p>
+                <p className="text-xs text-gray-400 font-medium mt-0.5">Their average order value</p>
               </div>
             </motion.div>
 
@@ -107,7 +90,7 @@ const Hero = () => (
               </div>
               <div>
                 <p className="text-3xl font-black text-[#0A0A0A] font-heading tracking-tighter">70k</p>
-                <p className="text-xs text-gray-400 font-medium mt-0.5">Google impressions a year</p>
+                <p className="text-xs text-gray-400 font-medium mt-0.5">Their Google impressions a year</p>
               </div>
             </motion.div>
           </div>
@@ -169,8 +152,8 @@ const Services = () => {
         <div className="mb-16">
           <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">What We Do</h2>
           <h3 className="text-4xl md:text-[4rem] font-bold text-brand-dark mb-6 tracking-tight max-w-3xl leading-[1.2] font-heading">
-            Full-Stack Digital <br />
-            Marketing
+            Six Ways to Reach <br />
+            Buyers
           </h3>
           <p className="text-gray-500 text-base max-w-xl leading-relaxed font-medium opacity-80">
             Every service is built around one number: qualified enquiries from buyers who can place real orders.
@@ -208,9 +191,9 @@ const Process = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="mb-20 max-w-4xl mx-auto text-center">
         <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">Our Process</h2>
-        <h3 className="text-4xl md:text-6xl font-bold text-brand-dark mb-6 tracking-tight leading-[1.2] font-heading">From Strategy to Scale</h3>
+        <h3 className="text-4xl md:text-6xl font-bold text-brand-dark mb-6 tracking-tight leading-[1.2] font-heading">From Audit to Enquiries</h3>
         <p className="text-gray-500 text-base max-w-xl leading-relaxed font-medium opacity-80 mx-auto">
-          We follow a clear, transparent process designed to get you results fast — and keep improving over time.
+          The same four steps for every client, so you always know what is being done and what comes next.
         </p>
       </div>
 
@@ -219,10 +202,10 @@ const Process = () => (
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 relative z-10">
           {[
-            { num: "01", title: "Discovery & Audit", desc: "Deep dive into your business, competitors, and current digital presence." },
-            { num: "02", title: "Strategy Blueprint", desc: "A custom roadmap with clear KPIs, timelines, and channel priorities." },
-            { num: "03", title: "Launch & Execute", desc: "Campaigns go live within 48 hours. Fast, quality, no excuses." },
-            { num: "04", title: "Optimize & Scale", desc: "Weekly reporting, monthly reviews, continuous improvement and scaling." }
+            { num: "01", title: "Free audit", desc: "We look at your website, your search data and where enquiries come from today." },
+            { num: "02", title: "Written proposal", desc: "Which products and channels come first, what is included, and the fee." },
+            { num: "03", title: "Build", desc: "Product pages, answers to buyer questions, technical fixes, and ads if you need enquiries sooner." },
+            { num: "04", title: "Measure and improve", desc: "A monthly report on enquiries: what we did, what changed and what comes next." }
           ].map((step, i) => (
             <div key={i} className="relative text-center flex flex-col items-center group">
               <div className="w-24 h-24 rounded-full flex items-center justify-center text-2xl font-bold mb-8 transition-all duration-300 bg-brand-offwhite text-[#0A0A0A] border-2 border-gray-100 shadow-sm group-hover:border-[#FF4D00] group-hover:bg-[#FF4D00] group-hover:text-white group-hover:shadow-xl group-hover:shadow-orange-500/20">
@@ -248,15 +231,15 @@ const Stats = () => (
         <h3 className="text-4xl md:text-[4rem] font-bold text-brand-dark tracking-tight leading-[1.2] font-heading pb-2">Two Years of SEO for a Flow Meter Manufacturer</h3>
       </div>
 
-      <div className="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-x-auto overflow-hidden">
-        <div className="flex divide-x divide-gray-50 min-w-max">
+      <div className="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden">
+        <div className="grid grid-cols-2 lg:grid-cols-4">
           {[
-            { number: "300+", label: "Enquiries for one manufacturer", highlight: true },
+            { number: "300+", label: "Enquiries in two years", highlight: true },
             { number: "₹2L+", label: "Average order value" },
             { number: "4–5k", label: "Clicks from Google a year" },
-            { number: "6", label: "Specialists on the team" }
+            { number: "70k", label: "Google impressions a year" }
           ].map((stat, i) => (
-            <div key={i} className="flex-1 p-12 text-center min-w-[200px] hover:bg-gray-50/50 transition-colors duration-300">
+            <div key={i} className="px-4 py-10 lg:p-12 text-center hover:bg-gray-50/50 transition-colors duration-300">
               <div className={`text-5xl font-bold mb-4 tracking-tighter ${stat.highlight ? 'text-[#FF4D00]' : 'text-[#0A0A0A]'}`}>
                 {stat.number}
               </div>
@@ -271,51 +254,73 @@ const Stats = () => (
 
 
 /* --- Industries Section --- */
-const Industries = () => {
-  const industries = [
-    { name: "Manufacturers", icon: "🏭" },
-    { name: "Exporters", icon: "🚢" },
-    { name: "Industrial Equipment", icon: "⚙️" },
-    { name: "Engineering & Fabrication", icon: "🔩" },
-    { name: "Industrial Suppliers", icon: "📦" },
-    { name: "B2B Services", icon: "💼" },
-    { name: "Construction Firms", icon: "🏗️" },
-    { name: "SaaS Companies", icon: "💡" },
-    { name: "Startups & Founders", icon: "🚀" },
-    { name: "Law Firms & Lawyers", icon: "⚖️" },
-    { name: "Real Estate Agencies", icon: "🏠" },
-    { name: "Local Businesses", icon: "🏪" },
-  ];
+const INDUSTRIES = [
+  ['CNC machining', '/services/industrial-seo/for/cnc-machining/'],
+  ['Injection moulding', '/services/industrial-seo/for/injection-moulding/'],
+  ['Die casting', '/services/industrial-seo/for/die-casting/'],
+  ['Forging', '/services/industrial-seo/for/forging/'],
+  ['Sheet metal fabrication', '/services/industrial-seo/for/sheet-metal-fabrication/'],
+  ['Auto components', '/services/industrial-seo/for/auto-components/'],
+  ['Pumps', '/services/industrial-seo/for/pumps/'],
+  ['Valves', '/services/industrial-seo/for/valves/'],
+  ['Cables and wires', '/services/b2b-lead-generation/for/cables-and-wires/'],
+  ['Wire harnesses', '/services/b2b-lead-generation/for/wire-harness/'],
+  ['Jigs and fixtures', '/services/b2b-lead-generation/for/jigs-and-fixtures/'],
+  ['Flow meters', '/case-studies/iotaflow/'],
+];
 
-  return (
-    <div className="py-24 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-16">
-          <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">Industries We Serve</h2>
-          <h3 className="text-4xl md:text-[4rem] font-bold text-[#0A0A0A] mb-6 tracking-tight max-w-4xl leading-[1.2] font-heading pb-2">
-            Built for <br />
-            Businesses Ready <br />
-            to Grow
-          </h3>
-          <p className="text-gray-500 text-base max-w-xl leading-relaxed font-medium opacity-80">
-            Most of our clients are manufacturers and exporters who need enquiries across India and abroad. We also work with startups, law firms and service businesses.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
-          {industries.map((ind, i) => (
-            <div key={i} className="bg-white px-4 py-5 rounded-2xl shadow-sm border border-gray-100 flex items-center gap-3 hover:border-brand-orange hover:shadow-md transition-all cursor-pointer h-24">
-              <div className="text-2xl flex-shrink-0">{ind.icon}</div>
-              <div className="font-semibold text-brand-dark text-xs leading-tight">{ind.name}</div>
-            </div>
-          ))}
-        </div>
+const Industries = () => (
+  <div className="py-24 bg-white">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="mb-16">
+        <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">Industries We Serve</h2>
+        <h3 className="text-4xl md:text-[4rem] font-bold text-[#0A0A0A] mb-6 tracking-tight max-w-4xl leading-[1.2] font-heading pb-2">
+          What do you make?
+        </h3>
+        <p className="text-gray-500 text-base max-w-xl leading-relaxed font-medium opacity-80">
+          Buyers of pumps and buyers of castings search in different ways. Choose your product to see how its buyers look for a
+          supplier, and what your website should tell them.
+        </p>
       </div>
+
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+        {INDUSTRIES.map(([name, to]) => (
+          <Link key={to} to={to} className="bg-white px-5 py-5 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between gap-3 hover:border-brand-orange hover:shadow-md transition-all font-semibold text-brand-dark text-sm leading-tight">
+            {name} <ArrowRight size={16} className="text-[#FF4D00] shrink-0" />
+          </Link>
+        ))}
+      </div>
+      <p className="mt-8 text-gray-500 text-sm max-w-xl leading-relaxed">
+        Product not listed? The method is the same. We also work with startups, law firms and service businesses.
+      </p>
     </div>
-  );
-};
+  </div>
+);
 
+/* --- Free guides --- */
+const GUIDES = [
+  ['/resources/search-console-regex-buyer-questions/', 'Find the questions your buyers ask', 'Six Search Console filters you can copy today.'],
+  ['/resources/product-page-checklist-manufacturers/', 'What to put on a product page', 'The ten parts a technical buyer looks for.'],
+  ['/resources/rfq-checklist-industrial-products/', 'RFQ checklist', 'What to ask before you quote, with a reply to copy.'],
+];
 
+const Guides = () => (
+  <div className="py-24 bg-white border-t border-gray-100">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-4">Free Guides</h2>
+      <h3 className="text-4xl md:text-5xl font-bold text-brand-dark tracking-tight leading-[1.2] mb-10 font-heading">Prefer to try it yourself first?</h3>
+      <div className="grid md:grid-cols-3 gap-6">
+        {GUIDES.map(([to, title, text]) => (
+          <Link key={to} to={to} className="bg-brand-offwhite p-8 rounded-2xl border border-gray-100 hover:border-[#FF4D00] transition-colors">
+            <h4 className="text-lg font-bold text-brand-dark mb-2">{title}</h4>
+            <p className="text-gray-600 text-sm leading-relaxed">{text}</p>
+          </Link>
+        ))}
+      </div>
+      <Link to="/resources/" className="inline-block mt-8 font-bold text-[#C73A00] underline underline-offset-4 hover:no-underline">See all guides</Link>
+    </div>
+  </div>
+);
 
 /* --- Case study + approach (real results only) --- */
 const CaseStudy = () => (
@@ -339,6 +344,9 @@ const CaseStudy = () => (
         <div className="mt-8 flex flex-wrap gap-3">
           <Link to="/case-studies/iotaflow/" className="px-6 py-3 bg-[#0A0A0A] text-white rounded-full font-semibold text-sm hover:bg-[#FF4D00] transition-colors">
             Read the full case study &rarr;
+          </Link>
+          <Link to="/case-studies/sakshi-forge/" className="px-6 py-3 bg-brand-offwhite border border-gray-200 rounded-full font-semibold text-sm hover:border-[#FF4D00] transition-colors">
+            See our Sakshi Forge project
           </Link>
           <a href={BUSINESS.googleReviewsUrl} target="_blank" rel="noopener noreferrer" className="px-6 py-3 bg-brand-offwhite border border-gray-200 rounded-full font-semibold text-sm hover:border-[#FF4D00] transition-colors">
             Read our Google reviews
@@ -396,7 +404,7 @@ const CTA = () => (
       <div className="flex flex-col md:flex-row justify-between items-center gap-10">
         <div className="max-w-3xl text-center md:text-left">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-0 leading-[1.2]">
-            Find out where your website is losing buyers.<br className="hidden lg:block" />
+            Find out where your website is losing buyers.{' '}<br className="hidden lg:block" />
             <span className="text-gray-400">Get a </span>
             <span className="text-[#FF4D00]">free 30-minute audit.</span>
           </h2>
@@ -429,6 +437,7 @@ const Home = () => {
       <Process />
       <Stats />
       <CaseStudy />
+      <Guides />
       <HomeFaq />
       <CTA />
     </div>

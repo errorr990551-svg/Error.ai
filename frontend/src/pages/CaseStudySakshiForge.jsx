@@ -71,7 +71,7 @@ const CaseStudySakshiForge = () => (
       <div className="max-w-7xl mx-auto">
         <div className="max-w-4xl">
           <Label>Client Project</Label>
-          <h1 className="text-4xl md:text-[5rem] font-[800] tracking-[-0.05em] mb-10 leading-[1.0] font-heading">
+          <h1 className="text-[min(7.4vw,5rem)] font-[800] tracking-[-0.05em] mb-10 leading-[1.0] font-heading">
             SEO for an <span className="text-[#FF4D00]">Electropolished Pipe</span> Manufacturer.
           </h1>
           <p className="text-gray-500 text-xl md:text-2xl leading-relaxed font-medium max-w-3xl">

@@ -84,7 +84,7 @@ const InteractiveToolRenderer = ({ route }) => {
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-orange-50 text-brand-orange text-xs font-bold uppercase tracking-wider mb-6">
             <Sparkles className="w-4 h-4" /> Free tool · no signup
           </div>
-          <h1 className="text-3xl sm:text-5xl font-black text-brand-dark tracking-tight leading-tight mb-4 font-heading">
+          <h1 className="text-[min(7vw,1.875rem)] sm:text-5xl font-black text-brand-dark tracking-tight leading-tight mb-4 font-heading">
             {pageData.H1 || pageData['Title Tag']}
           </h1>
           <p className="text-gray-600 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">

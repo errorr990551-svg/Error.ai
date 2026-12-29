@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Mail, MapPin, Phone, Star } from 'lucide-react';
 import AuditForm from '../components/common/AuditForm';
 import { WhatsAppIcon } from '../components/common/WhatsAppButton';
@@ -22,6 +23,20 @@ const AUDIT_CHECKS = [
   { title: 'Your enquiry sources', text: 'Where enquiries come from today, such as marketplaces, referrals, ads or your website, and which of them actually turn into orders.' },
   { title: 'Your Google profile and listings', text: 'Whether your Google Business Profile is complete and your name, address and phone number are consistent across directories.' },
   { title: 'Your competitors', text: 'Who ranks for the searches your buyers make, and what their pages do that yours do not.' },
+];
+
+const PREPARE = [
+  { title: 'Your three most important products', text: 'The ones with the best margin or the most room to grow. We will look at those pages first.' },
+  { title: 'Last month\'s enquiries', text: 'A rough list is fine: how many came, and from where. IndiaMART, calls, WhatsApp, referrals or the website.' },
+  { title: 'Two competitors you often lose to', text: 'We compare what a buyer sees on their website with what a buyer sees on yours.' },
+];
+
+const VIEW_ACCESS = [
+  'Open Search Console and choose your website.',
+  'Go to Settings, then Users and permissions.',
+  'Click Add user and enter the email address we give you.',
+  'Choose "Restricted". It lets us see most of the data but not change your settings.',
+  'After the audit, remove us from the same page whenever you like.',
 ];
 
 const FreeAudit = () => (
@@ -91,6 +106,44 @@ const FreeAudit = () => (
         </div>
       </section>
 
+      <section className="mt-20">
+        <h2 className="text-3xl md:text-4xl font-[800] text-brand-dark tracking-tight mb-4 font-heading">Get more from the 30 minutes</h2>
+        <p className="text-gray-600 leading-relaxed mb-8 max-w-2xl">You can come with nothing prepared. If you have ten minutes, these three things make the call far more useful.</p>
+        <div className="grid md:grid-cols-3 gap-6">
+          {PREPARE.map((c) => (
+            <div key={c.title} className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
+              <h3 className="font-bold text-brand-dark mb-2 font-heading">{c.title}</h3>
+              <p className="text-gray-600 text-sm leading-relaxed">{c.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mt-16 lg:grid lg:grid-cols-2 lg:gap-12">
+        <div className="mb-12 lg:mb-0">
+          <h2 className="text-3xl md:text-4xl font-[800] text-brand-dark tracking-tight mb-6 font-heading">Show us your data without sharing a password</h2>
+          <p className="text-gray-600 leading-relaxed mb-4">
+            Never send anyone your Google password, and that includes us. Search Console lets you give view access instead. The
+            owner of the property can do it:
+          </p>
+          <ol className="list-decimal pl-5 space-y-2 text-gray-600 leading-relaxed">
+            {VIEW_ACCESS.map((t) => <li key={t}>{t}</li>)}
+          </ol>
+        </div>
+        <div>
+          <h2 className="text-3xl md:text-4xl font-[800] text-brand-dark tracking-tight mb-6 font-heading">When you may not need us</h2>
+          <p className="text-gray-600 leading-relaxed mb-4">
+            If you run a small local business, you can probably do much of the work yourself. Google says the same in its own
+            advice on hiring an SEO. Complete your Google Business Profile, ask customers for honest reviews and keep your contact
+            details correct.
+          </p>
+          <p className="text-gray-600 leading-relaxed">
+            Manufacturers can start with our <Link to="/resources/" className="font-bold text-[#C73A00] underline underline-offset-4 hover:no-underline">free guides</Link>.
+            Come to us when nobody in your team has the time, or when you have tried and want to know what is missing.
+          </p>
+        </div>
+      </section>
+
       <section className="mt-16 lg:grid lg:grid-cols-2 lg:gap-12">
         <div className="mb-12 lg:mb-0">
           <h2 className="text-3xl md:text-4xl font-[800] text-brand-dark tracking-tight mb-6 font-heading">What you get from the call</h2>
@@ -99,8 +152,11 @@ const FreeAudit = () => (
             our honest view on whether SEO, Google Ads, a new website or LinkedIn outreach should come first for your business.
           </p>
           <p className="text-gray-600 leading-relaxed">
-            If we are not the right fit, we will say so. Our published case study is Iotaflow, a flow meter manufacturer, where two
-            years of SEO and content work produced more than 300 enquiries with an average order value above ₹2 lakh.
+            If we are not the right fit, we will say so. You can read two client projects before the call:{' '}
+            <Link to="/case-studies/iotaflow/" className="font-bold text-[#C73A00] underline underline-offset-4 hover:no-underline">Iotaflow</Link>, where two
+            years of SEO brought more than 300 enquiries, and{' '}
+            <Link to="/case-studies/sakshi-forge/" className="font-bold text-[#C73A00] underline underline-offset-4 hover:no-underline">Sakshi Forge</Link>, a
+            website for a maker of electropolished pipes and tubes.
           </p>
         </div>
         <div>
