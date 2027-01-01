@@ -29,11 +29,11 @@ When a fresh Search Console export arrives, move pages with impressions to the t
 - [x] https://errorr.in/about/ (2026-12-29)
 - [x] https://errorr.in/case-studies/iotaflow/ (2026-12-29)
 - [x] https://errorr.in/free-audit/ (2026-12-29)
-- [ ] https://errorr.in/services/linkedin-abm/
-- [ ] https://errorr.in/services/export-marketing/
-- [ ] https://errorr.in/compare/alibaba-alternatives/
-- [ ] https://errorr.in/pricing/service/industrial-seo/
-- [ ] https://errorr.in/tools/cost-per-enquiry-calculator/
+- [x] https://errorr.in/services/linkedin-abm/ (2027-01-01)
+- [x] https://errorr.in/services/export-marketing/ (2027-01-01)
+- [x] https://errorr.in/compare/alibaba-alternatives/ (2027-01-01)
+- [x] https://errorr.in/pricing/service/industrial-seo/ (2027-01-01)
+- [x] https://errorr.in/tools/cost-per-enquiry-calculator/ (2027-01-01)
 - [ ] https://errorr.in/services/industrial-seo/for/cnc-machining/
 - [ ] https://errorr.in/services/industrial-seo/for/injection-moulding/
 - [ ] https://errorr.in/services/industrial-seo/for/die-casting/

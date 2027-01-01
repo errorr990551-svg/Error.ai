@@ -156,14 +156,15 @@ const AuditForm = ({ isPopup = false }) => {
             name="phone"
             value={formData.phone}
             onChange={(e) => {
-              const val = e.target.value.replace(/[^0-9]/g, '').slice(0, 10);
+              // Accept pasted or autofilled numbers such as "+91 98765 43210" and "098765 43210".
+              const digits = e.target.value.replace(/\D/g, '').replace(/^(?:0091|91|0)(?=\d{10}$)/, '');
+              const val = digits.slice(0, /^(?:0|91)/.test(digits) ? 14 : 10);
               setFormData((prev) => ({ ...prev, phone: val }));
             }}
             placeholder="9876543210"
             required
             pattern="[0-9]{10}"
             title="Please enter a valid 10-digit phone number"
-            maxLength="10"
             className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-500"
           />
         </div>

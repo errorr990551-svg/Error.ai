@@ -14,7 +14,7 @@ Pushing to `main` deploys it to Hostinger (GitHub Actions, about 20 minutes).
 - Facts that change (another company's prices, tax rates, policies): avoid figures, or check the official source on the day.
 - Answer real questions: Search Console queries first, then what a buyer asks before paying. Plain words, short sentences.
 - Each page must be useful by itself: under 15% overlap with any other page. Never mass-produce near-identical city or industry pages.
-- A page goes online only when it has `sections` in `frontend/src/data/pageContent.json`; until then its address shows the 404 page. Titles up to 60 characters, descriptions 120 to 160.
+- A page goes online only when it has `sections` in `frontend/src/data/pageContent.json`; until then its address shows the 404 page. The build keeps an empty folder for it, because the upload fails if a folder that was once live is missing. Titles up to 60 characters, descriptions 120 to 160.
 
 ## Daily routine
 1. Take the next unticked pages in `CONTENT_PLAN.md`.

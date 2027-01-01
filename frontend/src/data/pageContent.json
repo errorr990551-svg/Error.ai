@@ -332,7 +332,7 @@
       {
         "heading": "Alternative 5: International marketplaces and directories",
         "body": [
-          "For exporters, platforms such as Alibaba, Global Sources and regional directories like ThomasNet in the United States or Europages in Europe can reach foreign buyers. They come with the same marketplace trade-offs, plus strong price competition from suppliers in other countries. For many Indian exporters, an export-focused website and search strategy is the better long-term asset."
+          "For exporters, platforms such as Alibaba, Global Sources and directories like Kompass or Europages can reach foreign buyers. They come with the same marketplace trade-offs, plus strong price competition from suppliers in other countries. For many Indian exporters, an export-focused website and search strategy is the better long-term asset."
         ]
       },
       {
@@ -556,7 +556,49 @@
         "heading": "What Alibaba really costs an exporter",
         "body": [
           "When comparing Alibaba with other channels, include more than the membership fee. Add any paid promotion or keyword advertising on the platform, the staff time spent answering enquiries and preparing samples, and the discounts you have to offer to compete. Then count the enquiries, the serious negotiations and the orders over the last six to twelve months.",
-          "Dividing the full cost by the number of orders gives you a cost per order you can compare with any other channel. Many exporters find that a large share of marketplace enquiries are quote collection exercises, which pushes the real cost per order much higher than the membership fee suggests. Our free cost per enquiry calculator can help you do this comparison across channels."
+          "Dividing the full cost by the number of orders gives you a cost per order you can compare with any other channel. If many of your marketplace enquiries come from people who are only collecting quotes, your real cost per order is much higher than the membership fee suggests. Our free cost per enquiry calculator can help you do this comparison across channels."
+        ]
+      },
+      {
+        "heading": "Which alternative suits your business",
+        "body": [
+          "There is no single best answer. Find the line that sounds most like you.",
+          {
+            "table": {
+              "head": [
+                "Your situation",
+                "Start with",
+                "Why"
+              ],
+              "rows": [
+                [
+                  "You sell standard goods in volume and your price is hard to beat",
+                  "Stay on Alibaba, and measure cost per order",
+                  "Buyers there compare prices, and that suits you"
+                ],
+                [
+                  "You make parts to drawing or to a strict standard",
+                  "Your own website with proper product pages",
+                  "The buyer needs to see capability, not only a price"
+                ],
+                [
+                  "You can name the 50 companies you want to supply",
+                  "LinkedIn outreach and one trade fair",
+                  "You do not need to be found by everyone"
+                ],
+                [
+                  "You do not know which country wants your product",
+                  "A small Google Ads test in two countries",
+                  "You learn from real searches in weeks"
+                ],
+                [
+                  "You have little money and some time",
+                  "Free directory profiles and better product pages",
+                  "Both cost effort more than cash"
+                ]
+              ]
+            }
+          }
         ]
       },
       {
@@ -587,20 +629,38 @@
       {
         "heading": "Alternative 5: Regional industrial directories",
         "body": [
-          "Some regions have their own trusted supplier directories. ThomasNet is widely used by industrial buyers in North America, and Europages and Kompass are used across Europe. A listing on the directories your target buyers actually use can be valuable, particularly when it links back to a strong website that does the convincing."
+          "Some directories are open to Indian suppliers at no cost. Kompass has a free listing for Indian companies and asks for your GST number. Europages, which focuses on Europe, also offers a free company profile. Thomasnet is well known in the United States, but it describes itself as a database of North American suppliers, so ask its team whether an Indian company can be listed before you plan around it. A directory listing works best when it links to a strong website that does the convincing."
         ]
       },
       {
         "heading": "Alternative 6: Trade fairs and export promotion bodies",
         "body": [
-          "International trade fairs remain one of the best ways to meet serious foreign buyers, and Indian export promotion councils for your sector can help with participation and buyer contacts. Almost every buyer you meet will check your website afterwards, which is another reason to make it strong."
+          "International trade fairs remain one of the best ways to meet serious foreign buyers, and Indian export promotion councils for your sector can help with participation and buyer contacts. Expect the buyers you meet to check your website afterwards, which is another reason to make it strong."
         ]
       },
       {
         "heading": "How to shift from Alibaba to direct export enquiries",
         "body": [
           "Switching channels overnight is risky. A safer path is to keep your existing marketplace presence while you build a direct channel. Start by choosing one or two priority countries where you have certifications, logistics and some existing interest. Build or improve the pages buyers in those countries need, with specifications in their units, the standards they require and evidence of export experience. Run a modest Google Ads campaign in those countries to test demand and learn which searches bring serious enquiries.",
-          "As direct enquiries grow and you can see their cost per order, reduce marketplace spend gradually. Within a year, many exporters find that their own website has become their most valuable source of foreign buyers, and one they do not share with competitors."
+          "As direct enquiries grow and you can see their cost per order, reduce marketplace spend gradually. How long this takes depends on your product, your market and how much useful content you publish. The gain is that these enquiries come to you alone, with no list of competitors beside your name."
+        ]
+      },
+      {
+        "heading": "Seven questions to answer before you renew",
+        "body": [
+          "Take your last twelve months on the platform and answer these honestly.",
+          {
+            "steps": [
+              "How many enquiries did we get, leaving out obvious junk?",
+              "How many of them gave a real specification or quantity?",
+              "How many became a sample, and how many became an order?",
+              "What was the gross profit on those orders, after any discount?",
+              "What did we spend in total, including promotion and staff time?",
+              "How many of those buyers have ordered again?",
+              "If we had put the same money into our own website or ads, what would we still own today?"
+            ]
+          },
+          "If the profit in question 4 is well above the cost in question 5, renew. If it is not, do not cancel in anger. Move part of the budget for six months and compare."
         ]
       },
       {
@@ -621,7 +681,7 @@
       },
       {
         "q": "How do foreign buyers find Indian suppliers?",
-        "a": "Through Google searches for specific products and standards, regional directories such as ThomasNet and Europages, global marketplaces, trade fairs and LinkedIn. A strong website matters in every case, because buyers check it before contacting you."
+        "a": "Through Google searches for specific products and standards, directories such as Europages and Kompass, global marketplaces, trade fairs and LinkedIn. A strong website matters in every case, because buyers check it before contacting you."
       },
       {
         "q": "Can you help us get export enquiries?",
@@ -630,13 +690,28 @@
       {
         "q": "Should we leave Alibaba completely?",
         "a": "Not necessarily. Keep it while it produces profitable orders, measure its cost per order against your other channels, and build a direct export channel through your website and Google Ads. Reduce marketplace spend only once direct enquiries prove themselves."
+      },
+      {
+        "q": "Can an Indian company list on Thomasnet?",
+        "a": "Check with Thomasnet first. It describes its database as North American suppliers, and its verified badge is for companies confirmed to operate there. Kompass has a free listing for Indian companies, and Europages offers a free company profile."
+      },
+      {
+        "q": "Are there free alternatives to Alibaba?",
+        "a": "Yes. You can create free company profiles on Kompass and Europages, use Trade Map to see which countries import your product, and contact the export promotion council for your sector. None of them replaces a good website, but all of them can start today."
+      },
+      {
+        "q": "Do I need an IEC if I sell through Alibaba?",
+        "a": "Yes, if you export from India. The Importer Exporter Code is required for the export itself, whichever website or person brought you the buyer, unless your shipment is specifically exempted."
       }
     ],
     "links": [
       "/services/export-marketing/",
       "/compare/indiamart-alternatives/",
       "/services/industrial-seo/",
-      "/tools/cost-per-enquiry-calculator/"
+      "/tools/cost-per-enquiry-calculator/",
+      "/services/google-ads/",
+      "/services/linkedin-abm/",
+      "/services/website-design/"
     ]
   },
   "/pricing/service/industrial-seo/": {
@@ -668,6 +743,70 @@
         ]
       },
       {
+        "heading": "How to compare two SEO quotes",
+        "body": [
+          "Two quotes with the same monthly fee can hide very different work. Put them side by side and check each line.",
+          {
+            "table": {
+              "head": [
+                "Ask about",
+                "A weak answer",
+                "A clear answer"
+              ],
+              "rows": [
+                [
+                  "Pages",
+                  "\"On-page SEO for your website\"",
+                  "Which product pages will be written or improved in the first three months"
+                ],
+                [
+                  "Writing",
+                  "\"8 blogs per month\"",
+                  "Which buyer questions will be answered, and who checks the technical facts"
+                ],
+                [
+                  "Links",
+                  "\"50 backlinks\"",
+                  "Where links would come from, and why those websites would link to you"
+                ],
+                [
+                  "Technical work",
+                  "\"Full technical SEO\"",
+                  "What is wrong today, who fixes it, and whether that costs extra"
+                ],
+                [
+                  "Reporting",
+                  "\"Monthly ranking report\"",
+                  "Enquiries by source, the pages that brought them, and the work done"
+                ],
+                [
+                  "Ownership",
+                  "No mention",
+                  "You own the website, the content, Search Console and Analytics"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "heading": "Questions to ask any SEO agency before you pay",
+        "body": [
+          "Ask these of us as well.",
+          {
+            "steps": [
+              "Who will do the work each week, and can I speak to them?",
+              "Can you show me a client like us, and tell me what you did for them?",
+              "What will you need from our engineers, and how many hours a month?",
+              "What happens to the pages you write if we stop?",
+              "How will you count an enquiry, and will you count phone calls and WhatsApp?",
+              "What would make you tell us to stop spending on SEO?"
+            ]
+          },
+          "Google gives similar advice. It says no one can guarantee a number one ranking, and it warns against SEO companies that claim to. It also suggests giving only view access to Search Console while a company is still preparing its audit."
+        ]
+      },
+      {
         "heading": "How long before you see a return",
         "body": [
           "SEO builds over months. Typically, impressions and rankings improve first, then clicks, then enquiries, as more pages rank for specific searches close to a purchase. Our flow meter client's results, more than 300 enquiries over two years, came from consistent month-by-month work rather than a single burst of activity.",
@@ -679,6 +818,35 @@
         "body": [
           "Think in terms of orders, not monthly fees. If your average order is worth several lakh rupees, a small number of additional orders a year can cover the cost of SEO many times over. For example, one of our clients, a flow meter manufacturer with an average order value above ₹2 lakh, has received more than 300 enquiries through their website over two years of SEO.",
           "A simple test: estimate how many extra orders a year would make the investment worthwhile, then ask whether that is realistic given your market. Our free cost per enquiry calculator helps you compare what you already pay per enquiry on other channels."
+        ]
+      },
+      {
+        "heading": "A break-even sum you can do in two minutes",
+        "body": [
+          "Take one normal order. Subtract material, labour, freight and any commission. What is left is your gross profit on that order.",
+          "Now divide what you plan to spend in a year by that profit. The answer is the number of extra orders you need. For example, if an order leaves you ₹50,000, every ₹5 lakh you spend in a year needs ten extra orders to pay for itself. These are round numbers to show the sum. They are not our fee.",
+          "Then look at how many enquiries become orders for you today. If it is one in ten, ten orders means about a hundred good enquiries. If that sounds impossible for your product, SEO may not be your first step. If your customers order again every year, count those repeat orders too, because the sum becomes much kinder."
+        ]
+      },
+      {
+        "heading": "Doing SEO yourself, hiring someone, or using an agency",
+        "body": [
+          {
+            "items": [
+              [
+                "Do it yourself",
+                "Good if someone on your team writes well and knows the product. Start with your five best products and the questions buyers ask on the phone. The cost is time, and it stops when that person gets busy."
+              ],
+              [
+                "Hire one person",
+                "Good if you have steady work for them all year. Remember that research, writing, technical fixes and reporting are different skills, and few people are strong in all of them."
+              ],
+              [
+                "Use an agency",
+                "Good if you want several skills without hiring for each. It only works if your engineers give time for facts, because no agency knows your product as well as you do."
+              ]
+            ]
+          }
         ]
       },
       {
@@ -716,25 +884,84 @@
       {
         "q": "How do I get a price for my business?",
         "a": "Book a free 30-minute audit, or call or WhatsApp +91 62875 43232. You will get a written proposal with a clear scope and fee."
+      },
+      {
+        "q": "Is SEO a one-time cost or a monthly cost?",
+        "a": "Both exist. Fixing a website's technical problems can be a one-time job. Finding buyer questions, writing pages and improving them from Search Console data is monthly work, because buyers keep asking new things and competitors keep publishing."
+      },
+      {
+        "q": "Is the Google Ads budget part of the SEO fee?",
+        "a": "No. They are separate. If you run ads alongside SEO, you pay the ad budget directly to Google, so you can always see what was spent."
+      },
+      {
+        "q": "Can any agency guarantee first position on Google?",
+        "a": "No. Google itself says that no one can guarantee a number one ranking. Treat a guarantee as a reason to ask harder questions."
       }
     ],
     "links": [
       "/services/industrial-seo/",
       "/tools/cost-per-enquiry-calculator/",
       "/case-studies/iotaflow/",
-      "/free-audit/"
+      "/free-audit/",
+      "/resources/manufacturer-website-mistakes/",
+      "/resources/ranking-but-no-clicks/",
+      "/services/google-ads/"
     ]
   },
   "/services/export-marketing/": {
     "title": "Export Marketing for Indian Manufacturers | Errorr",
     "description": "Win enquiries from foreign buyers with export-focused SEO, country-targeted Google Ads and LinkedIn outreach, built for Indian manufacturers.",
-    "intro": "Export marketing for manufacturers means getting your products in front of buyers in other countries, and giving them enough confidence to contact an Indian supplier they have never met. Marketplaces and trade fairs are part of that, but more and more foreign buyers start with a Google search and judge suppliers by their websites. This page explains how we help Indian manufacturers win export enquiries, and what it takes.",
+    "intro": "Export marketing for manufacturers means getting your products in front of buyers in other countries, and giving them enough confidence to contact an Indian supplier they have never met. Marketplaces and trade fairs are part of that, but buyers also search Google and judge suppliers by their websites. This page explains how we help Indian manufacturers win export enquiries, what you need before you start, and how to handle the enquiries that come.",
     "sections": [
       {
         "heading": "How foreign buyers find and judge suppliers",
         "body": [
-          "A purchase manager in Europe, the United States or the Middle East looking for a new supplier usually searches for the product with its specification or standard, checks regional supplier directories, asks their network, and looks at marketplaces. Whichever route they take, they almost always end up on the supplier's website before getting in touch.",
+          "A purchase manager in Europe, the United States or the Middle East looking for a new supplier usually searches for the product with its specification or standard, checks regional supplier directories, asks their network, and looks at marketplaces. Whichever route they take, expect them to look at your website before they get in touch.",
           "What they look for there is different from what a domestic buyer needs. They want to see that you understand their standards and terminology, that you have the certifications their industry requires, that you can handle export documentation and shipping, and that there is a real, capable company behind the website. A site that only says \"leading manufacturer and exporter\" gives them no reason to take the risk."
+        ]
+      },
+      {
+        "heading": "What you need before you advertise for export",
+        "body": [
+          "Sort out the basics first, so that you can say yes when a buyer asks.",
+          {
+            "items": [
+              [
+                "IEC (Importer Exporter Code)",
+                "You cannot export from India without one, unless you fall under a listed exemption. It is issued online by DGFT, the Directorate General of Foreign Trade."
+              ],
+              [
+                "RCMC (registration with an export council)",
+                "You need it to claim many of the benefits under the Foreign Trade Policy. It comes from the export promotion council for your main product. If no council covers your product, it comes from FIEO."
+              ],
+              [
+                "The HS code of your product",
+                "Buyers, freight forwarders and customs all use it. It also lets you look up which countries import your product."
+              ],
+              [
+                "The certificates your buyers ask for",
+                "These differ by product and country. Ask two or three buyers in the market before you pay for any certificate."
+              ],
+              [
+                "A price you can stand behind",
+                "Know your export price, minimum quantity, packing and lead time, so that your first reply is a complete one."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How to choose your first export country",
+        "body": [
+          {
+            "steps": [
+              "Look at your past enquiries. If three buyers from one country have already written to you, start there.",
+              "Find your HS code on Trade Map, a free tool from the International Trade Centre. It shows which countries import the product and how that is changing. You need a free account to see the detailed codes.",
+              "Cross out countries that need a certificate you do not have and cannot get soon.",
+              "Ask a freight forwarder what it costs to ship your usual order there. Heavy, low-value goods may not travel well.",
+              "Pick one or two countries. Test them with a small Google Ads budget before you write many pages for them."
+            ]
+          }
         ]
       },
       {
@@ -742,6 +969,13 @@
         "body": [
           "Export SEO starts with research by country. Buyers in different markets use different terms, units and standards for the same product, so we research the searches and questions used in each target market. From that research, we build or improve product pages and content written for those buyers, with the specifications, standards, certifications and application details they look for.",
           "We use the same question-led method that has produced more than 300 enquiries for a flow meter manufacturer over two years of SEO: mine Search Console data with custom regex filters to find the questions buyers ask, answer them in depth, and keep datasheets and proof next to the answer. For export markets, we also make sure the website is technically set up to rank in the right countries."
+        ]
+      },
+      {
+        "heading": "Your website address can hold you back abroad",
+        "body": [
+          "Google treats a country ending such as .in as a strong sign that a website is meant for that country. A .com does not carry that sign. Google also looks at the language and currency on the page, the addresses and phone numbers, and which local websites link to you.",
+          "If you are starting a new website mainly for export, a .com is the simpler choice. If your .in website already brings you business, do not rush to move it. Changing address is a real project, and a badly done move can lose the rankings you have. We can look at this with you in the audit."
         ]
       },
       {
@@ -759,14 +993,46 @@
       {
         "heading": "Building trust with foreign buyers",
         "body": [
-          "Trust is the biggest barrier in export sales. We help you show it clearly on your website: certifications and quality processes, factory and capacity information, the countries you already export to, packaging and shipping capabilities, and clear contact details with fast response times. These details often decide whether a foreign buyer sends an RFQ or moves on to the next supplier."
+          "A foreign buyer cannot visit your factory before the first order. We help you give them reasons to trust you on your website: certifications and quality processes, factory and capacity information, the countries you already export to, packaging and shipping capabilities, and clear contact details with fast response times. These details often decide whether a foreign buyer sends an RFQ or moves on to the next supplier."
         ]
       },
       {
         "heading": "Common mistakes in export marketing",
         "body": [
           "The most common mistake is translating a domestic website word for word and expecting foreign buyers to respond. Buyers abroad search with different terms and expect different information, especially about standards, certifications, lead times and Incoterms. Another is targeting too many countries at once with too little budget, so no market gets enough attention to produce results.",
-          "A third is relying entirely on marketplaces, where the conversation starts with price. And finally, slow responses: foreign buyers in different time zones expect clear replies within a business day. Setting up enquiry routing to WhatsApp and email, with a simple reply template, often makes a noticeable difference."
+          "A third is relying entirely on marketplaces, where the conversation starts with price. And finally, slow responses: foreign buyers in different time zones expect clear replies within a business day. Setting up enquiry routing to WhatsApp and email, with a simple reply template, makes it easier to answer in time."
+        ]
+      },
+      {
+        "heading": "How to tell a serious foreign enquiry from a fake one",
+        "body": [
+          "Export enquiries bring more junk and more fraud than local ones. Check these things before you spend a day on a quotation.",
+          {
+            "list": [
+              "The email comes from the company's own domain, and that website looks real and matches the product.",
+              "The buyer names a size, grade, standard or quantity. \"Send best price for all products\" is not a requirement.",
+              "The company has an address and a phone number you can check in a map and in that country's company register.",
+              "They answer a simple question, such as what the part is used for. Genuine buyers usually do.",
+              "They do not ask you to pay a fee to register, win a tender or release a payment.",
+              "Bank or shipping details do not change halfway through by email. If they do, phone a number you already had and check."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "What your first reply should contain",
+        "body": [
+          "A foreign buyer may write to several suppliers on the same day. A complete first reply stands out.",
+          {
+            "list": [
+              "The exact product, grade and standard you are quoting",
+              "Price, currency, and the Incoterm with a named place, for example FOB Nhava Sheva",
+              "Minimum order, packing and lead time",
+              "How long the quotation is valid, and the payment terms",
+              "The datasheet and the certificate they will ask for next",
+              "One question that moves things on, such as whether they need a sample first"
+            ]
+          }
         ]
       },
       {
@@ -813,13 +1079,32 @@
       {
         "q": "How do we get started?",
         "a": "Book a free 30-minute audit, or call or WhatsApp +91 62875 43232, or email info@errorr.in."
+      },
+      {
+        "q": "Do we need an IEC before we start export marketing?",
+        "a": "You can improve your website first, but you need an IEC (Importer Exporter Code) before you ship. DGFT says no export can be made without one unless it is specifically exempted. It is better to have it before the first serious enquiry comes."
+      },
+      {
+        "q": "What if a foreign buyer does not pay?",
+        "a": "Agree safe payment terms for the first order, such as an advance or a letter of credit, and talk to your bank. ECGC, India's export credit insurer, offers policies that cover exporters when an overseas buyer does not pay, including policies for small exporters. Check the current terms with ECGC."
+      },
+      {
+        "q": "Can a .in website rank in other countries?",
+        "a": "It can appear there, but it starts with a disadvantage, because Google reads .in as a sign that the site is meant for India. For a new website built mainly for export, .com is usually the better choice."
+      },
+      {
+        "q": "Should we translate our website?",
+        "a": "Only for a market where your buyers search in that language, and only if someone who knows the product checks the translation. Start with clear English pages for one or two countries, and translate when enquiries show it is worth it."
       }
     ],
     "links": [
       "/compare/alibaba-alternatives/",
       "/services/industrial-seo/",
       "/services/linkedin-abm/",
-      "/services/google-ads/"
+      "/services/google-ads/",
+      "/resources/rfq-checklist-industrial-products/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/services/website-design/"
     ]
   },
   "/services/industrial-seo/for/cnc-machining/": {
@@ -921,7 +1206,7 @@
   "/tools/cost-per-enquiry-calculator/": {
     "title": "Free Cost Per Enquiry Calculator | Errorr",
     "description": "Free B2B cost per lead calculator: enter spend and enquiries for IndiaMART, Google Ads and SEO, and see your cost per enquiry and per order. No signup.",
-    "intro": "Find out what each enquiry really costs you, channel by channel. Enter what you spend each month and how many enquiries you receive from IndiaMART, Google Ads, SEO and other sources, and the calculator shows your cost per enquiry, cost per order and return on spend. It uses only your own numbers: no signup and no assumptions built in.",
+    "intro": "Find out what each enquiry really costs you, channel by channel. Enter what you spend each month and how many enquiries you receive from IndiaMART, Google Ads, SEO and other sources, and the calculator shows your cost per enquiry, cost per order and return on spend. There is no signup. The order rate and order value boxes start with example figures, so change them to your own.",
     "sections": [
       {
         "heading": "How the calculation works",
@@ -945,9 +1230,43 @@
         ]
       },
       {
+        "heading": "Yearly plans, trade fairs and other costs that are not monthly",
+        "body": [
+          "Every number must cover the same period. Turn everything into a monthly figure first.",
+          {
+            "items": [
+              [
+                "A yearly marketplace plan",
+                "Divide the full amount, with tax if you cannot claim it back, by 12."
+              ],
+              [
+                "A trade fair",
+                "Add the stall, travel, hotel, samples, printing and the days your staff were away. Divide the total by 12 if you go once a year, and do the same with the enquiries you collected there."
+              ],
+              [
+                "A new website",
+                "Spread the cost over the years you expect to use it. Three years means dividing by 36."
+              ],
+              [
+                "Staff time",
+                "Monthly salary multiplied by the share of the day spent on that channel."
+              ]
+            ]
+          },
+          "If you get only a few enquiries a month, one month tells you very little. Add up six or twelve months of spend and enquiries and enter the totals. The cost per enquiry is still right, because both numbers cover the same time."
+        ]
+      },
+      {
         "heading": "What the result means for your business",
         "body": [
           "If one channel has a much lower cost per order than the others, it probably deserves more budget, provided it can scale. If a channel brings many enquiries but few orders, the problem may be lead quality, or how quickly and well those enquiries are answered. And if you cannot fill in the numbers at all, that is the most important finding: you need enquiry tracking before you can make good budget decisions."
+        ]
+      },
+      {
+        "heading": "The most you should pay for one enquiry",
+        "body": [
+          "This number is more useful than any industry average. Multiply your gross profit on a normal order by the share of enquiries that become orders.",
+          "For example, if an order leaves you ₹40,000 and one enquiry in ten becomes an order, one enquiry is worth ₹4,000 to you. If a channel charges you more than that, you lose money on the first order. If customers usually order again, use the profit from a full year in place of one order."
         ]
       },
       {
@@ -961,6 +1280,35 @@
         "heading": "Tracking enquiries so the calculator stays accurate",
         "body": [
           "The calculator is only as good as the numbers you put in. The simplest reliable setup is a shared sheet where every enquiry is logged with its date, source, product, and what happened next: quoted, won or lost. Website forms, calls and WhatsApp clicks can be tracked automatically with analytics, so you know which enquiries came from search and which from ads. With a few months of this data, you can run the calculator with confidence and make budget decisions on evidence rather than impressions."
+        ]
+      },
+      {
+        "heading": "The same sums in Excel or Google Sheets",
+        "body": [
+          "To track this every month, make a sheet with one row per channel. Put spend in column B, enquiries in C, the order rate in D as a percentage, and the average order value in E. Then add these formulas in row 2 and copy them down.",
+          {
+            "table": {
+              "head": [
+                "What you want",
+                "Formula"
+              ],
+              "rows": [
+                [
+                  "Cost per enquiry",
+                  "=B2/C2"
+                ],
+                [
+                  "Cost per order",
+                  "=B2/(C2*D2)"
+                ],
+                [
+                  "Return on spend",
+                  "=(C2*D2*E2)/B2"
+                ]
+              ]
+            }
+          },
+          "Check it with the Google Ads numbers from the example above: 40000, 20 and 15% give ₹2,000 per enquiry and about ₹13,333 per order."
         ]
       },
       {
@@ -1001,12 +1349,27 @@
       {
         "q": "Is my data saved?",
         "a": "No. The calculator runs in your browser and does not store or send the numbers you enter."
+      },
+      {
+        "q": "How do I count enquiries from phone calls and WhatsApp?",
+        "a": "Ask every new caller how they found you and write it down the same day. On WhatsApp, a ready first message on your website button, such as \"I saw your website\", tells you where the chat came from."
+      },
+      {
+        "q": "How much can I afford to pay per enquiry?",
+        "a": "Multiply your gross profit per order by the share of enquiries that become orders. If an order leaves ₹40,000 and one in ten enquiries becomes an order, you can pay up to ₹4,000 per enquiry before you lose money on the first order."
+      },
+      {
+        "q": "How many months of data do I need?",
+        "a": "Use at least three months, and six to twelve if you get few enquiries or your orders take long to close. One month can be very good or very bad by chance."
       }
     ],
     "links": [
       "/compare/indiamart-is-worth-it/",
       "/services/b2b-lead-generation/",
-      "/services/industrial-seo/"
+      "/services/industrial-seo/",
+      "/resources/rfq-checklist-industrial-products/",
+      "/services/google-ads/",
+      "/pricing/service/industrial-seo/"
     ]
   },
   "/services/b2b-lead-generation/for/cables-and-wires/": {
@@ -8659,6 +9022,43 @@
         ]
       },
       {
+        "heading": "What each person wants to know",
+        "body": [
+          "The same message does not work for everyone in the company. Each role has a different worry, and a different document answers it.",
+          {
+            "table": {
+              "head": [
+                "Role",
+                "What they worry about",
+                "What to send"
+              ],
+              "rows": [
+                [
+                  "Design or R&D engineer",
+                  "Will it meet the drawing and the standard?",
+                  "Datasheet, tolerances, material options, a similar part you have made"
+                ],
+                [
+                  "Purchase manager",
+                  "Price, lead time, and whether you will still deliver next year",
+                  "Capacity, minimum order, lead time, how you handle repeat orders"
+                ],
+                [
+                  "Quality head",
+                  "What happens when a batch is wrong?",
+                  "Certificates, inspection reports, how you trace and replace a faulty batch"
+                ],
+                [
+                  "Plant head or director",
+                  "Is changing supplier worth the trouble?",
+                  "One clear example of a problem you solved and what it saved"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
         "heading": "Profiles that earn trust before the first message",
         "body": [
           "Before anyone accepts a connection request, they look at the profile. We help you improve your company page and the profiles of your founder and sales team: a clear statement of what you make and for whom, the industries and companies you supply, certifications, and posts that show your plant and expertise. People prefer to talk to a person who knows the product rather than a logo."
@@ -8673,13 +9073,43 @@
       {
         "heading": "Outreach without spam",
         "body": [
-          "Connection requests and messages are written for each role and industry, refer to something relevant to the person's company, and offer something useful rather than a catalogue. Follow-ups are spaced out and stop when someone is not interested. We do not use the kind of automation tools that send hundreds of generic messages a day: LinkedIn's user agreement prohibits many of them, they can get profiles restricted, and buyers recognise them instantly."
+          "Connection requests and messages are written for each role and industry, refer to something relevant to the person's company, and offer something useful rather than a catalogue. Follow-ups are spaced out and stop when someone is not interested. We do not use the kind of automation tools that send hundreds of generic messages a day: LinkedIn does not allow third-party software that automates activity, it can restrict the profiles that use it, and buyers can usually tell."
+        ]
+      },
+      {
+        "heading": "What a good first message looks like",
+        "body": [
+          "Keep the first note short. Say why you are writing to this person, and do not ask for an order. Here is an example for a forging company. Change every detail to your own.",
+          {
+            "items": [
+              [
+                "Connection note",
+                "Hello Meera, I saw your plant is adding a new tractor axle line. We forge axle parts in Ludhiana and I follow this segment closely. Would like to connect."
+              ],
+              [
+                "First message, a few days later",
+                "Thank you for connecting. We wrote a one-page note on the questions quality teams ask before they approve a forging supplier. Shall I send it? No sales call attached."
+              ],
+              [
+                "Follow-up, two weeks later",
+                "Here is the note in case it is useful. If you ever need a second source for axle forgings, I can share our size range and a sample inspection report."
+              ]
+            ]
+          },
+          "After that, stop unless they answer. LinkedIn limits how many invitations you can send. It can pause your account from sending more if many are ignored or marked as spam, so a small, careful list protects your profile too."
         ]
       },
       {
         "heading": "LinkedIn ads for target accounts",
         "body": [
           "LinkedIn lets you upload a list of companies and show ads only to people who work there, filtered by function and seniority. We use this to put case examples, capability documents and datasheets in front of your target accounts, and lead gen forms that pre-fill contact details for those ready to talk. LinkedIn ads cost more per click than many channels, so they are reserved for accounts where a single order justifies the spend."
+        ]
+      },
+      {
+        "heading": "How long your company list must be for ads",
+        "body": [
+          "This catches many manufacturers out. For one-to-one outreach, a list of 50 companies is enough. For ads it is not. LinkedIn needs a company list to match at least 300 members before a campaign can use it, and it recommends listing 1,000 companies or more.",
+          "So with a short list, start with outreach and posts. If you want ads as well, add more companies of the same type, or target by industry, company size and job function in place of a list."
         ]
       },
       {
@@ -8720,7 +9150,7 @@
       },
       {
         "q": "Are LinkedIn automation tools safe to use?",
-        "a": "Many are prohibited by LinkedIn's user agreement and can get profiles restricted. They also produce generic messages that buyers ignore, so we do not rely on them."
+        "a": "No. LinkedIn does not allow third-party software that automates activity, and it can restrict accounts that use it. Automated messages are also generic, and buyers ignore them, so we do not rely on them."
       },
       {
         "q": "How long does LinkedIn ABM take to produce orders?",
@@ -8729,6 +9159,18 @@
       {
         "q": "Can LinkedIn ABM reach export buyers?",
         "a": "Yes. Procurement and engineering teams abroad use LinkedIn widely, so target lists can include overseas OEMs, EPC contractors and distributors, with messages adapted to each market and time zone."
+      },
+      {
+        "q": "We only have 50 target companies. Is that enough?",
+        "a": "For outreach, yes. Fifty companies with three or four people each is already 150 to 200 careful conversations. For LinkedIn ads it is usually too few, because a company list must match at least 300 LinkedIn members before it can be used."
+      },
+      {
+        "q": "How many connection requests can we send in a week?",
+        "a": "LinkedIn sets a limit but its help pages do not give a number. It can stop you sending more for a while if you send many quickly, or if many are ignored or marked as spam. Most of these limits lift within a week. Send fewer, better ones."
+      },
+      {
+        "q": "What should we prepare before starting?",
+        "a": "A list of your ten best customers and why they buy, the companies you most want to supply, one capability document, your certificates, and one person who can reply to messages the same day."
       }
     ],
     "links": [
@@ -8736,7 +9178,9 @@
       "/services/export-marketing/",
       "/services/google-ads/",
       "/services/industrial-seo/",
-      "/services/industrial-seo/for/forging/"
+      "/services/industrial-seo/for/forging/",
+      "/case-studies/iotaflow/",
+      "/tools/cost-per-enquiry-calculator/"
     ]
   },
   "/services/industrial-seo/for/injection-moulding/": {
