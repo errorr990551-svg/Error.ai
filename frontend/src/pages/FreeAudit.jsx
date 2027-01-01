@@ -44,11 +44,11 @@ const FreeAudit = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20">
       <div className="lg:grid lg:grid-cols-2 lg:gap-12 items-start">
         <div className="mb-16 lg:mb-0">
-          <div className="text-brand-orange font-bold tracking-widest text-[16px] uppercase mb-4">Contact us</div>
+          <div className="text-brand-orange-text font-bold tracking-widest text-[16px] uppercase mb-4">Contact us</div>
           <h1 className="text-[40px] md:text-[4rem] font-[800] text-brand-dark tracking-[-0.05em] mb-8 leading-[1.15] font-heading pb-2">
             Contact Errorr &amp; Book a Free Audit
           </h1>
-          <p className="text-gray-500 text-lg mb-10 max-w-md leading-relaxed font-medium">
+          <p className="text-gray-600 text-lg mb-10 max-w-md leading-relaxed font-medium">
             Tell us about your business and the products you want to sell. In a free 30-minute call we&apos;ll review your website,
             your Google search data and your current enquiry sources, and show you where buyers are being lost and how to fix it.
           </p>
@@ -59,7 +59,7 @@ const FreeAudit = () => (
                 <>
                   <span className={`w-10 h-10 rounded-full ${c.bg} flex items-center justify-center flex-shrink-0`}>{c.icon}</span>
                   <span>
-                    <span className="block text-xs text-gray-400 font-semibold uppercase tracking-wider">{c.label}</span>
+                    <span className="block text-xs text-gray-600 font-semibold uppercase tracking-wider">{c.label}</span>
                     <span className="block text-brand-dark font-bold text-sm">{c.value}</span>
                   </span>
                 </>
@@ -83,7 +83,7 @@ const FreeAudit = () => (
             })}
           </ul>
 
-          <p className="mt-10 text-sm text-gray-500 max-w-md">
+          <p className="mt-10 text-sm text-gray-600 max-w-md">
             Prefer to talk now? Call or WhatsApp us on <a href={phoneHref} className="font-bold text-brand-dark">{phoneDisplay}</a>.
           </p>
         </div>

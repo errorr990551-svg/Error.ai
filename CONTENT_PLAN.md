@@ -114,5 +114,5 @@ When a fresh Search Console export arrives, move pages with impressions to the t
 
 ## After that
 
-The 973 placeholder pages stay noindex until each has real, unique content. Write only those buyers search for, starting with
+The 972 unwritten pages stay offline until each has real, unique content. Write only those buyers search for, starting with
 `/services/industrial-seo/for/...` and `/services/b2b-lead-generation/for/...`. Merge or remove the rest instead of filling them with near-copies.

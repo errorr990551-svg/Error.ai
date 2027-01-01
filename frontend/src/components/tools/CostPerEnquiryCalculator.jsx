@@ -12,9 +12,9 @@ const DEFAULT_CHANNELS = [
 
 const Field = ({ label, value, onChange, prefix }) => (
   <label className="block">
-    <span className="block text-xs font-semibold text-gray-500 mb-1">{label}</span>
+    <span className="block text-xs font-semibold text-gray-600 mb-1">{label}</span>
     <div className="flex items-center bg-brand-offwhite border border-gray-200 rounded-xl px-3 focus-within:border-brand-orange">
-      {prefix && <span className="text-gray-400 text-sm mr-1">{prefix}</span>}
+      {prefix && <span className="text-gray-600 text-sm mr-1">{prefix}</span>}
       <input
         type="number"
         min="0"
@@ -66,7 +66,7 @@ const CostPerEnquiryCalculator = () => {
           <Field label="Enquiry-to-order rate (%)" value={winRate} onChange={(v) => setWinRate(Math.min(100, v))} />
           <Field label="Average order value" prefix="₹" value={orderValue} onChange={setOrderValue} />
         </div>
-        <p className="text-xs text-gray-400">
+        <p className="text-xs text-gray-600">
           Include everything you pay for a channel: subscription or ad spend, agency fees and the staff time spent on it.
         </p>
       </div>

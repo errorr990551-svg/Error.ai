@@ -55,7 +55,7 @@ const AuditPopup = () => {
             <button
               type="button"
               onClick={handleClose}
-              className="absolute top-4 right-4 p-2 rounded-full bg-gray-100 hover:bg-brand-orange hover:text-white text-gray-500 transition-all z-20 cursor-pointer shadow-sm"
+              className="absolute top-4 right-4 p-2 rounded-full bg-gray-100 hover:bg-brand-orange-button hover:text-white text-gray-600 transition-all z-20 cursor-pointer shadow-sm"
               aria-label="Close modal"
             >
               <X size={18} />
@@ -63,13 +63,13 @@ const AuditPopup = () => {
 
             <div className="p-6 sm:p-7 max-h-[90vh] overflow-y-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
               <div className="mb-4 pr-6">
-                <div className="text-brand-orange font-bold tracking-widest text-[10px] uppercase mb-1">
+                <div className="text-brand-orange-text font-bold tracking-widest text-[10px] uppercase mb-1">
                   REQUEST A CUSTOM QUOTE
                 </div>
                 <h2 className="text-xl sm:text-2xl font-bold text-brand-dark font-heading leading-tight">
                   Get Your Free Digital Audit & Quote
                 </h2>
-                <p className="text-gray-500 mt-1 font-medium text-xs leading-relaxed">
+                <p className="text-gray-600 mt-1 font-medium text-xs leading-relaxed">
                   Fill in your details. We will analyze your digital presence and send a custom strategy & quote.
                 </p>
               </div>

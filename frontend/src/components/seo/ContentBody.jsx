@@ -68,7 +68,7 @@ export const Block = ({ item }) => {
                 <td
                   key={i}
                   data-label={head[i]}
-                  className={`align-top leading-relaxed sm:p-3 max-sm:block ${i === 0 ? 'font-semibold text-brand-dark' : 'max-sm:mt-2 max-sm:before:block max-sm:before:text-xs max-sm:before:font-semibold max-sm:before:text-gray-500 max-sm:before:content-[attr(data-label)]'}`}
+                  className={`align-top leading-relaxed sm:p-3 max-sm:block ${i === 0 ? 'font-semibold text-brand-dark' : 'max-sm:mt-2 max-sm:before:block max-sm:before:text-xs max-sm:before:font-semibold max-sm:before:text-gray-600 max-sm:before:content-[attr(data-label)]'}`}
                 >
                   {cell}
                 </td>

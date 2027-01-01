@@ -29,6 +29,9 @@ export const BUSINESS = {
 // the prerender skips them so the server redirect applies.
 export const REDIRECTS = {
   '/contact/': '/free-audit/',
+  '/contact-us/': '/free-audit/',
+  '/about-us/': '/about/',
+  '/solution/': '/services/',
   '/digital-marketing-agencies-in-ranchi/': '/digital-marketing/ranchi/',
 };
 

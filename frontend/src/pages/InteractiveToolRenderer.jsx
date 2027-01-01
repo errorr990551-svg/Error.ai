@@ -5,7 +5,6 @@ import AuditForm from '../components/common/AuditForm';
 import CostPerEnquiryCalculator from '../components/tools/CostPerEnquiryCalculator';
 import { trackToolUse } from '../utils/analytics';
 import { Link } from 'react-router-dom';
-import { resolveInternalLinks } from '../seo/meta';
 import { Sparkles } from 'lucide-react';
 
 const inr = (n) => `₹${Math.round(n).toLocaleString('en-IN')}`;
@@ -36,7 +35,7 @@ const EnquiryGrowthCalculator = () => {
           <label key={label} className="block">
             <div className="flex justify-between text-sm mb-2">
               <span className="font-semibold text-brand-dark">{label}</span>
-              <span className="font-bold text-brand-orange">{shown}</span>
+              <span className="font-bold text-brand-orange-text">{shown}</span>
             </div>
             <input
               type="range" min={min} max={max} step={step} value={value}
@@ -71,9 +70,8 @@ const CALCULATORS = {
 };
 
 const InteractiveToolRenderer = ({ route }) => {
-  const { pageData, content, path } = route;
+  const { h1, content, links, path } = route;
   const Calculator = CALCULATORS[path] || EnquiryGrowthCalculator;
-  const links = resolveInternalLinks(content?.links ? content.links.join(';') : pageData['Internal Links Out'], path);
 
   return (
     <div className="pt-24 bg-brand-offwhite font-sans text-brand-dark min-h-screen overflow-x-hidden">
@@ -81,14 +79,14 @@ const InteractiveToolRenderer = ({ route }) => {
 
       <section className="px-4 py-16 mb-12 bg-white border-b border-gray-100">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-orange-50 text-brand-orange text-xs font-bold uppercase tracking-wider mb-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-orange-50 text-brand-orange-text text-xs font-bold uppercase tracking-wider mb-6">
             <Sparkles className="w-4 h-4" /> Free tool · no signup
           </div>
           <h1 className="text-[min(7vw,1.875rem)] sm:text-5xl font-black text-brand-dark tracking-tight leading-tight mb-4 font-heading">
-            {pageData.H1 || pageData['Title Tag']}
+            {h1}
           </h1>
           <p className="text-gray-600 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed">
-            {content?.intro || pageData['Meta Description']}
+            {content.intro}
           </p>
         </div>
       </section>
@@ -99,14 +97,14 @@ const InteractiveToolRenderer = ({ route }) => {
 
       <section className="px-4 pb-16 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
         <div className="lg:col-span-7 space-y-8">
-          {content && <ContentBody content={content} />}
+          <ContentBody content={content} />
           {links.length > 0 && (
             <nav aria-label="Related pages" className="bg-white border border-gray-100 rounded-3xl p-6 shadow-sm">
               <h2 className="text-sm font-bold text-brand-dark mb-3 font-heading">Related pages</h2>
               <ul className="flex flex-wrap gap-2">
                 {links.map((l) => (
                   <li key={l.path}>
-                    <Link to={l.path} className="inline-block px-3.5 py-1.5 bg-brand-offwhite hover:bg-brand-orange hover:text-white border border-gray-200 rounded-xl text-xs font-semibold transition-all">{l.label}</Link>
+                    <Link to={l.path} className="inline-block px-3.5 py-1.5 bg-brand-offwhite hover:bg-brand-orange-button hover:text-white border border-gray-200 rounded-xl text-xs font-semibold transition-all">{l.label}</Link>
                   </li>
                 ))}
               </ul>
@@ -116,7 +114,7 @@ const InteractiveToolRenderer = ({ route }) => {
         <aside className="lg:col-span-5">
           <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-xl sticky top-28 border border-gray-100">
             <h2 className="text-2xl font-bold text-brand-dark mb-2 font-heading">Get a human review of your numbers</h2>
-            <p className="text-sm text-gray-500 mb-6 leading-relaxed">
+            <p className="text-sm text-gray-600 mb-6 leading-relaxed">
               Send us your numbers and we&apos;ll tell you which channel to grow and which to cut, in a free 30-minute call.
             </p>
             <AuditForm />

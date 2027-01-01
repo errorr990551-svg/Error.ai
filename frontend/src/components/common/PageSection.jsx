@@ -1,8 +1,8 @@
 import { STATIC_PAGES } from '../../seo/config';
 
 export const Label = ({ children }) => (
-  <p className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-6 flex items-center gap-4">
-    <span className="w-12 h-[2px] bg-[#FF4D00]"></span>
+  <p className="text-brand-orange-text font-bold tracking-widest text-[16px] uppercase mb-6 flex items-center gap-4">
+    <span className="w-12 h-[2px] bg-brand-orange"></span>
     {children}
   </p>
 );

@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import React, { useId, useState } from 'react';
 import { ArrowRight, CheckCircle2, AlertCircle, Loader2 } from 'lucide-react';
 import CustomSelect from './CustomSelect';
 
 const AuditForm = ({ isPopup = false }) => {
+  const id = useId(); // the form can be on the page twice (page and popup)
   const [formData, setFormData] = useState({
     firstName: '',
     lastName: '',
@@ -106,48 +107,52 @@ const AuditForm = ({ isPopup = false }) => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div>
-          <label className="block text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1">FIRST NAME</label>
+          <label htmlFor={`${id}-firstName`} className="block text-[10px] font-bold text-gray-600 uppercase tracking-wider mb-1">FIRST NAME</label>
           <input
             type="text"
+            id={`${id}-firstName`}
             name="firstName"
             value={formData.firstName}
             onChange={handleChange}
             placeholder="Rahul"
             required
-            className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-400"
+            className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-500"
           />
         </div>
         <div>
-          <label className="block text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1">LAST NAME</label>
+          <label htmlFor={`${id}-lastName`} className="block text-[10px] font-bold text-gray-600 uppercase tracking-wider mb-1">LAST NAME</label>
           <input
             type="text"
+            id={`${id}-lastName`}
             name="lastName"
             value={formData.lastName}
             onChange={handleChange}
             placeholder="Sharma"
             required
-            className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-400"
+            className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-500"
           />
         </div>
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div>
-          <label className="block text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1">EMAIL</label>
+          <label htmlFor={`${id}-email`} className="block text-[10px] font-bold text-gray-600 uppercase tracking-wider mb-1">EMAIL</label>
           <input
             type="email"
+            id={`${id}-email`}
             name="email"
             value={formData.email}
             onChange={handleChange}
             placeholder="rahul@company.com"
             required
-            className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-400"
+            className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-500"
           />
         </div>
         <div>
-          <label className="block text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1">PHONE NUMBER</label>
+          <label htmlFor={`${id}-phone`} className="block text-[10px] font-bold text-gray-600 uppercase tracking-wider mb-1">PHONE NUMBER</label>
           <input
             type="tel"
+            id={`${id}-phone`}
             name="phone"
             value={formData.phone}
             onChange={(e) => {
@@ -159,13 +164,13 @@ const AuditForm = ({ isPopup = false }) => {
             pattern="[0-9]{10}"
             title="Please enter a valid 10-digit phone number"
             maxLength="10"
-            className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-400"
+            className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-500"
           />
         </div>
       </div>
 
       <div className="relative">
-        <label className="block text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1">BUSINESS TYPE</label>
+        <label className="block text-[10px] font-bold text-gray-600 uppercase tracking-wider mb-1">BUSINESS TYPE</label>
         <CustomSelect
           name="businessType"
           value={formData.businessType}
@@ -182,22 +187,23 @@ const AuditForm = ({ isPopup = false }) => {
       </div>
 
       <div>
-        <label className="block text-[10px] font-bold text-gray-500 uppercase tracking-wider mb-1">WHAT DO YOU NEED HELP WITH?</label>
+        <label htmlFor={`${id}-message`} className="block text-[10px] font-bold text-gray-600 uppercase tracking-wider mb-1">WHAT DO YOU NEED HELP WITH?</label>
         <textarea
+          id={`${id}-message`}
           name="message"
           value={formData.message}
           onChange={handleChange}
           rows="2"
           placeholder="Tell us your biggest challenge..."
           required
-          className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-400 resize-none"
+          className="w-full px-3 py-2 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-orange/10 focus:border-brand-orange transition-all font-medium text-xs text-brand-dark placeholder:text-gray-500 resize-none"
         ></textarea>
       </div>
 
       <button
         type="submit"
         disabled={status === 'submitting'}
-        className="w-full py-3 bg-brand-orange text-white rounded-full font-bold text-xs hover:bg-[#e64500] hover:scale-[1.01] active:scale-[0.99] disabled:opacity-60 disabled:hover:scale-100 disabled:cursor-not-allowed transition-all duration-300 shadow-md shadow-orange-500/20 flex items-center justify-center gap-2 cursor-pointer mt-1"
+        className="w-full py-3 bg-brand-orange-button text-white rounded-full font-bold text-xs hover:bg-brand-orange-text hover:scale-[1.01] active:scale-[0.99] disabled:opacity-60 disabled:hover:scale-100 disabled:cursor-not-allowed transition-all duration-300 shadow-md shadow-orange-500/20 flex items-center justify-center gap-2 cursor-pointer mt-1"
       >
         {status === 'submitting' ? (
           <>

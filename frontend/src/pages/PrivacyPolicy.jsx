@@ -23,8 +23,8 @@ import {
 // Reusable Section Header to match CaseStudy page
 const SectionHeader = ({ label, title, light = false }) => (
   <div className="mb-12">
-    <div className="font-bold tracking-widest text-[14px] uppercase mb-4 flex items-center gap-3 text-[#FF4D00]">
-      <span className="w-8 h-[2px] bg-[#FF4D00]"></span>
+    <div className={`font-bold tracking-widest text-[14px] uppercase mb-4 flex items-center gap-3 ${light ? 'text-brand-orange' : 'text-brand-orange-text'}`}>
+      <span className="w-8 h-[2px] bg-brand-orange"></span>
       {label}
     </div>
     <h2 className={`text-3xl md:text-5xl font-bold font-heading leading-tight tracking-tight ${light ? 'text-white' : 'text-brand-dark'}`}>
@@ -36,14 +36,14 @@ const SectionHeader = ({ label, title, light = false }) => (
 // Reusable Info Card for section listings
 const InfoCard = ({ icon: Icon, title, items }) => (
   <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300">
-    <div className="w-12 h-12 rounded-xl bg-orange-50 text-[#FF4D00] flex items-center justify-center mb-6">
+    <div className="w-12 h-12 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center mb-6">
       <Icon size={24} />
     </div>
     <h3 className="text-xl font-bold text-brand-dark mb-6 font-heading">{title}</h3>
     <ul className="space-y-3">
       {items.map((item, i) => (
-        <li key={i} className="flex items-start gap-3 text-gray-500 text-sm font-medium leading-relaxed">
-          <ChevronRight size={14} className="mt-1 shrink-0 text-[#FF4D00]" />
+        <li key={i} className="flex items-start gap-3 text-gray-600 text-sm font-medium leading-relaxed">
+          <ChevronRight size={14} className="mt-1 shrink-0 text-brand-orange" />
           <span>{item}</span>
         </li>
       ))}
@@ -53,7 +53,7 @@ const InfoCard = ({ icon: Icon, title, items }) => (
 
 const PrivacyPolicy = () => {
   return (
-    <div className="pt-32 bg-brand-offwhite font-sans text-brand-dark selection:bg-[#FF4D00] selection:text-white overflow-x-hidden">
+    <div className="pt-32 bg-brand-offwhite font-sans text-brand-dark selection:bg-brand-orange selection:text-white overflow-x-hidden">
       
       {/* Hero Section */}
       <section className="px-4 mb-24">
@@ -62,24 +62,24 @@ const PrivacyPolicy = () => {
             
             {/* Hero Left */}
             <div className="lg:col-span-7 mb-12 lg:mb-0">
-              <div className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-6 flex items-center gap-4">
-                <span className="w-12 h-[2px] bg-[#FF4D00]"></span>
+              <div className="text-brand-orange-text font-bold tracking-widest text-[16px] uppercase mb-6 flex items-center gap-4">
+                <span className="w-12 h-[2px] bg-brand-orange"></span>
                 Legal & Trust Guidelines
               </div>
               <h1 className="text-4xl md:text-[5rem] font-[800] text-brand-dark tracking-[-0.05em] mb-8 leading-[1.0] font-heading">
-                Privacy <span className="text-[#FF4D00]">Policy.</span>
+                Privacy <span className="text-brand-orange">Policy.</span>
               </h1>
-              <p className="text-gray-500 text-lg md:text-xl leading-relaxed font-medium max-w-xl mb-8">
+              <p className="text-gray-600 text-lg md:text-xl leading-relaxed font-medium max-w-xl mb-8">
                 Your business data is a critical asset. At Errorr.in, we treat your privacy and data security with radical transparency and compliance.
               </p>
               
               {/* Effective Date Badge */}
               <div className="inline-flex items-center gap-4 bg-white px-6 py-4 rounded-2xl border border-gray-100 shadow-sm">
-                <div className="w-10 h-10 rounded-full bg-orange-50 text-[#FF4D00] flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-full bg-orange-50 text-brand-orange flex items-center justify-center shrink-0">
                   <Shield size={20} />
                 </div>
                 <div>
-                  <div className="text-[10px] text-gray-400 uppercase font-black tracking-widest">Effective Date</div>
+                  <div className="text-[10px] text-gray-600 uppercase font-black tracking-widest">Effective Date</div>
                   <div className="text-sm font-bold">May 30, 2026</div>
                 </div>
               </div>
@@ -98,7 +98,7 @@ const PrivacyPolicy = () => {
                     "Double SSL Encrypted Transmission"
                   ].map((text, i) => (
                     <div key={i} className="flex items-center gap-3 bg-brand-offwhite p-4 rounded-xl border border-gray-50">
-                      <div className="w-8 h-8 rounded-full bg-orange-50 text-[#FF4D00] flex items-center justify-center shrink-0 shadow-sm">
+                      <div className="w-8 h-8 rounded-full bg-orange-50 text-brand-orange flex items-center justify-center shrink-0 shadow-sm">
                         <CheckCircle2 size={16} />
                       </div>
                       <span className="text-xs font-bold text-gray-700">{text}</span>
@@ -118,14 +118,14 @@ const PrivacyPolicy = () => {
           <div className="lg:grid lg:grid-cols-2 lg:gap-24 items-start">
             <div>
               <SectionHeader label="01 / COMMITMENT" title="Radical Transparency is Our Policy." />
-              <div className="space-y-6 text-gray-500 text-lg leading-relaxed font-medium">
+              <div className="space-y-6 text-gray-600 text-lg leading-relaxed font-medium">
                 <p>
                   Welcome to <strong>Errorr.in</strong> (referred to as "we", "our", "us", or the "Agency"). We provide digital marketing services, performance advertising, SEO, web design, and strategic consulting to businesses and brands globally.
                 </p>
                 <p>
                   This Privacy Policy governs the processing of personal and business data collected through our website, lead forms, audits, and sales consultations. We treat your information with the same high level of security and respect we demand for our own business data.
                 </p>
-                <p className="text-brand-dark font-bold border-l-4 border-[#FF4D00] pl-6 py-2 bg-brand-orange/5 rounded-r-2xl">
+                <p className="text-brand-dark font-bold border-l-4 border-brand-orange pl-6 py-2 bg-brand-orange/5 rounded-r-2xl">
                   By accessing our website or booking a free strategy audit, you consent to the data collection and utilization practices described in this policy.
                 </p>
               </div>
@@ -134,9 +134,9 @@ const PrivacyPolicy = () => {
             {/* Right Card */}
             <div className="mt-16 lg:mt-0">
               <div className="bg-[#0A0A0A] rounded-[3rem] p-10 text-white relative overflow-hidden shadow-2xl">
-                <div className="absolute top-0 right-0 w-32 h-32 bg-[#FF4D00]/10 rounded-full blur-3xl"></div>
+                <div className="absolute top-0 right-0 w-32 h-32 bg-brand-orange/10 rounded-full blur-3xl"></div>
                 <div className="relative z-10">
-                  <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 text-[#FF4D00] flex items-center justify-center mb-6">
+                  <div className="w-12 h-12 rounded-xl bg-white/5 border border-white/10 text-brand-orange flex items-center justify-center mb-6">
                     <FileText size={24} />
                   </div>
                   <h3 className="text-2xl font-bold font-heading mb-4">The Trust Equation</h3>
@@ -189,10 +189,10 @@ const PrivacyPolicy = () => {
             {/* Left Header */}
             <div className="lg:col-span-5 mb-16 lg:mb-0">
               <SectionHeader label="03 / DATA WORKFLOW" title="How Your Data Powers Growth." />
-              <p className="text-gray-500 text-lg leading-relaxed font-medium mb-8">
+              <p className="text-gray-600 text-lg leading-relaxed font-medium mb-8">
                 We use your business parameters to optimize strategies and configure digital campaigns. Your data remains safe within our internal systems.
               </p>
-              <div className="inline-flex items-center gap-3 px-6 py-3 bg-orange-50 text-[#FF4D00] rounded-xl text-xs font-black uppercase tracking-widest">
+              <div className="inline-flex items-center gap-3 px-6 py-3 bg-orange-50 text-brand-orange-text rounded-xl text-xs font-black uppercase tracking-widest">
                 No Selling of Data
               </div>
             </div>
@@ -207,12 +207,12 @@ const PrivacyPolicy = () => {
               ].map((item, i) => {
                 const Icon = item.icon;
                 return (
-                  <div key={i} className="bg-brand-offwhite p-6 rounded-2xl border border-gray-50 hover:border-[#FF4D00]/20 transition-all group">
-                    <div className="w-10 h-10 rounded-xl bg-white text-[#FF4D00] flex items-center justify-center mb-4 group-hover:bg-[#FF4D00] group-hover:text-white transition-colors duration-300 shadow-sm">
+                  <div key={i} className="bg-brand-offwhite p-6 rounded-2xl border border-gray-50 hover:border-brand-orange/20 transition-all group">
+                    <div className="w-10 h-10 rounded-xl bg-white text-brand-orange flex items-center justify-center mb-4 group-hover:bg-brand-orange group-hover:text-white transition-colors duration-300 shadow-sm">
                       <Icon size={20} />
                     </div>
                     <h3 className="text-lg font-bold text-brand-dark mb-2 font-heading">{item.title}</h3>
-                    <p className="text-xs text-gray-500 leading-relaxed font-medium">{item.desc}</p>
+                    <p className="text-xs text-gray-600 leading-relaxed font-medium">{item.desc}</p>
                   </div>
                 );
               })}
@@ -244,7 +244,7 @@ const PrivacyPolicy = () => {
             {/* Right side card */}
             <div className="mt-16 lg:mt-0">
               <div className="bg-white/5 border border-white/10 p-10 rounded-[3rem] backdrop-blur-sm">
-                <div className="flex items-center gap-4 mb-6 text-[#FF4D00]">
+                <div className="flex items-center gap-4 mb-6 text-brand-orange">
                   <HelpCircle size={24} />
                   <span className="text-xs font-black uppercase tracking-widest text-white">How to Opt Out</span>
                 </div>
@@ -275,11 +275,11 @@ const PrivacyPolicy = () => {
               { icon: Lock, title: "Secure Cloud Services", desc: "Database logs and forms are stored on secure cloud services with multi-factor authentication." }
             ].map((sec, i) => (
               <div key={i} className="bg-brand-offwhite p-8 rounded-3xl border border-gray-50 shadow-sm hover:shadow-xl transition-all duration-300">
-                <div className="w-12 h-12 rounded-xl bg-orange-50 text-[#FF4D00] flex items-center justify-center mb-6">
+                <div className="w-12 h-12 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center mb-6">
                   <sec.icon size={24} />
                 </div>
                 <h3 className="text-xl font-bold text-brand-dark mb-4 font-heading">{sec.title}</h3>
-                <p className="text-gray-500 text-xs leading-relaxed font-medium opacity-90">{sec.desc}</p>
+                <p className="text-gray-600 text-xs leading-relaxed font-medium">{sec.desc}</p>
               </div>
             ))}
           </div>
@@ -299,9 +299,9 @@ const PrivacyPolicy = () => {
               { title: "Right to Restriction", desc: "Request that we pause processing your data while a dispute is resolved." }
             ].map((item, i) => (
               <div key={i} className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300">
-                <div className="text-xs font-black text-[#FF4D00] mb-6">0{i+1}</div>
+                <div className="text-xs font-black text-brand-orange-text mb-6">0{i+1}</div>
                 <h3 className="text-lg font-bold text-brand-dark mb-4 font-heading">{item.title}</h3>
-                <p className="text-gray-500 text-xs leading-relaxed font-medium opacity-90">{item.desc}</p>
+                <p className="text-gray-600 text-xs leading-relaxed font-medium">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -313,7 +313,7 @@ const PrivacyPolicy = () => {
         <div className="max-w-3xl mx-auto text-center">
           <SectionHeader label="07 / GET IN TOUCH" title="Have Privacy Questions?" />
           
-          <p className="text-gray-500 text-base leading-relaxed font-medium mb-12 max-w-xl mx-auto">
+          <p className="text-gray-600 text-base leading-relaxed font-medium mb-12 max-w-xl mx-auto">
             If you have questions about this Privacy Policy, wish to exercise any of your privacy rights, or need clarification regarding your digital audit details, please get in touch with our team.
           </p>
 
@@ -324,11 +324,11 @@ const PrivacyPolicy = () => {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-brand-dark font-heading leading-tight">Akshat Raj</h3>
-                <p className="text-[#FF4D00] text-[10px] font-bold uppercase tracking-wider mt-1">Founder & Lead Strategist, Errorr.in</p>
+                <p className="text-brand-orange-text text-[10px] font-bold uppercase tracking-wider mt-1">Founder & Lead Strategist, Errorr.in</p>
               </div>
             </div>
             <div className="pt-6 border-t border-gray-100 flex items-center gap-4">
-              <Mail size={18} className="text-[#FF4D00]" />
+              <Mail size={18} className="text-brand-orange" />
               <a href="mailto:info@errorr.in" className="text-brand-dark font-bold text-sm">info@errorr.in</a>
             </div>
           </div>
@@ -342,7 +342,7 @@ const PrivacyPolicy = () => {
             <div className="max-w-3xl">
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-[800] tracking-tight mb-0 leading-[1.2] font-heading">
                 Ready to fix the errors <br />
-                holding your business <span className="text-[#FF4D00]">back?</span> <br />
+                holding your business <span className="text-brand-orange">back?</span> <br />
                 Book your strategy call.
               </h2>
             </div>
@@ -350,7 +350,7 @@ const PrivacyPolicy = () => {
             <div className="flex-shrink-0">
               <Link 
                 to="/free-audit/" 
-                className="inline-flex items-center gap-3 px-10 py-5 bg-[#FF4D00] text-white rounded-2xl font-bold text-lg hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 shadow-xl shadow-orange-500/20 whitespace-nowrap"
+                className="inline-flex items-center gap-3 px-10 py-5 bg-brand-orange-button text-white rounded-2xl font-bold text-lg hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 shadow-xl shadow-orange-500/20 whitespace-nowrap"
               >
                 Discuss Your Strategy <ArrowRight size={20} />
               </Link>

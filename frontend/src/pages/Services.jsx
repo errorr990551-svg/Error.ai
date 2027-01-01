@@ -96,7 +96,7 @@ const Services = () => (
       <div className="max-w-6xl mx-auto">
         <Label>Our services</Label>
         <h1 className="text-4xl md:text-[4.5rem] font-[800] tracking-[-0.05em] mb-8 leading-[1.05] font-heading max-w-5xl">
-          Digital Marketing Services That Bring <span className="text-[#FF4D00]">Enquiries</span>
+          Digital Marketing Services That Bring <span className="text-brand-orange">Enquiries</span>
         </h1>
         <p className="text-gray-600 text-lg md:text-xl leading-relaxed max-w-3xl">
           Most of our clients are manufacturers. They do not need every service, and neither do you. This page helps you work
@@ -112,8 +112,8 @@ const Services = () => (
     <PageSection label="What we offer" title="Our six main services">
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {MAIN.map(({ icon: Icon, to, title, text, best }) => (
-          <Link key={to} to={to} className="group bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:border-[#FF4D00] hover:shadow-xl transition-all duration-300 flex flex-col">
-            <span className="w-12 h-12 rounded-2xl flex items-center justify-center mb-6 bg-orange-50 text-[#FF4D00]"><Icon size={24} /></span>
+          <Link key={to} to={to} className="group bg-white p-8 rounded-3xl border border-gray-100 shadow-sm hover:border-brand-orange hover:shadow-xl transition-all duration-300 flex flex-col">
+            <span className="w-12 h-12 rounded-2xl flex items-center justify-center mb-6 bg-orange-50 text-brand-orange"><Icon size={24} /></span>
             <h3 className="text-xl font-bold mb-3 font-heading">{title}</h3>
             <p className="text-gray-600 text-sm leading-relaxed mb-5 flex-grow">{text}</p>
             <p className="text-sm text-gray-600 border-t border-gray-100 pt-4 mb-4"><strong className="text-brand-dark">Best for:</strong> {best}</p>
@@ -172,7 +172,7 @@ const Services = () => (
             <h3 className="font-bold mb-4">{title}</h3>
             <ul className="space-y-2">
               {links.map(([to, label]) => (
-                <li key={to}><Link to={to} className="text-gray-600 underline underline-offset-4 decoration-gray-300 hover:decoration-[#FF4D00]">{label}</Link></li>
+                <li key={to}><Link to={to} className="text-gray-600 underline underline-offset-4 decoration-gray-300 hover:decoration-brand-orange">{label}</Link></li>
               ))}
             </ul>
           </div>
@@ -185,9 +185,9 @@ const Services = () => (
     <section className="py-20 bg-[#0A0A0A] text-white">
       <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-10 text-center md:text-left">
         <h2 className="text-3xl md:text-5xl font-bold tracking-tight leading-[1.2] font-heading max-w-3xl">
-          Not sure which one you need? <span className="text-[#FF4D00]">Ask us, free.</span>
+          Not sure which one you need? <span className="text-brand-orange">Ask us, free.</span>
         </h2>
-        <Link to="/free-audit/" className="inline-flex items-center gap-2 px-8 py-4 bg-[#FF4D00] text-white rounded-2xl font-bold hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 whitespace-nowrap">
+        <Link to="/free-audit/" className="inline-flex items-center gap-2 px-8 py-4 bg-brand-orange-button text-white rounded-2xl font-bold hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 whitespace-nowrap">
           Book a free call <ArrowRight size={18} />
         </Link>
       </div>

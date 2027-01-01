@@ -27,12 +27,12 @@ const CustomSelect = ({ options, placeholder, name, value, onChange }) => {
         type="button"
         onClick={() => setIsOpen(!isOpen)}
         className={`w-full px-4 py-3 bg-white border rounded-xl flex items-center justify-between transition-all font-medium text-sm ${isOpen ? 'border-brand-orange ring-2 ring-brand-orange/20' : 'border-gray-100'
-          } ${selected ? 'text-brand-dark' : 'text-gray-500'}`}
+          } ${selected ? 'text-brand-dark' : 'text-gray-600'}`}
       >
         <span>{selected || placeholder}</span>
         <ChevronDown
           size={16}
-          className={`transition-transform duration-300 ${isOpen ? 'rotate-180 text-brand-orange' : 'text-gray-400'}`}
+          className={`transition-transform duration-300 ${isOpen ? 'rotate-180 text-brand-orange' : 'text-gray-600'}`}
         />
       </button>
 
@@ -50,7 +50,7 @@ const CustomSelect = ({ options, placeholder, name, value, onChange }) => {
                 key={i}
                 onClick={() => handleSelect(opt)}
                 className={`px-4 py-3 text-sm cursor-pointer transition-colors ${selected === opt
-                  ? 'bg-brand-orange text-white'
+                  ? 'bg-brand-orange-button text-white'
                   : 'text-brand-dark hover:bg-brand-orange/5'
                   }`}
               >

@@ -12,7 +12,9 @@ RewriteCond %{THE_REQUEST} ^[A-Z]+\s/+(([^\s?]*/)?)index\.html[\s?] [NC]
 RewriteRule ^ https://errorr.in/%1 [L,R=301]
 
 # Duplicate URLs -> the real page (absolute, so www requests also land in one hop)
-RewriteRule ^contact/?$ https://errorr.in/free-audit/ [L,R=301]
+RewriteRule ^(contact|contact-us)/?$ https://errorr.in/free-audit/ [L,R=301]
+RewriteRule ^about-us/?$ https://errorr.in/about/ [L,R=301]
+RewriteRule ^solution/?$ https://errorr.in/services/ [L,R=301]
 RewriteRule ^digital-marketing-agencies-in-ranchi/?$ https://errorr.in/digital-marketing/ranchi/ [L,R=301]
 
 # www -> non-www (canonical host). Folders also get their trailing slash in the
@@ -25,7 +27,13 @@ RewriteRule ^(.*)$ https://errorr.in/$1/ [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.errorr\.in$ [NC]
 RewriteRule ^ https://errorr.in%{REQUEST_URI} [L,R=301]
 
+# A folder without a page (an unwritten page, /case-studies/, /assets/) -> the 404 page.
+# Without this the server answers 403 Forbidden.
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html !-f
+RewriteRule ^ /page-not-found [L]
+
 # /about -> /about/ (canonical URLs end with a slash)
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteCond %{REQUEST_URI} !/$
-RewriteRule ^(.*)$ /$1/ [L,R=301]
+RewriteRule ^(.*)$ https://errorr.in/$1/ [L,R=301]

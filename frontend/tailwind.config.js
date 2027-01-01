@@ -7,7 +7,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        'brand-orange': '#FF4D00',
+        // Contrast (WCAG AA): large text and icons need 3:1, normal text 4.5:1, on white and off-white
+        'brand-orange': '#FA4B00', // large text, icons, accents
+        'brand-orange-text': '#C73C00', // small text on a light background
+        'brand-orange-button': '#D64100', // background behind white text
         'brand-offwhite': '#F4F3ED',
         'brand-dark': '#0A0A0A',
         'brand-card': '#FFFFFF',

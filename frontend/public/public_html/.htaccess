@@ -1,0 +1,5 @@
+# An upload on 13 December 2026 left an old copy of the site in this folder on the server.
+# Send every address in it to the real page. Keep this file even after the old copy is
+# deleted in Hostinger: the FTP upload fails if it has to remove a folder.
+RewriteEngine On
+RewriteRule ^(.*)$ https://errorr.in/$1 [L,R=301]

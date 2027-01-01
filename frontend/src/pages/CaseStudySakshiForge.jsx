@@ -1,17 +1,18 @@
 import { Link } from 'react-router-dom';
+import Byline from '../components/seo/Byline';
 import { ArrowRight, Calculator, CheckCircle2, FileText, HelpCircle, Layers } from 'lucide-react';
 
 const CLIENT_URL = 'https://steelmanufacturer.in';
 
-const ClientLink = ({ path = '/', children, className = 'text-[#FF4D00] font-bold underline underline-offset-4 hover:no-underline' }) => (
+const ClientLink = ({ path = '/', children, className = 'text-brand-orange-text font-bold underline underline-offset-4 hover:no-underline' }) => (
   <a href={`${CLIENT_URL}${path}`} target="_blank" rel="noopener" className={className}>
     {children}
   </a>
 );
 
 const Label = ({ children }) => (
-  <div className="text-[#FF4D00] font-bold tracking-widest text-[16px] uppercase mb-6 flex items-center gap-4">
-    <span className="w-12 h-[2px] bg-[#FF4D00]"></span>
+  <div className="text-brand-orange-text font-bold tracking-widest text-[16px] uppercase mb-6 flex items-center gap-4">
+    <span className="w-12 h-[2px] bg-brand-orange"></span>
     {children}
   </div>
 );
@@ -72,12 +73,13 @@ const CaseStudySakshiForge = () => (
         <div className="max-w-4xl">
           <Label>Client Project</Label>
           <h1 className="text-[min(7.4vw,5rem)] font-[800] tracking-[-0.05em] mb-10 leading-[1.0] font-heading">
-            SEO for an <span className="text-[#FF4D00]">Electropolished Pipe</span> Manufacturer.
+            SEO for an <span className="text-brand-orange">Electropolished Pipe</span> Manufacturer.
           </h1>
-          <p className="text-gray-500 text-xl md:text-2xl leading-relaxed font-medium max-w-3xl">
+          <p className="text-gray-600 text-xl md:text-2xl leading-relaxed font-medium max-w-3xl">
             <ClientLink>Sakshi Forge</ClientLink> makes electropolished stainless steel pipes and tubes in Mumbai. Its
             buyers search by grade, finish and standard, so we built the website around those searches.
           </p>
+          <Byline className="mt-6" />
         </div>
       </div>
     </section>
@@ -89,7 +91,7 @@ const CaseStudySakshiForge = () => (
           <h2 className="text-3xl md:text-5xl font-bold font-heading leading-tight mb-10">
             Pharma, dairy and semiconductor plants buy on specification.
           </h2>
-          <div className="space-y-6 text-gray-500 text-lg leading-relaxed font-medium">
+          <div className="space-y-6 text-gray-600 text-lg leading-relaxed font-medium">
             <p>
               Electropolished pipe carries products that must stay clean, so the inside surface matters as much as the
               steel. A purchase manager comparing suppliers wants to see the finish, the standard and the test paperwork.
@@ -105,7 +107,7 @@ const CaseStudySakshiForge = () => (
           <ul className="space-y-4">
             {BUYER_QUESTIONS.map((q) => (
               <li key={q} className="flex items-start gap-3 bg-brand-offwhite p-5 rounded-2xl border border-gray-100">
-                <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-[#FF4D00]" />
+                <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-brand-orange" />
                 <span className="font-bold text-gray-700">{q}</span>
               </li>
             ))}
@@ -123,11 +125,11 @@ const CaseStudySakshiForge = () => (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {BUILT.map(({ icon: Icon, title, body }) => (
             <div key={title} className="bg-white p-8 md:p-10 rounded-3xl border border-gray-100 shadow-sm">
-              <div className="w-12 h-12 rounded-xl bg-orange-50 text-[#FF4D00] flex items-center justify-center mb-6">
+              <div className="w-12 h-12 rounded-xl bg-orange-50 text-brand-orange flex items-center justify-center mb-6">
                 <Icon size={24} />
               </div>
               <h3 className="text-xl font-bold mb-4 font-heading">{title}</h3>
-              <p className="text-gray-500 leading-relaxed font-medium">{body}</p>
+              <p className="text-gray-600 leading-relaxed font-medium">{body}</p>
             </div>
           ))}
         </div>
@@ -141,14 +143,14 @@ const CaseStudySakshiForge = () => (
         <ul className="space-y-5">
           {LESSONS.map((l) => (
             <li key={l} className="flex items-start gap-4 text-lg text-gray-600 font-medium leading-relaxed">
-              <CheckCircle2 size={20} className="mt-1 shrink-0 text-[#FF4D00]" />
+              <CheckCircle2 size={20} className="mt-1 shrink-0 text-brand-orange" />
               {l}
             </li>
           ))}
         </ul>
-        <p className="mt-12 text-gray-500 font-medium">
+        <p className="mt-12 text-gray-600 font-medium">
           See another project:{' '}
-          <Link to="/case-studies/iotaflow/" className="text-[#FF4D00] font-bold underline underline-offset-4 hover:no-underline">
+          <Link to="/case-studies/iotaflow/" className="text-brand-orange-text font-bold underline underline-offset-4 hover:no-underline">
             lead generation for a flow meter manufacturer
           </Link>
           .
@@ -159,11 +161,11 @@ const CaseStudySakshiForge = () => (
     <section className="py-24 bg-[#0A0A0A] text-white rounded-t-[4rem]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-10 text-center md:text-left">
         <h2 className="text-3xl md:text-5xl font-[800] tracking-tight leading-[1.1] font-heading max-w-3xl">
-          Do your product pages <span className="text-[#FF4D00]">answer your buyers?</span>
+          Do your product pages <span className="text-brand-orange">answer your buyers?</span>
         </h2>
         <Link
           to="/free-audit/"
-          className="inline-flex items-center gap-3 px-10 py-5 bg-[#FF4D00] text-white rounded-2xl font-bold text-lg hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 whitespace-nowrap"
+          className="inline-flex items-center gap-3 px-10 py-5 bg-brand-orange-button text-white rounded-2xl font-bold text-lg hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 whitespace-nowrap"
         >
           Book a free audit <ArrowRight size={20} />
         </Link>

@@ -13,19 +13,23 @@
  },
  "/case-studies/sakshi-forge/": {
   "lastmod": "2026-12-27",
-  "hash": "122e9fac77b3a1b3"
+  "hash": "122e9fac77b3a1b3",
+  "published": "2026-12-27"
  },
  "/compare/alibaba-alternatives/": {
   "lastmod": "2026-12-13",
-  "hash": "ccbaa95a1317a393"
+  "hash": "ccbaa95a1317a393",
+  "published": "2026-12-13"
  },
  "/compare/indiamart-alternatives/": {
   "lastmod": "2026-12-28",
-  "hash": "1493494e6b015fee"
+  "hash": "1493494e6b015fee",
+  "published": "2026-12-13"
  },
  "/compare/indiamart-is-worth-it/": {
   "lastmod": "2026-12-28",
-  "hash": "f17e3b4b7487884c"
+  "hash": "f17e3b4b7487884c",
+  "published": "2026-12-13"
  },
  "/digital-marketing/bangalore/": {
   "lastmod": "2026-12-26",
@@ -64,8 +68,8 @@
   "hash": "8b24fc0bd1e4c8f1"
  },
  "/digital-marketing/bangalore/real-estate/": {
-  "lastmod": "2026-12-26",
-  "hash": "9e1e0ae078922c1b"
+  "lastmod": "2027-01-01",
+  "hash": "8225e62a707083d9"
  },
  "/digital-marketing/bangalore/solar-epc/": {
   "lastmod": "2026-12-26",
@@ -84,28 +88,28 @@
   "hash": "51f1e49126c60a23"
  },
  "/digital-marketing/delhi/books-wholesale/": {
-  "lastmod": "2026-12-26",
-  "hash": "c4f9231d79ba1658"
+  "lastmod": "2027-01-01",
+  "hash": "530f0e822ee11dff"
  },
  "/digital-marketing/delhi/electrical-traders/": {
-  "lastmod": "2026-12-26",
-  "hash": "30fb281a9bf316ce"
+  "lastmod": "2027-01-01",
+  "hash": "b137c76c012620e1"
  },
  "/digital-marketing/delhi/furniture/": {
   "lastmod": "2026-12-26",
   "hash": "806112440ce94546"
  },
  "/digital-marketing/delhi/garment-exporters/": {
-  "lastmod": "2026-12-26",
-  "hash": "f9988b8599cee16a"
+  "lastmod": "2027-01-01",
+  "hash": "939ae0a6aca4b1b3"
  },
  "/digital-marketing/delhi/hospitals/": {
-  "lastmod": "2026-12-27",
-  "hash": "ce3826aac52fec49"
+  "lastmod": "2027-01-01",
+  "hash": "143df221e2088aeb"
  },
  "/digital-marketing/delhi/jewellery/": {
-  "lastmod": "2026-12-26",
-  "hash": "2c14a609cdd6fb66"
+  "lastmod": "2027-01-01",
+  "hash": "0502af3dd1ded1c1"
  },
  "/digital-marketing/delhi/modular-kitchens-interiors/": {
   "lastmod": "2026-12-26",
@@ -120,8 +124,8 @@
   "hash": "27607760f671a583"
  },
  "/digital-marketing/delhi/upvc-windows/": {
-  "lastmod": "2026-12-26",
-  "hash": "a0356ffbc02ed67e"
+  "lastmod": "2027-01-01",
+  "hash": "97f3cf6121f209f5"
  },
  "/digital-marketing/kolkata/": {
   "lastmod": "2026-12-26",
@@ -132,12 +136,12 @@
   "hash": "ea11038a45344e0d"
  },
  "/digital-marketing/kolkata/burrabazar-wholesalers/": {
-  "lastmod": "2026-12-26",
-  "hash": "bfc9b2c3748abd42"
+  "lastmod": "2027-01-01",
+  "hash": "32091dd891944f3a"
  },
  "/digital-marketing/kolkata/engineering-foundries/": {
-  "lastmod": "2026-12-26",
-  "hash": "c37f22af01c5e672"
+  "lastmod": "2027-01-01",
+  "hash": "f5760b8913f3437f"
  },
  "/digital-marketing/kolkata/furniture-interiors/": {
   "lastmod": "2026-12-26",
@@ -156,20 +160,20 @@
   "hash": "7dbdd3ed7d0ef401"
  },
  "/digital-marketing/kolkata/leather/": {
-  "lastmod": "2026-12-26",
-  "hash": "a7778d157d496781"
+  "lastmod": "2027-01-01",
+  "hash": "39f64733bc411f06"
  },
  "/digital-marketing/kolkata/real-estate/": {
   "lastmod": "2026-12-26",
   "hash": "d0e381f93e9611ee"
  },
  "/digital-marketing/kolkata/steel-traders/": {
-  "lastmod": "2026-12-26",
-  "hash": "0f92e50fb4dbe3fd"
+  "lastmod": "2027-01-01",
+  "hash": "de92f74f8ec5cf66"
  },
  "/digital-marketing/kolkata/tea/": {
-  "lastmod": "2026-12-26",
-  "hash": "af105079ceefec61"
+  "lastmod": "2027-01-01",
+  "hash": "90a5d984408bbc4f"
  },
  "/digital-marketing/mumbai/": {
   "lastmod": "2026-12-26",
@@ -184,20 +188,20 @@
   "hash": "c6bca7c653549b99"
  },
  "/digital-marketing/mumbai/hospitals/": {
-  "lastmod": "2026-12-25",
-  "hash": "6c5f313dd6f35490"
+  "lastmod": "2027-01-01",
+  "hash": "28cabb45c3ee015f"
  },
  "/digital-marketing/mumbai/import-export/": {
-  "lastmod": "2026-12-25",
-  "hash": "9e35177f944936c2"
+  "lastmod": "2027-01-01",
+  "hash": "86d6670893555fea"
  },
  "/digital-marketing/mumbai/interior-designers/": {
   "lastmod": "2026-12-25",
   "hash": "6410db2e3baa3f39"
  },
  "/digital-marketing/mumbai/jewellery-diamonds/": {
-  "lastmod": "2026-12-25",
-  "hash": "9edba94766a60fca"
+  "lastmod": "2027-01-01",
+  "hash": "c21021e21bf97e3e"
  },
  "/digital-marketing/mumbai/pharma-api/": {
   "lastmod": "2026-12-25",
@@ -208,8 +212,8 @@
   "hash": "c2a4e8c70cfb67cf"
  },
  "/digital-marketing/mumbai/textile-garments/": {
-  "lastmod": "2026-12-25",
-  "hash": "19e94e65afae539b"
+  "lastmod": "2027-01-01",
+  "hash": "09f5277747e10392"
  },
  "/digital-marketing/mumbai/upvc-facades/": {
   "lastmod": "2026-12-25",
@@ -228,8 +232,8 @@
   "hash": "f4d559c4cd958144"
  },
  "/digital-marketing/ranchi/books-wholesale/": {
-  "lastmod": "2026-12-25",
-  "hash": "8569a92eff2d6e2a"
+  "lastmod": "2027-01-01",
+  "hash": "45dfc5ce31c19f36"
  },
  "/digital-marketing/ranchi/car-dealers/": {
   "lastmod": "2026-12-25",
@@ -260,8 +264,8 @@
   "hash": "cb63add6f021a155"
  },
  "/digital-marketing/ranchi/jewellery/": {
-  "lastmod": "2026-12-25",
-  "hash": "212d8bc607989dc7"
+  "lastmod": "2027-01-01",
+  "hash": "1fe03379fc432661"
  },
  "/digital-marketing/ranchi/law-firms/": {
   "lastmod": "2026-12-25",
@@ -288,8 +292,8 @@
   "hash": "ebf7e3a6694013d4"
  },
  "/digital-marketing/ranchi/steel-tmt/": {
-  "lastmod": "2026-12-25",
-  "hash": "3163911f9dba9d6b"
+  "lastmod": "2027-01-01",
+  "hash": "d4fe36aa1ea519e3"
  },
  "/digital-marketing/ranchi/tiles-sanitaryware/": {
   "lastmod": "2026-12-25",
@@ -316,24 +320,29 @@
   "hash": "86706b9035f89fb2"
  },
  "/resources/manufacturer-website-mistakes/": {
-  "lastmod": "2026-12-28",
-  "hash": "586bfa7fabc47561"
+  "lastmod": "2026-12-29",
+  "hash": "586bfa7fabc47561",
+  "published": "2026-12-29"
  },
  "/resources/product-page-checklist-manufacturers/": {
-  "lastmod": "2026-12-28",
-  "hash": "eb6eb8636391410b"
+  "lastmod": "2026-12-29",
+  "hash": "eb6eb8636391410b",
+  "published": "2026-12-29"
  },
  "/resources/ranking-but-no-clicks/": {
-  "lastmod": "2026-12-28",
-  "hash": "8cfc8f5ee80d8ccb"
+  "lastmod": "2026-12-29",
+  "hash": "8cfc8f5ee80d8ccb",
+  "published": "2026-12-29"
  },
  "/resources/rfq-checklist-industrial-products/": {
-  "lastmod": "2026-12-28",
-  "hash": "5aab34e5ed81cf34"
+  "lastmod": "2026-12-29",
+  "hash": "5aab34e5ed81cf34",
+  "published": "2026-12-29"
  },
  "/resources/search-console-regex-buyer-questions/": {
-  "lastmod": "2026-12-28",
-  "hash": "1a1e41e4ecea0223"
+  "lastmod": "2026-12-29",
+  "hash": "1a1e41e4ecea0223",
+  "published": "2026-12-29"
  },
  "/services/": {
   "lastmod": "2026-12-29",
@@ -344,8 +353,8 @@
   "hash": "711b6fcbaeec5fdb"
  },
  "/services/b2b-lead-generation/for/cables-and-wires/": {
-  "lastmod": "2026-12-28",
-  "hash": "d462f7ec6eeb31b4"
+  "lastmod": "2027-01-01",
+  "hash": "f459a5c7453e8888"
  },
  "/services/b2b-lead-generation/for/jigs-and-fixtures/": {
   "lastmod": "2026-12-28",
@@ -368,12 +377,12 @@
   "hash": "b424968e2fe0c964"
  },
  "/services/industrial-seo/for/auto-components/": {
-  "lastmod": "2026-12-27",
-  "hash": "e66a6b06d26054fa"
+  "lastmod": "2027-01-01",
+  "hash": "cc2b4fb09105f7c5"
  },
  "/services/industrial-seo/for/cnc-machining/": {
-  "lastmod": "2026-12-27",
-  "hash": "30a92f8555edfb43"
+  "lastmod": "2027-01-01",
+  "hash": "a62acd40f25a7807"
  },
  "/services/industrial-seo/for/die-casting/": {
   "lastmod": "2026-12-27",

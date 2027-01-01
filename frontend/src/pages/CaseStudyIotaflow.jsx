@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
+import Byline from '../components/seo/Byline';
 import { Block } from '../components/seo/ContentBody';
 import { Label, PageFaqs, PageSection } from '../components/common/PageSection';
 
@@ -58,18 +59,19 @@ const CaseStudyIotaflow = () => (
       <div className="max-w-6xl mx-auto">
         <Label>Industrial SEO case study</Label>
         <h1 className="text-[min(8vw,4.5rem)] font-[800] tracking-[-0.05em] mb-8 leading-[1.05] font-heading max-w-5xl">
-          How to Generate <span className="text-[#FF4D00]">Leads Online</span> for a Flow Meter Manufacturer
+          How to Generate <span className="text-brand-orange">Leads Online</span> for a Flow Meter Manufacturer
         </h1>
         <p className="text-gray-600 text-lg md:text-xl leading-relaxed max-w-3xl mb-12">
           Iotaflow makes flow meters for industry. We began their SEO two years ago. Since then their website has brought in
           more than 300 enquiries, with an average order value above ₹2 lakh. This page explains what we did, what the
           numbers mean, and what you can copy.
         </p>
+        <Byline className="-mt-6 mb-12" />
         <dl className="grid grid-cols-2 lg:grid-cols-4 gap-4">
           {RESULTS.map(([number, label]) => (
             <div key={label} className="bg-white p-6 rounded-3xl border border-gray-100 shadow-sm flex flex-col-reverse justify-end">
-              <dt className="text-gray-500 text-sm font-medium mt-2">{label}</dt>
-              <dd className="text-2xl md:text-3xl font-black text-[#FF4D00] tracking-tight font-heading">{number}</dd>
+              <dt className="text-gray-600 text-sm font-medium mt-2">{label}</dt>
+              <dd className="text-2xl md:text-3xl font-black text-brand-orange tracking-tight font-heading">{number}</dd>
             </div>
           ))}
         </dl>
@@ -154,11 +156,11 @@ const CaseStudyIotaflow = () => (
     <section className="py-20 bg-[#0A0A0A] text-white">
       <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-10 text-center md:text-left">
         <h2 className="text-3xl md:text-5xl font-[800] tracking-tight leading-[1.1] font-heading max-w-3xl">
-          Which questions are <span className="text-[#FF4D00]">your buyers asking?</span>
+          Which questions are <span className="text-brand-orange">your buyers asking?</span>
         </h2>
         <Link
           to="/free-audit/"
-          className="inline-flex items-center gap-3 px-10 py-5 bg-[#FF4D00] text-white rounded-2xl font-bold text-lg hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 whitespace-nowrap"
+          className="inline-flex items-center gap-3 px-10 py-5 bg-brand-orange-button text-white rounded-2xl font-bold text-lg hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 whitespace-nowrap"
         >
           Book a free audit <ArrowRight size={20} />
         </Link>

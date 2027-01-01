@@ -3,16 +3,19 @@ import { createRoot, hydrateRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
 import { BrowserRouter } from 'react-router-dom'
+import { normalizePath } from './seo/head.js'
+import { loadRoute, routeFromHtml } from './seo/route-data.js'
 
-const app = (
+const container = document.getElementById('root')
+const app = (route) => (
   <StrictMode>
     <BrowserRouter>
-      <App />
+      <App initialRoute={route} />
     </BrowserRouter>
   </StrictMode>
 )
 
-const container = document.getElementById('root')
 // Pages are prerendered at build time; hydrate them instead of re-rendering.
-if (container.hasChildNodes()) hydrateRoot(container, app)
-else createRoot(container).render(app)
+const route = routeFromHtml()
+if (route) hydrateRoot(container, app(route))
+else loadRoute(normalizePath(window.location.pathname)).then((r) => createRoot(container).render(app(r))) // npm run dev

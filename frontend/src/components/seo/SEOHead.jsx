@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { headTags, serializeSchema } from '../../seo/meta';
+import { headTags, serializeSchema } from '../../seo/head';
 
 // Keeps <head> in sync on client-side navigation. The same tags are written
 // into the static HTML at build time by scripts/prerender.mjs.

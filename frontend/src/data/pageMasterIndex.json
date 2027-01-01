@@ -889,16 +889,16 @@
     "Secondary Keywords": "seo for cnc machining manufacturers; cnc machining marketing agency india",
     "Intent": "Transactional",
     "Funnel Stage": "Decision",
-    "Title Tag": "Industrial SEO for CNC Machining Companies | Errorr",
-    "Title Len": 51,
-    "Meta Description": "Industrial SEO built for cnc machining manufacturers selling machined components. Real keyword data, a 90-day plan and a client case study with enquiry.",
-    "Meta Len": 152,
+    "Title Tag": "SEO for CNC Machining Companies in India | Errorr",
+    "Title Len": 49,
+    "Meta Description": "SEO for CNC machine shops: rank for the parts, materials, tolerances and industries your buyers search, and turn RFQs into orders. Free audit.",
+    "Meta Len": 142,
     "H1": "Industrial SEO for CNC Machining Manufacturers",
     "H2 Outline (pipe-separated)": "Why CNC Machining firms struggle to get found online | The buyer journey for machined components | Keywords CNC Machining buyers actually search | What we do in the first 90 days | Case study: a CNC Machining client's results | Pricing for CNC Machining companies | FAQs from CNC Machining owners | Book a CNC Machining-specific audit",
     "Words": 1200,
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/services/industrial-seo/",
-    "Internal Links Out": "/services/industrial-seo/; /compare/indiamart-alternatives/; /services/google-ads/; /pricing/service/industrial-seo/; /services/b2b-lead-generation/for/jigs-and-fixtures/",
+    "Internal Links Out": "/services/industrial-seo/; /compare/indiamart-alternatives/; /services/google-ads/; /pricing/service/industrial-seo/; /services/b2b-lead-generation/for/jigs-and-fixtures/; /services/industrial-seo/for/sheet-metal-fabrication/",
     "Required Proof Asset": "At least one real cnc machining keyword screenshot OR an honest note that this is a target vertical",
     "Mandatory Unique Element": "A named cnc machining buyer term with real volume, plus one specific technical detail about machined components that a generalist would not know",
     "Primary CTA": "Request a scoped proposal",
@@ -907,14 +907,15 @@
     "Dev Notes": "Rotate outline template. Do NOT ship two pages with identical H2 sets.",
     "clean_slug": "/services/industrial-seo/for/cnc-machining/",
     "h2_list": [
-      "Why CNC Machining firms struggle to get found online",
-      "The buyer journey for machined components",
-      "Keywords CNC Machining buyers actually search",
-      "What we do in the first 90 days",
-      "Case study: a CNC Machining client's results",
-      "Pricing for CNC Machining companies",
-      "FAQs from CNC Machining owners",
-      "Book a CNC Machining-specific audit"
+      "What CNC buyers actually search for",
+      "Why most CNC websites do not get enquiries",
+      "The pages that win CNC enquiries",
+      "Our method: start from the questions buyers already ask",
+      "Local and industrial-cluster SEO",
+      "Proof that convinces engineers",
+      "Turning website visitors into RFQs",
+      "SEO alongside IndiaMART and Google Ads",
+      "Getting started"
     ]
   },
   "/services/industrial-seo/for/injection-moulding/": {
@@ -1176,7 +1177,7 @@
     "Words": 1200,
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/services/industrial-seo/",
-    "Internal Links Out": "/services/industrial-seo/; /services/industrial-seo/for/forging/; /services/industrial-seo/for/die-casting/; /digital-marketing/delhi/auto-components/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/services/industrial-seo/; /services/industrial-seo/for/forging/; /services/industrial-seo/for/die-casting/; /digital-marketing/delhi/auto-components/; /services/b2b-lead-generation/; /services/industrial-seo/for/sheet-metal-fabrication/",
     "Required Proof Asset": "At least one real auto components keyword screenshot OR an honest note that this is a target vertical",
     "Mandatory Unique Element": "A named auto components buyer term with real volume, plus one specific technical detail about automotive components that a generalist would not know",
     "Primary CTA": "Request a scoped proposal",
@@ -3655,7 +3656,7 @@
     "Words": 1200,
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/services/b2b-lead-generation/",
-    "Internal Links Out": "/services/b2b-lead-generation/; /services/industrial-seo/for/cables-and-wires/; /services/google-ads/for/cables-and-wires/; /services/b2b-lead-generation/for/wire-harness/; /compare/indiamart-is-worth-it/; /case-studies/iotaflow/; /services/google-ads/; /services/linkedin-abm/",
+    "Internal Links Out": "/services/b2b-lead-generation/; /services/industrial-seo/for/cables-and-wires/; /services/google-ads/for/cables-and-wires/; /services/b2b-lead-generation/for/wire-harness/; /compare/indiamart-is-worth-it/; /case-studies/iotaflow/; /services/google-ads/; /services/linkedin-abm/; /digital-marketing/delhi/electrical-traders/",
     "Required Proof Asset": "At least one real cables and wires keyword screenshot OR an honest note that this is a target vertical",
     "Mandatory Unique Element": "A named cables and wires buyer term with real volume, plus one specific technical detail about cables and wires that a generalist would not know",
     "Primary CTA": "Request a scoped proposal",
@@ -38033,7 +38034,7 @@
     "H1": "Digital Marketing for Jewellers in Ranchi",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/ranchi/",
-    "Internal Links Out": "/digital-marketing/ranchi/; /digital-marketing/ranchi/real-estate/; /digital-marketing/ranchi/banquet-halls-hotels/; /digital-marketing/ranchi/furniture/",
+    "Internal Links Out": "/digital-marketing/ranchi/; /digital-marketing/ranchi/real-estate/; /digital-marketing/ranchi/banquet-halls-hotels/; /digital-marketing/ranchi/furniture/; /digital-marketing/kolkata/jewellery/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Ranchi",
     "Status": "Published",
@@ -38048,7 +38049,9 @@
       "A funnel for bridal enquiries",
       "For jewellery manufacturers and wholesalers",
       "How we help jewellers"
-    ]
+    ],
+    "Title Len": 50,
+    "Meta Len": 153
   },
   "/digital-marketing/ranchi/real-estate/": {
     "Page ID": "CITY-RAN-02",
@@ -38154,7 +38157,7 @@
     "H1": "Digital Marketing for Steel and TMT Bar Dealers in Ranchi",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/ranchi/",
-    "Internal Links Out": "/digital-marketing/ranchi/; /digital-marketing/ranchi/cement/; /digital-marketing/ranchi/engineering-fabrication/; /digital-marketing/ranchi/tiles-sanitaryware/",
+    "Internal Links Out": "/digital-marketing/ranchi/; /digital-marketing/ranchi/cement/; /digital-marketing/ranchi/engineering-fabrication/; /digital-marketing/ranchi/tiles-sanitaryware/; /digital-marketing/ranchi/mining-equipment/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Ranchi",
     "Status": "Published",
@@ -38169,7 +38172,9 @@
       "For manufacturers and rolling mills",
       "Tracking enquiries to orders",
       "How we help steel businesses"
-    ]
+    ],
+    "Title Len": 60,
+    "Meta Len": 154
   },
   "/digital-marketing/ranchi/books-wholesale/": {
     "Page ID": "CITY-RAN-06",
@@ -38184,7 +38189,7 @@
     "H1": "Digital Marketing for Book Wholesalers and Publishers in Ranchi",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/ranchi/",
-    "Internal Links Out": "/digital-marketing/ranchi/; /digital-marketing/ranchi/schools/; /digital-marketing/ranchi/law-firms/; /digital-marketing/ranchi/pharma-distributors/",
+    "Internal Links Out": "/digital-marketing/ranchi/; /digital-marketing/ranchi/schools/; /digital-marketing/ranchi/law-firms/; /digital-marketing/ranchi/pharma-distributors/; /digital-marketing/kolkata/books-publishers/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Ranchi",
     "Status": "Published",
@@ -38200,7 +38205,9 @@
       "For publishers",
       "Coaching institutes and libraries",
       "How we help book businesses"
-    ]
+    ],
+    "Title Len": 49,
+    "Meta Len": 153
   },
   "/digital-marketing/ranchi/furniture/": {
     "Page ID": "CITY-RAN-07",
@@ -38647,7 +38654,7 @@
     "H1": "Digital Marketing for Jewellery and Diamond Businesses in Mumbai",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/mumbai/",
-    "Internal Links Out": "/digital-marketing/mumbai/; /digital-marketing/mumbai/import-export/; /digital-marketing/mumbai/interior-designers/; /digital-marketing/ranchi/jewellery/",
+    "Internal Links Out": "/digital-marketing/mumbai/; /digital-marketing/mumbai/import-export/; /digital-marketing/mumbai/interior-designers/; /digital-marketing/ranchi/jewellery/; /digital-marketing/bangalore/jewellery/; /digital-marketing/kolkata/jewellery/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Mumbai",
     "Status": "Published",
@@ -38662,7 +38669,9 @@
       "Funnels for bridal and trade enquiries",
       "Security and privacy",
       "How we help jewellery businesses"
-    ]
+    ],
+    "Title Len": 50,
+    "Meta Len": 155
   },
   "/digital-marketing/mumbai/real-estate/": {
     "Page ID": "CITY-MUM-02",
@@ -38768,7 +38777,7 @@
     "H1": "Digital Marketing for Textile and Garment Wholesalers in Mumbai",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/mumbai/",
-    "Internal Links Out": "/digital-marketing/mumbai/; /digital-marketing/mumbai/import-export/; /digital-marketing/mumbai/warehousing-logistics/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/digital-marketing/mumbai/; /digital-marketing/mumbai/import-export/; /digital-marketing/mumbai/warehousing-logistics/; /services/b2b-lead-generation/; /digital-marketing/bangalore/garment-exporters/; /digital-marketing/delhi/garment-exporters/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Mumbai",
     "Status": "Published",
@@ -38783,7 +38792,9 @@
       "Instagram for designs and reach",
       "Building repeat accounts",
       "How we help textile businesses"
-    ]
+    ],
+    "Title Len": 60,
+    "Meta Len": 156
   },
   "/digital-marketing/mumbai/engineering-manufacturers/": {
     "Page ID": "CITY-MUM-06",
@@ -38858,7 +38869,7 @@
     "H1": "Digital Marketing for Importers and Exporters in Mumbai",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/mumbai/",
-    "Internal Links Out": "/digital-marketing/mumbai/; /digital-marketing/mumbai/chemical-manufacturers/; /digital-marketing/mumbai/warehousing-logistics/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/digital-marketing/mumbai/; /digital-marketing/mumbai/chemical-manufacturers/; /digital-marketing/mumbai/warehousing-logistics/; /services/b2b-lead-generation/; /compare/alibaba-alternatives/; /digital-marketing/kolkata/tea/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Mumbai",
     "Status": "Published",
@@ -38873,7 +38884,9 @@
       "LinkedIn and direct outreach",
       "Avoiding fraud and wasted time",
       "How we help trading businesses"
-    ]
+    ],
+    "Title Len": 50,
+    "Meta Len": 155
   },
   "/digital-marketing/mumbai/hospitals/": {
     "Page ID": "CITY-MUM-09",
@@ -38888,7 +38901,7 @@
     "H1": "Digital Marketing for Hospitals and IVF Centres in Mumbai",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/mumbai/",
-    "Internal Links Out": "/digital-marketing/mumbai/; /digital-marketing/mumbai/pharma-api/; /digital-marketing/mumbai/real-estate/; /digital-marketing/ranchi/hospitals/",
+    "Internal Links Out": "/digital-marketing/mumbai/; /digital-marketing/mumbai/pharma-api/; /digital-marketing/mumbai/real-estate/; /digital-marketing/ranchi/hospitals/; /digital-marketing/bangalore/hospitals/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Mumbai",
     "Status": "Published",
@@ -38903,7 +38916,9 @@
       "Patients from outside Mumbai and abroad",
       "An enquiry desk that responds properly",
       "How we help healthcare providers"
-    ]
+    ],
+    "Title Len": 50,
+    "Meta Len": 158
   },
   "/digital-marketing/mumbai/upvc-facades/": {
     "Page ID": "CITY-MUM-10",
@@ -39009,7 +39024,7 @@
     "H1": "Digital Marketing for Jewellers in Delhi: Karol Bagh, Dariba Kalan and Beyond",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/delhi/",
-    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/delhi/modular-kitchens-interiors/; /digital-marketing/mumbai/jewellery-diamonds/; /digital-marketing/ranchi/jewellery/",
+    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/delhi/modular-kitchens-interiors/; /digital-marketing/mumbai/jewellery-diamonds/; /digital-marketing/ranchi/jewellery/; /digital-marketing/bangalore/jewellery/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Delhi",
     "Status": "Published",
@@ -39024,7 +39039,9 @@
       "For Dariba Kalan and Karol Bagh wholesalers",
       "A funnel for bridal appointments",
       "How we help jewellers"
-    ]
+    ],
+    "Title Len": 49,
+    "Meta Len": 157
   },
   "/digital-marketing/delhi/books-wholesale/": {
     "Page ID": "CITY-DEL-02",
@@ -39039,7 +39056,7 @@
     "H1": "Digital Marketing for Book Wholesalers and Publishers in Delhi",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/delhi/",
-    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/delhi/upsc-coaching/; /digital-marketing/ranchi/books-wholesale/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/delhi/upsc-coaching/; /digital-marketing/ranchi/books-wholesale/; /services/b2b-lead-generation/; /digital-marketing/kolkata/books-publishers/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Delhi",
     "Status": "Published",
@@ -39054,7 +39071,9 @@
       "Content that reaches teachers and librarians",
       "A funnel for institutional orders",
       "How we help the book trade"
-    ]
+    ],
+    "Title Len": 56,
+    "Meta Len": 158
   },
   "/digital-marketing/delhi/real-estate/": {
     "Page ID": "CITY-DEL-03",
@@ -39099,7 +39118,7 @@
     "H1": "Digital Marketing for UPVC Window Companies in Delhi NCR",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/delhi/",
-    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/delhi/real-estate/; /digital-marketing/mumbai/upvc-facades/; /digital-marketing/ranchi/upvc-windows/",
+    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/delhi/real-estate/; /digital-marketing/mumbai/upvc-facades/; /digital-marketing/ranchi/upvc-windows/; /digital-marketing/bangalore/upvc-windows/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Delhi",
     "Status": "Published",
@@ -39114,7 +39133,9 @@
       "A funnel from enquiry to measurement",
       "Season and timing",
       "How we help window companies"
-    ]
+    ],
+    "Title Len": 56,
+    "Meta Len": 154
   },
   "/digital-marketing/delhi/auto-components/": {
     "Page ID": "CITY-DEL-05",
@@ -39160,7 +39181,7 @@
     "H1": "Digital Marketing for Garment Exporters in Delhi NCR",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/delhi/",
-    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/mumbai/textile-garments/; /digital-marketing/mumbai/import-export/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/mumbai/textile-garments/; /digital-marketing/mumbai/import-export/; /services/b2b-lead-generation/; /compare/alibaba-alternatives/; /digital-marketing/bangalore/garment-exporters/; /digital-marketing/kolkata/leather/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Delhi",
     "Status": "Published",
@@ -39176,7 +39197,9 @@
       "From enquiry to first order",
       "Showing your factory without a visit",
       "How we help apparel manufacturers"
-    ]
+    ],
+    "Title Len": 57,
+    "Meta Len": 154
   },
   "/digital-marketing/delhi/electrical-traders/": {
     "Page ID": "CITY-DEL-07",
@@ -39191,7 +39214,7 @@
     "H1": "Digital Marketing for Electrical and Cable Traders in Delhi",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/delhi/",
-    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/delhi/auto-components/; /digital-marketing/delhi/real-estate/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/delhi/auto-components/; /digital-marketing/delhi/real-estate/; /services/b2b-lead-generation/; /digital-marketing/kolkata/burrabazar-wholesalers/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Delhi",
     "Status": "Published",
@@ -39206,7 +39229,9 @@
       "Content for contractors and buyers",
       "Reaching builders and project buyers",
       "How we help electrical traders"
-    ]
+    ],
+    "Title Len": 58,
+    "Meta Len": 154
   },
   "/digital-marketing/delhi/furniture/": {
     "Page ID": "CITY-DEL-08",
@@ -39252,7 +39277,7 @@
     "H1": "Digital Marketing for Hospitals and IVF Centres in Delhi NCR",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/delhi/",
-    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/mumbai/hospitals/; /digital-marketing/ranchi/hospitals/; /digital-marketing/delhi/upsc-coaching/; /digital-marketing/kolkata/hospitals/",
+    "Internal Links Out": "/digital-marketing/delhi/; /digital-marketing/mumbai/hospitals/; /digital-marketing/ranchi/hospitals/; /digital-marketing/delhi/upsc-coaching/; /digital-marketing/kolkata/hospitals/; /digital-marketing/bangalore/hospitals/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Delhi",
     "Status": "Published",
@@ -39268,7 +39293,9 @@
       "Outstation and international patients",
       "Respond well, every time",
       "How we help healthcare providers"
-    ]
+    ],
+    "Title Len": 53,
+    "Meta Len": 154
   },
   "/digital-marketing/delhi/modular-kitchens-interiors/": {
     "Page ID": "CITY-DEL-10",
@@ -39375,7 +39402,7 @@
     "H1": "Digital Marketing for Real Estate Developers in Bangalore",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/bangalore/",
-    "Internal Links Out": "/digital-marketing/bangalore/; /digital-marketing/bangalore/interiors-modular-kitchens/; /digital-marketing/bangalore/solar-epc/; /digital-marketing/delhi/real-estate/",
+    "Internal Links Out": "/digital-marketing/bangalore/; /digital-marketing/bangalore/interiors-modular-kitchens/; /digital-marketing/bangalore/solar-epc/; /digital-marketing/delhi/real-estate/; /digital-marketing/bangalore/upvc-windows/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Bangalore",
     "Status": "Published",
@@ -39391,7 +39418,9 @@
       "A disciplined sales process",
       "Infrastructure and investor questions, answered honestly",
       "How we help developers"
-    ]
+    ],
+    "Title Len": 51,
+    "Meta Len": 154
   },
   "/digital-marketing/bangalore/interiors-modular-kitchens/": {
     "Page ID": "CITY-BLR-02",
@@ -39842,7 +39871,7 @@
     "H1": "Digital Marketing for Tea Companies and Tea Traders in Kolkata",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/kolkata/",
-    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/jute/; /digital-marketing/mumbai/import-export/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/jute/; /digital-marketing/mumbai/import-export/; /services/b2b-lead-generation/; /compare/alibaba-alternatives/; /digital-marketing/kolkata/leather/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Kolkata",
     "Status": "Published",
@@ -39858,7 +39887,9 @@
       "Corporate gifting and direct-to-consumer",
       "HoReCa, cafés and private-label buyers",
       "How we help tea businesses"
-    ]
+    ],
+    "Title Len": 55,
+    "Meta Len": 153
   },
   "/digital-marketing/kolkata/jute/": {
     "Page ID": "CITY-KOL-05",
@@ -39904,7 +39935,7 @@
     "H1": "Digital Marketing for Howrah Foundries and Engineering Companies",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/kolkata/",
-    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/steel-traders/; /digital-marketing/bangalore/machine-tools-engineering/; /services/industrial-seo/",
+    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/steel-traders/; /digital-marketing/bangalore/machine-tools-engineering/; /services/industrial-seo/; /digital-marketing/ranchi/mining-equipment/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Kolkata",
     "Status": "Published",
@@ -39920,7 +39951,9 @@
       "Modernisation as a story",
       "Pattern development and new parts",
       "How we help foundries and engineering firms"
-    ]
+    ],
+    "Title Len": 59,
+    "Meta Len": 159
   },
   "/digital-marketing/kolkata/steel-traders/": {
     "Page ID": "CITY-KOL-07",
@@ -39935,7 +39968,7 @@
     "H1": "Digital Marketing for Steel and Iron Traders in Kolkata",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/kolkata/",
-    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/engineering-foundries/; /digital-marketing/kolkata/real-estate/; /digital-marketing/ranchi/steel-tmt/",
+    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/engineering-foundries/; /digital-marketing/kolkata/real-estate/; /digital-marketing/ranchi/steel-tmt/; /digital-marketing/kolkata/burrabazar-wholesalers/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Kolkata",
     "Status": "Published",
@@ -39951,7 +39984,9 @@
       "Funnel and credit discipline",
       "Cutting, bending and value-added services",
       "How we help steel traders"
-    ]
+    ],
+    "Title Len": 55,
+    "Meta Len": 156
   },
   "/digital-marketing/kolkata/burrabazar-wholesalers/": {
     "Page ID": "CITY-KOL-08",
@@ -39966,7 +40001,7 @@
     "H1": "Digital Marketing for Burrabazar Wholesalers and Distributors in Kolkata",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/kolkata/",
-    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/books-publishers/; /digital-marketing/mumbai/textile-garments/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/books-publishers/; /digital-marketing/mumbai/textile-garments/; /services/b2b-lead-generation/; /digital-marketing/delhi/electrical-traders/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Kolkata",
     "Status": "Published",
@@ -39983,7 +40018,9 @@
       "Keeping accounts active",
       "Selling to new-generation retailers",
       "How we help wholesalers"
-    ]
+    ],
+    "Title Len": 53,
+    "Meta Len": 149
   },
   "/digital-marketing/kolkata/hospitals/": {
     "Page ID": "CITY-KOL-09",
@@ -40061,7 +40098,7 @@
     "H1": "Digital Marketing for Leather Goods Manufacturers in Kolkata and Bantala",
     "Schema": "Service + FAQPage + BreadcrumbList",
     "Parent Hub (link in)": "/digital-marketing/kolkata/",
-    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/jute/; /digital-marketing/bangalore/garment-exporters/; /services/b2b-lead-generation/",
+    "Internal Links Out": "/digital-marketing/kolkata/; /digital-marketing/kolkata/jute/; /digital-marketing/bangalore/garment-exporters/; /services/b2b-lead-generation/; /digital-marketing/delhi/garment-exporters/; /digital-marketing/kolkata/tea/",
     "Primary CTA": "Book a Free Audit",
     "Area Served": "Kolkata",
     "Status": "Published",
@@ -40077,7 +40114,9 @@
       "Samples to orders",
       "Indian labels and direct-to-consumer brands",
       "How we help leather goods manufacturers"
-    ]
+    ],
+    "Title Len": 55,
+    "Meta Len": 160
   },
   "/resources/search-console-regex-buyer-questions/": {
     "Page ID": "G-search-console-regex-buyer-questions",

@@ -47,7 +47,7 @@ const About = () => (
       <div className="max-w-6xl mx-auto">
         <Label>About Errorr</Label>
         <h1 className="text-4xl md:text-[4.5rem] font-[800] tracking-[-0.05em] mb-8 leading-[1.05] font-heading max-w-5xl">
-          We Fix the <span className="text-[#FF4D00]">Errors</span> Holding Your Business Back Online
+          We Fix the <span className="text-brand-orange">Errors</span> Holding Your Business Back Online
         </h1>
         <div className="max-w-3xl space-y-5 text-gray-600 text-lg leading-relaxed">
           <p>
@@ -59,7 +59,7 @@ const About = () => (
             want enquiries from across India and abroad. We also work with startups, law firms and service businesses.
           </p>
         </div>
-        <Link to="/services/" className="mt-10 inline-block px-8 py-4 bg-[#FF4D00] text-white rounded-full font-bold hover:bg-[#e64500] transition-colors">
+        <Link to="/services/" className="mt-10 inline-block px-8 py-4 bg-brand-orange-button text-white rounded-full font-bold hover:bg-brand-orange-text transition-colors">
           See our services
         </Link>
       </div>
@@ -104,9 +104,9 @@ const About = () => (
     <section className="py-20 bg-[#0A0A0A] text-white">
       <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-10 text-center md:text-left">
         <h2 className="text-3xl md:text-5xl font-[800] tracking-tight leading-[1.2] font-heading max-w-3xl">
-          Tell us what you make. <span className="text-[#FF4D00]">We will tell you what we see.</span>
+          Tell us what you make. <span className="text-brand-orange">We will tell you what we see.</span>
         </h2>
-        <Link to="/free-audit/" className="inline-flex items-center gap-3 px-8 py-4 bg-[#FF4D00] text-white rounded-2xl font-bold hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 whitespace-nowrap">
+        <Link to="/free-audit/" className="inline-flex items-center gap-3 px-8 py-4 bg-brand-orange-button text-white rounded-2xl font-bold hover:bg-white hover:text-[#0A0A0A] transition-all duration-300 whitespace-nowrap">
           Start your free audit <ArrowRight size={20} />
         </Link>
       </div>

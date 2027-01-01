@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 const NotFound = () => (
   <div className="pt-40 pb-32 px-4 bg-brand-offwhite min-h-screen">
     <div className="max-w-2xl mx-auto text-center">
-      <p className="text-brand-orange font-bold tracking-widest text-xs uppercase mb-4">404</p>
+      <p className="text-brand-orange-text font-bold tracking-widest text-xs uppercase mb-4">404</p>
       <h1 className="text-4xl md:text-6xl font-[800] text-brand-dark tracking-tight mb-6 font-heading">
         This page doesn&apos;t exist.
       </h1>
