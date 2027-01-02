@@ -34,11 +34,11 @@ When a fresh Search Console export arrives, move pages with impressions to the t
 - [x] https://errorr.in/compare/alibaba-alternatives/ (2027-01-01)
 - [x] https://errorr.in/pricing/service/industrial-seo/ (2027-01-01)
 - [x] https://errorr.in/tools/cost-per-enquiry-calculator/ (2027-01-01)
-- [ ] https://errorr.in/services/industrial-seo/for/cnc-machining/
-- [ ] https://errorr.in/services/industrial-seo/for/injection-moulding/
-- [ ] https://errorr.in/services/industrial-seo/for/die-casting/
-- [ ] https://errorr.in/services/industrial-seo/for/forging/
-- [ ] https://errorr.in/services/industrial-seo/for/sheet-metal-fabrication/
+- [x] https://errorr.in/services/industrial-seo/for/cnc-machining/ (2027-01-02)
+- [x] https://errorr.in/services/industrial-seo/for/injection-moulding/ (2027-01-02)
+- [x] https://errorr.in/services/industrial-seo/for/die-casting/ (2027-01-02)
+- [x] https://errorr.in/services/industrial-seo/for/forging/ (2027-01-02)
+- [x] https://errorr.in/services/industrial-seo/for/sheet-metal-fabrication/ (2027-01-02)
 - [ ] https://errorr.in/services/industrial-seo/for/auto-components/
 - [ ] https://errorr.in/services/industrial-seo/for/pumps/
 - [ ] https://errorr.in/services/industrial-seo/for/valves/
@@ -113,6 +113,8 @@ When a fresh Search Console export arrives, move pages with impressions to the t
 - [ ] https://errorr.in/privacy-policy/
 
 ## After that
+
+Google review advice: never tell readers to ask customers for particular words or topics, or to ask only happy customers. Google's review policy forbids both (corrected on 46 pages, 2027-01-02).
 
 The 972 unwritten pages stay offline until each has real, unique content. Write only those buyers search for, starting with
 `/services/industrial-seo/for/...` and `/services/b2b-lead-generation/for/...`. Merge or remove the rest instead of filling them with near-copies.

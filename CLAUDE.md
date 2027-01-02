@@ -1,7 +1,7 @@
 # errorr.in
 
 Website of Errorr, an industrial SEO and B2B lead generation agency. `frontend/` is a Vite + React site prerendered to static HTML.
-Pushing to `main` deploys it to Hostinger (GitHub Actions, about 20 minutes).
+Pushing to `main` deploys it to Hostinger (GitHub Actions, about 8 minutes).
 
 ## Owner's standing rules
 - **HTTPS only.** Use `https://errorr.in/...` everywhere: links, canonicals, sitemap, structured data, reports. Never `http://` and never `www.`.

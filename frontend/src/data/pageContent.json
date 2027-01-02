@@ -1116,7 +1116,49 @@
         "heading": "What CNC buyers actually search for",
         "body": [
           "Buyers of machined components rarely search for a generic service. They search for what they need made: a type of part such as shafts, flanges, housings or precision turned components; a material such as aluminium, stainless steel, brass or engineering plastics; a process such as CNC turning, VMC or 5-axis machining; a quality requirement such as a tolerance or certification; an industry such as automotive, aerospace, oil and gas or medical; and often a location, because many buyers prefer suppliers within reach of their plant.",
-          "Each of those combinations is a search with real buying intent. A machine shop whose website covers them clearly can appear for hundreds of specific searches, rather than competing for one generic term it will never win."
+          "Each of those combinations is a search with real buying intent. A machine shop whose website covers them clearly can appear for many specific searches, rather than competing for one generic term it will never win."
+        ]
+      },
+      {
+        "heading": "One material, many names",
+        "body": [
+          "This is the easiest thing to miss. Your shop says EN8. A buyer in Germany or the United States types something else for nearly the same steel, and may never find you. Put the other names on your material pages.",
+          {
+            "table": {
+              "head": [
+                "What many Indian drawings say",
+                "What other buyers may type"
+              ],
+              "rows": [
+                [
+                  "EN8",
+                  "080M40, AISI 1040, C40. C45 is close but not the same"
+                ],
+                [
+                  "EN24",
+                  "817M40, AISI 4340, 34CrNiMo6, 1.6582"
+                ],
+                [
+                  "EN31",
+                  "AISI 52100, 100Cr6, SUJ2"
+                ],
+                [
+                  "SS 304",
+                  "AISI 304, 1.4301, SUS304"
+                ],
+                [
+                  "SS 316L",
+                  "AISI 316L, 1.4404, SUS316L"
+                ],
+                [
+                  "HE20 aluminium",
+                  "6061, 65032"
+                ]
+              ]
+            }
+          },
+          "These are close matches, not always identical ones. Say so on the page. Tell buyers that the drawing and the mill certificate decide, and that you will confirm the grade before you quote.",
+          "Indian buyers have their own words too. Some search for \"VMC job work\" or \"CNC turning job work\" and not for \"machining services\". If you take job work, use that phrase."
         ]
       },
       {
@@ -1131,6 +1173,49 @@
         "body": [
           "Capability pages for each main process (turning, milling, VMC, 5-axis, grinding), describing part sizes, tolerances, materials and typical applications. Material pages explaining what you machine in aluminium, stainless steel, brass, titanium or plastics, and what buyers should know about each. Industry pages for the sectors you serve, with the standards and documentation those buyers expect. Part-type pages for the components you make most often, with photos and drawings where clients permit. And a clear RFQ page that tells buyers exactly what to send: drawings, quantities, material and timelines.",
           "Each page answers the questions a buyer has at that stage, and each one leads to a quotation request."
+        ]
+      },
+      {
+        "heading": "A capability page you can copy",
+        "body": [
+          "Most capability pages say \"all types of components, high precision\". That tells a buyer nothing. Use this as a pattern. The numbers are examples, so put in your own.",
+          {
+            "table": {
+              "head": [
+                "Line",
+                "Says nothing",
+                "Helps a buyer decide"
+              ],
+              "rows": [
+                [
+                  "Size",
+                  "All sizes",
+                  "Turned parts up to 300 mm diameter and 500 mm long"
+                ],
+                [
+                  "Tolerance",
+                  "High precision",
+                  "We hold ±0.02 mm every day. Tell us if a feature needs less"
+                ],
+                [
+                  "Batch",
+                  "Any quantity",
+                  "From 50 pieces. Prototypes only for repeat customers"
+                ],
+                [
+                  "Inspection",
+                  "Quality assured",
+                  "First piece report with every new part. Full report if you ask for it"
+                ],
+                [
+                  "Files",
+                  "Send your enquiry",
+                  "PDF drawing and STEP file, please. We reply within one working day"
+                ]
+              ]
+            }
+          },
+          "Write the tolerance you hold on an ordinary day, not the best you ever did. An engineer who catches one false number will not trust the rest of the page."
         ]
       },
       {
@@ -1150,6 +1235,22 @@
         "heading": "Proof that convinces engineers",
         "body": [
           "Engineers trust evidence: photos of parts you have produced (with client permission), quality certifications, inspection equipment and processes, machine capacity, industries served and lead times. We help you present this clearly, because it is often what decides whether a buyer sends a drawing to you or to the next supplier in the search results."
+        ]
+      },
+      {
+        "heading": "When your customers do not allow photos",
+        "body": [
+          "Many shops work under a confidentiality agreement and think they have nothing to show. There is still plenty.",
+          {
+            "list": [
+              "A sample part you designed and machined yourself, photographed next to a scale or a coin",
+              "Your inspection room, with each instrument named",
+              "A blank first piece inspection report, so that buyers see the format they will receive",
+              "The problem without the customer: \"a thin-walled aluminium ring that kept going oval, and how we held it\"",
+              "Your machines working on your own test piece"
+            ]
+          },
+          "Never publish a customer's drawing, part number or logo without written permission. Buyers notice when a supplier is careless with other people's drawings."
         ]
       },
       {
@@ -1192,6 +1293,18 @@
       {
         "q": "How long does SEO take for a machine shop?",
         "a": "SEO builds over months. Capability and material pages for specific searches often start appearing first, followed by clicks and RFQs as more pages rank. Running Google Ads for high-intent local searches helps bring enquiries while SEO builds."
+      },
+      {
+        "q": "Our customers' parts are confidential. What can we put on the website?",
+        "a": "Sample parts you made for yourself, your inspection room, a blank inspection report, and problems you solved described without the customer's name or drawing. Get written permission before you show anything that belongs to a customer."
+      },
+      {
+        "q": "How many pages should a small machine shop start with?",
+        "a": "Start with about five: one for each main process you run, one for the material you machine most, and one that tells buyers how to send a drawing. Five complete pages do more than thirty thin ones."
+      },
+      {
+        "q": "Should we publish our machine hour rate?",
+        "a": "You do not have to. Explain what changes the price: material, setup time, tolerance, batch size and finishing. This answers the buyer and does not tie you to a number."
       }
     ],
     "links": [
@@ -1200,7 +1313,10 @@
       "/services/google-ads/",
       "/pricing/service/industrial-seo/",
       "/services/b2b-lead-generation/for/jigs-and-fixtures/",
-      "/services/industrial-seo/for/sheet-metal-fabrication/"
+      "/services/industrial-seo/for/sheet-metal-fabrication/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/resources/rfq-checklist-industrial-products/",
+      "/digital-marketing/bangalore/aerospace-precision/"
     ]
   },
   "/tools/cost-per-enquiry-calculator/": {
@@ -2137,7 +2253,7 @@
       {
         "heading": "Reviews from completed installations",
         "body": [
-          "After every installation, show the customer the review QR code or send them the link on WhatsApp, and ask them to mention the product, the fitting quality, cleanliness on site and how the windows perform. Reviews that say \"no more dust and noise from the main road\" or \"no leakage this monsoon\" are exactly what the next homeowner wants to read. Reply to every review."
+          "After every installation, show the customer the review QR code or send them the link on WhatsApp. Let them write in their own words. New customers look for comments on fitting, cleanliness on site and how the windows perform, so take care over those. Reviews that say \"no more dust and noise from the main road\" or \"no leakage this monsoon\" are exactly what the next homeowner wants to read. Reply to every review."
         ]
       },
       {
@@ -2229,7 +2345,7 @@
       {
         "heading": "Reviews from contractors and homeowners",
         "body": [
-          "Put the review QR code at your counter and on delivery challans, and ask customers to mention delivery time, stock availability, honest weighing and billing, and service. For a cement dealer, reliability is the whole pitch, and reviews are where buyers check it. Reply to every review."
+          "Put the review QR code at your counter and on delivery challans, and ask every customer, not only the happy ones. People choosing a dealer read reviews for delivery time, stock, honest weighing and correct billing, so these are the things to get right. For a cement dealer, reliability is the whole pitch, and reviews are where buyers check it. Reply to every review."
         ]
       },
       {
@@ -2331,7 +2447,7 @@
       {
         "heading": "Reviews that prove honest weight and on-time delivery",
         "body": [
-          "Steel buyers worry about short weight, wrong grades and late delivery. Place the review QR code at the counter and on delivery challans, and ask customers to mention weighing, billing, delivery and service. Reply to every review, especially critical ones; how you handle a complaint publicly tells a builder a lot about you."
+          "Steel buyers worry about short weight, wrong grades and late delivery. Place the review QR code at the counter and on delivery challans. Leave the wording to the customer. When weighing, billing and delivery are done well, people write about it on their own. Reply to every review, especially critical ones; how you handle a complaint publicly tells a builder a lot about you."
         ]
       },
       {
@@ -2376,7 +2492,7 @@
     "faqs": [
       {
         "q": "How can a steel dealer in Ranchi get more customers?",
-        "a": "Appear in Google's map results with a complete Business Profile, collect reviews about weighing and delivery, list your business on IndiaMART and JustDial, build a website that explains grades and rates, and keep regular customers updated on WhatsApp."
+        "a": "Appear in Google's map results with a complete Business Profile, collect honest reviews, list your business on IndiaMART and JustDial, build a website that explains grades and rates, and keep regular customers updated on WhatsApp."
       },
       {
         "q": "Should we publish TMT bar rates online?",
@@ -2424,7 +2540,7 @@
       {
         "heading": "Reviews from schools, shops and students",
         "body": [
-          "Put the review QR code at your counter and on invoices, and ask customers to mention stock availability, correct editions, pricing and delivery. A school administrator choosing a supplier for the next session wants to see that others received the right books on time. Reply to every review."
+          "Put the review QR code at your counter and on invoices. Schools and shops check reviews for stock, correct editions and delivery before they call, so one honest line from a regular buyer helps. A school administrator choosing a supplier for the next session wants to see that others received the right books on time. Reply to every review."
         ]
       },
       {
@@ -2523,7 +2639,7 @@
       {
         "heading": "Reviews after delivery",
         "body": [
-          "Send the review link on WhatsApp after delivery, or hand over a card with the QR code, and ask customers to mention quality, finishing, delivery and installation. Photos in reviews are especially persuasive for furniture. Reply to every review."
+          "Send the review link on WhatsApp after delivery, or hand over a card with the QR code. Wait until the piece is fitted, because buyers judge finishing and installation as much as design. Photos in reviews are especially persuasive for furniture. Reply to every review."
         ]
       },
       {
@@ -2872,7 +2988,7 @@
     "faqs": [
       {
         "q": "How can a solar company in Ranchi get more leads?",
-        "a": "Build trust with a complete Google Business Profile, reviews that mention bill savings, a website that explains subsidies, costs and net metering clearly, and ads that lead to booked site surveys."
+        "a": "Build trust with a complete Google Business Profile, honest customer reviews, a website that explains subsidies, costs and net metering clearly, and ads that lead to booked site surveys."
       },
       {
         "q": "Should solar installers explain the subsidy on their website?",
@@ -3120,7 +3236,7 @@
       {
         "heading": "Reviews, handled with care for privacy",
         "body": [
-          "Display the review QR code at discharge and in waiting areas, and ask patients and families to share their experience of care, cleanliness, staff and billing transparency. When replying, never confirm that someone was a patient or mention any medical details; thank them generally and invite them to contact the hospital directly about any concerns. Do not offer anything in exchange for reviews."
+          "Display the review QR code at discharge and in waiting areas, and invite patients and families to share their experience in their own words. Do not suggest what to write, and never ask anyone to include medical details. When replying, never confirm that someone was a patient or mention any medical details; thank them generally and invite them to contact the hospital directly about any concerns. Do not offer anything in exchange for reviews."
         ]
       },
       {
@@ -3218,7 +3334,7 @@
       {
         "heading": "Reviews from parents",
         "body": [
-          "Parents trust other parents. Share the review link through parent WhatsApp groups and at parent-teacher meetings, and ask parents to write honestly about teaching, safety, communication and their child's progress. Reply to every review respectfully, especially critical ones. Never offer fee concessions or gifts in exchange for reviews."
+          "Parents trust other parents. Share the review link through parent WhatsApp groups and at parent-teacher meetings, and ask parents for their honest view. New families read these reviews to learn about teaching, safety and communication. Reply to every review respectfully, especially critical ones. Never offer fee concessions or gifts in exchange for reviews."
         ]
       },
       {
@@ -3427,7 +3543,7 @@
       {
         "heading": "Reviews from chemists, doctors and hospitals",
         "body": [
-          "Ask satisfied chemists, nursing homes and hospital purchase teams to review your service, mentioning order accuracy, delivery speed, stock availability and support. For equipment suppliers, reviews about installation and service response are especially valuable. Reply to every review."
+          "Ask all the chemists, nursing homes and hospital purchase teams you supply for a review, not only those you know are pleased. What they notice most is order accuracy, delivery speed and stock, so those decide what they write. For equipment suppliers, reviews about installation and service response are especially valuable. Reply to every review."
         ]
       },
       {
@@ -3551,7 +3667,7 @@
       {
         "heading": "Service and response time as marketing",
         "body": [
-          "In mining, downtime is expensive, and suppliers who respond fast to breakdowns win loyalty. Publish your service commitments, maintain stock near the coalfields, and collect testimonials or reviews from mine managers about your response times. That reputation spreads quickly in a close-knit industry."
+          "In mining, downtime is expensive, and suppliers who respond fast to breakdowns win loyalty. Publish your service commitments, maintain stock near the coalfields, and ask every mine you serve for an honest review. That reputation spreads quickly in a close-knit industry."
         ]
       },
       {
@@ -3847,7 +3963,7 @@
       {
         "heading": "Reviews: the tie-breaker in a crowded market",
         "body": [
-          "When a buyer in Mumbai sees five similar businesses in the map results, reviews usually decide who gets the call. Put Google's review QR code where customers will see it, send the link on WhatsApp after delivery or completion, and ask for specific feedback about the product, the service and what could have been better. Reply to every review. Never buy reviews or reward customers for them; Google's policies forbid both, and Mumbai buyers are quick to spot fake praise."
+          "When a buyer in Mumbai sees five similar businesses in the map results, reviews usually decide who gets the call. Put Google's review QR code where customers will see it, and send the link on WhatsApp after delivery or completion. Ask every customer, whether the experience was good or bad, and let them choose the words. Google does not allow a business to ask for particular content in a review. Reply to every review. Never buy reviews or reward customers for them; Google's policies forbid both, and Mumbai buyers are quick to spot fake praise."
         ]
       },
       {
@@ -3948,7 +4064,7 @@
         "heading": "For showrooms: own your suburb on Google",
         "body": [
           "A family in Mulund searching for \"jewellers near me\" will not travel to the other end of the city. Your Google Business Profile should name your suburb and landmark, list your collections as products (bridal, lightweight gold, diamond, polki and kundan, silver), show real photos of the showroom and pieces, and keep festival hours accurate. If you have several branches, give each its own profile, and list each branch on JustDial with the same details. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Reviews matter enormously in a city with this many jewellers. Put the review QR code at the billing desk and on the bill, and ask customers to mention design, purity and hallmarking, transparency on making charges and the service they received. Reply to each one."
+          "Reviews matter enormously in a city with this many jewellers. Put the review QR code at the billing desk and on the bill. Before they visit, new families read reviews to see how a shop explains purity, hallmarking and making charges, so explain all three to every customer. Reply to each one."
         ]
       },
       {
@@ -4261,7 +4377,7 @@
         "heading": "Google Business Profile, directories and reviews",
         "body": [
           "Keep an accurate Google Business Profile for your corporate office and each plant, with the correct category, address, phone number, photos and a description of what you make and for whom. Distributors, transporters and visiting auditors use these profiles to find you. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "List on IndiaMART, TradeIndia and pharma-specific directories with consistent details. Use the free listings first and measure the enquiries they produce before paying for a package; pharma enquiries on marketplaces are often from traders comparing prices rather than long-term clients. Ask satisfied distributors and contract clients to leave a Google review describing what worked and what could be better; a handful of specific reviews from real business clients helps more than you might expect."
+          "List on IndiaMART, TradeIndia and pharma-specific directories with consistent details. Use the free listings first and measure the enquiries they produce before paying for a package; pharma enquiries on marketplaces are often from traders comparing prices rather than long-term clients. Ask every distributor and contract client for a Google review, not only the ones you know are pleased; a handful of honest reviews from real business clients helps more than you might expect."
         ]
       },
       {
@@ -4350,7 +4466,7 @@
         "heading": "Google Business Profile for your shop or godown",
         "body": [
           "Out-of-town buyers who visit Mumbai to source use Google Maps to find shops in the markets they visit. Create a Google Business Profile with your exact market, building, shop number and a landmark, your categories, hours that reflect market holidays, and real photos of your shop and stock. Mention what you specialise in, such as bridal sarees, cotton suits, shirting or denim, and that you supply wholesale across India. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask visiting buyers to scan the Google review QR code at the counter and say what they liked about your range, pricing and service, and what you could do better. Reviews from buyers in other cities show newcomers that you are reliable for outstation orders."
+          "Ask visiting buyers to scan the Google review QR code at the counter and give their honest opinion. A buyer in another city reads these reviews to judge your range, pricing and service before travelling to you. Reviews from buyers in other cities show newcomers that you are reliable for outstation orders."
         ]
       },
       {
@@ -4447,7 +4563,7 @@
         "heading": "Google Business Profile for the factory",
         "body": [
           "Your factory's Google Business Profile helps buyers, transporters and visiting auditors find you, and it shows up for searches such as \"fabrication near Taloja MIDC\". Use your exact MIDC address and plot number, the most specific category, a description naming your products and the industrial area, and real photographs of the shop floor and finished work. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask clients you have delivered to for a Google review that mentions the product, quality and delivery, and what you could improve. Put the review QR code on your delivery challan or invoice. Even a modest number of genuine reviews from industrial clients sets you apart from competitors with none."
+          "Ask every client you have delivered to for an honest Google review, soon after the job is accepted. Put the review QR code on your delivery challan or invoice. Even a modest number of genuine reviews from industrial clients sets you apart from competitors with none."
         ]
       },
       {
@@ -4536,7 +4652,7 @@
         "heading": "Google Business Profile for your studio or showroom",
         "body": [
           "Create a Google Business Profile for your studio or experience centre with your exact address, the right category (interior designer, furniture store or kitchen showroom), a description that names your speciality and the areas you serve, such as the western suburbs, South Mumbai, Thane or Navi Mumbai, and plenty of project photographs. If you do not receive clients at an office, set it up as a service-area business. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "After handover, ask clients for a review using the Google review QR code or link, and ask them to mention what they liked about the design, the execution and the communication, and anything that could have been better. Reviews that mention specific localities and buildings help you appear for searches there."
+          "After handover, ask clients for a review using the Google review QR code or link. Ask an open question, such as how the project went, and leave the rest to them. Put the locality and the type of home on your own project pages, where you control the words."
         ]
       },
       {
@@ -4643,7 +4759,7 @@
         "heading": "Google Business Profile and directories",
         "body": [
           "Even an export business benefits from a Google Business Profile for its office, because overseas buyers and their agents look you up to confirm that you exist at the address you give. Use your exact address, a description that names your products and markets, real photographs of your office, warehouse and goods, and keep the details identical on your website and documents. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "List on IndiaMART, TradeIndia, international B2B marketplaces and your export promotion council's member directory. Begin with free listings. Do not buy expensive premium memberships until you have measured the enquiries they bring and how many become orders; marketplace buyer requests are often sent to many sellers at once, and some are not genuine. Ask buyers you have shipped to for a Google review describing what went well and what could improve; reviews from overseas buyers are strong proof for new ones."
+          "List on IndiaMART, TradeIndia, international B2B marketplaces and your export promotion council's member directory. Begin with free listings. Do not buy expensive premium memberships until you have measured the enquiries they bring and how many become orders; marketplace buyer requests are often sent to many sellers at once, and some are not genuine. Ask every buyer you have shipped to for an honest Google review; reviews from overseas buyers are strong proof for new ones."
         ]
       },
       {
@@ -4824,7 +4940,7 @@
         "heading": "Google Business Profile for showroom and service areas",
         "body": [
           "Homeowners search \"UPVC windows near me\", \"soundproof windows Andheri\" or \"window replacement Thane\". Create a Google Business Profile for each showroom or display centre with your exact address, the right categories (window supplier, window installation service), a description naming the products and the suburbs you serve, and photographs of completed installations. If you install across the MMR, set the service areas accurately. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "After installation, ask customers to scan the Google review QR code or use the link you send on WhatsApp, and to say what they noticed afterwards, such as the reduction in noise, no more leaks in the monsoon, and how the installation went, as well as anything you could improve. These reviews speak directly to the worries of the next buyer."
+          "After installation, ask customers to scan the Google review QR code or use the link you send on WhatsApp. After the first monsoon, remind those who have not written yet. By then they know how well the windows keep out noise and rain. These reviews speak directly to the worries of the next buyer."
         ]
       },
       {
@@ -4925,7 +5041,7 @@
         "heading": "Google Business Profile for each facility",
         "body": [
           "Create a Google Business Profile for each warehouse and office, with the exact location pin, the correct category (warehouse, logistics service, freight forwarding service, trucking company), a description naming the area such as Bhiwandi's Mankoli, Vadape or Kalher belts, or Taloja MIDC, and your services, plus photographs of the facility. Clients' teams, transporters and drivers also use these profiles to find you, so accuracy matters. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask clients to leave Google reviews that describe reliability, accuracy of inventory, communication and anything that could be better. Place the review QR code at your client meeting room and gate office as well. In logistics, reviews about reliability are among the strongest trust signals a new client sees."
+          "Ask every client for an honest Google review. Companies choosing a warehouse look for comments on reliability, stock accuracy and communication. Place the review QR code at your client meeting room and gate office as well. In logistics, reviews about reliability are among the strongest trust signals a new client sees."
         ]
       },
       {
@@ -5024,7 +5140,7 @@
       {
         "heading": "Reviews that answer the next buyer's doubts",
         "body": [
-          "NCR buyers are cautious; they compare, negotiate and ask around. Reviews that describe a real experience reduce that caution. Keep Google's review QR code at the billing counter, reception or dispatch desk, send the link on WhatsApp after a sale, and ask customers to say what they liked and what you could do better. Reply to every review, especially critical ones, calmly and specifically. Never buy reviews."
+          "NCR buyers are cautious; they compare, negotiate and ask around. Reviews that describe a real experience reduce that caution. Keep Google's review QR code at the billing counter, reception or dispatch desk, send the link on WhatsApp after a sale, and ask customers to say what they liked and what you could do better. Do not suggest wording or offer a discount for a review, because Google's rules forbid both. Reply to every review, especially critical ones, calmly and specifically. Never buy reviews."
         ]
       },
       {
@@ -5127,9 +5243,9 @@
         ]
       },
       {
-        "heading": "Reviews that mention trust",
+        "heading": "Reviews that build trust",
         "body": [
-          "Delhi families are careful with gold. Ask every customer to scan the Google review QR code at the billing counter or on the bill, and to write about purity and hallmarking, how clearly you explained making charges, the design choice, and the service, along with anything you could do better. Reply to each review personally. Reviews that mention honesty and transparency are among the strongest reasons a new family chooses your showroom over the next one."
+          "Delhi families are careful with gold. Ask every customer to scan the Google review QR code at the billing counter or on the bill, and to write whatever they feel is fair. When your staff explain purity, hallmarking and making charges clearly, many customers write about it without being asked. Reply to each review personally. Reviews that mention honesty and transparency are among the strongest reasons a new family chooses your showroom over the next one."
         ]
       },
       {
@@ -5173,7 +5289,7 @@
     "faqs": [
       {
         "q": "How can a jeweller in Karol Bagh get more customers?",
-        "a": "Make the shop easy to find with a complete Google Business Profile, collect reviews that mention purity and transparency, publish collections and gold rates on your website, use Instagram for bridal collections, and follow up wedding enquiries with appointments."
+        "a": "Make the shop easy to find with a complete Google Business Profile, collect honest reviews, publish collections and gold rates on your website, use Instagram for bridal collections, and follow up wedding enquiries with appointments."
       },
       {
         "q": "When should Delhi jewellers start wedding season marketing?",
@@ -5189,7 +5305,7 @@
       },
       {
         "q": "How do we stand out in a market full of jewellers?",
-        "a": "With transparency on hallmarking, making charges and buyback, reviews that mention trust, a clear speciality, and quick follow-up on enquiries."
+        "a": "With transparency on hallmarking, making charges and buyback, honest reviews, a clear speciality, and quick follow-up on enquiries."
       },
       {
         "q": "Can silver jewellers in Dariba Kalan benefit from digital marketing?",
@@ -5225,7 +5341,7 @@
         "heading": "Google Business Profile for your shop or godown",
         "body": [
           "Booksellers and school representatives who visit Nai Sarak and Daryaganj need to find you in narrow, crowded lanes. Your Google Business Profile should show the exact shop or office location with a landmark, your categories such as book wholesaler, book publisher or educational supplier, real photographs of your shop and stock, and a description listing the publishers you stock, the subjects or boards you cover and the institutions you supply. Include the market's weekly closing day in your hours. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask school and bookshop clients to leave a Google review through the QR code at your counter or a WhatsApp link, describing what they liked about your range, pricing and delivery, and what could be better."
+          "Ask school and bookshop clients to leave an honest Google review through the QR code at your counter or a WhatsApp link. A good time is just after the session rush, when they remember whether every title arrived."
         ]
       },
       {
@@ -5416,7 +5532,7 @@
         "heading": "Google Business Profile for showrooms and fabrication units",
         "body": [
           "People search \"UPVC windows near me\", \"soundproof windows Gurgaon\" or \"UPVC window manufacturer Noida\". Give every showroom its own Google Business Profile, and add one for the fabrication unit if buyers come there, with the exact address and landmark, categories such as window supplier and window installation service, the areas you serve across the NCR, and photographs of finished installations in homes and towers. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "After each installation, send customers the Google review link on WhatsApp or give them a card with the review QR code, and ask what difference they noticed, such as less dust, a quieter home or lower AC use, and what you could have done better. Reviews like these answer the next buyer's questions directly."
+          "After each installation, send customers the Google review link on WhatsApp or give them a card with the review QR code, and ask how the new windows are working for them. Do not suggest answers. Reviews like these answer the next buyer's questions directly."
         ]
       },
       {
@@ -5518,7 +5634,7 @@
         "heading": "Google Business Profile for your plant",
         "body": [
           "Sourcing teams, auditors and logistics partners visit your plant, and they use Google Maps to find it. Your profile should show the exact plot and sector in IMT Manesar, Faridabad or Noida, the correct category, a description of your processes and products, and real photographs of the shop floor, machines and inspection areas. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask customers and partners you work with closely for a Google review that mentions quality, delivery and responsiveness, and what could improve. Put the review QR code in your visitor reception area. A profile with a few genuine reviews looks more established than one with none."
+          "Ask the customers and partners you supply for an honest Google review; even a few lines from a real buyer reassure a new one. Put the review QR code in your visitor reception area. A profile with a few genuine reviews looks more established than one with none."
         ]
       },
       {
@@ -5625,7 +5741,7 @@
         "heading": "Google Business Profile and directories",
         "body": [
           "Overseas buyers and their agents often verify a factory on Google Maps before visiting. Keep a Google Business Profile for each factory and your office, with the exact address in Okhla, Noida or Udyog Vihar, the clothing manufacturer category, a description of your products and export markets, and real photographs. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "List on IndiaMART, TradeIndia, international B2B directories and your export promotion council's member directory, using the free listings first and paying only when you have measured the value of the enquiries. Ask buying house partners and brand clients you know well for a Google review about quality, communication and delivery, and how you could improve."
+          "List on IndiaMART, TradeIndia, international B2B directories and your export promotion council's member directory, using the free listings first and paying only when you have measured the value of the enquiries. Ask buying houses and brand clients for an honest Google review once an order has shipped, and check first that their company allows it."
         ]
       },
       {
@@ -5718,7 +5834,7 @@
         "heading": "Google Business Profile for a crowded market",
         "body": [
           "In the lanes of Bhagirath Palace, buyers looking for your shop need help finding it. Your Google Business Profile should show the exact shop location, the building or katra, and a landmark, the brands you deal in, your categories such as electrical supply store or cable supplier, real photographs of your shop and stock, and hours that reflect the market's weekly closing day. If you have a godown elsewhere for bulk orders, mention it. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask regular contractors and retailers to leave a Google review through the QR code at your counter or a WhatsApp link, describing your stock, pricing and delivery and anything you could improve. Reviews from contractors are persuasive to other contractors."
+          "Ask contractors and retailers to leave a Google review through the QR code at your counter or a WhatsApp link, in their own words and in the language they prefer. Reviews from contractors are persuasive to other contractors."
         ]
       },
       {
@@ -5808,7 +5924,7 @@
         "heading": "Getting found in Kirti Nagar and beyond",
         "body": [
           "Families planning to visit Kirti Nagar often decide which showrooms to visit before they arrive, based on Google Maps, reviews and Instagram. Your Google Business Profile should show the exact showroom location with the block and a landmark, your speciality, such as solid sheesham furniture, sofas, beds and wardrobes, office furniture or hotel furniture, real photographs of your showroom and pieces, product listings and accurate hours, including the market's weekly closing day. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask every customer to scan the Google review QR code at the billing desk or after delivery, and to mention the quality, the finish, delivery and installation, and anything that could be better. Reviews that talk about delivery and after-sales service are especially persuasive, because these are the worries buyers have."
+          "Ask every customer to scan the Google review QR code at the billing desk or after delivery. Let them write freely, and reply to the critical ones first. Reviews that talk about delivery and after-sales service are especially persuasive, because these are the worries buyers have."
         ]
       },
       {
@@ -6018,7 +6134,7 @@
         "heading": "Google Business Profile for showrooms and studios",
         "body": [
           "Many families visit showrooms to see and touch finishes before deciding. Create a Google Business Profile for each showroom or experience centre with the exact address and landmark, categories such as kitchen showroom, kitchen remodeler or interior designer, a description naming your speciality and the areas you serve across Delhi, Gurugram, Noida and Faridabad, and photographs of completed kitchens and wardrobes. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "After handover, ask customers to leave a review using the Google review QR code or a WhatsApp link, describing the design, quality, installation time and service, and anything you could improve. Mentions of specific localities and housing societies help you appear in local searches."
+          "After handover, ask customers to leave a review using the Google review QR code or a WhatsApp link, once they have cooked in the kitchen for a week or two. Mentions of specific localities and housing societies help you appear in local searches."
         ]
       },
       {
@@ -6120,7 +6236,7 @@
         "heading": "Google Business Profile for each centre",
         "body": [
           "Aspirants new to Delhi search for institutes on Google Maps, often while standing in Old Rajinder Nagar or Mukherjee Nagar. Create a Google Business Profile for each centre with the exact address, a landmark such as the nearest metro station, the education category that fits, a description naming the courses, optional subjects and languages of instruction, real photographs of classrooms, the library and study spaces, and accurate hours. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask students to leave honest reviews through the Google review QR code displayed in classrooms and the office, describing the teaching, material, mentorship and facilities, and what could improve. Respond respectfully to criticism. Parents now also ask about building safety, fire safety and approvals, so show the safety measures at your premises clearly."
+          "Ask students to leave honest reviews through the Google review QR code displayed in classrooms and the office. Ask the whole batch, not only the toppers. Respond respectfully to criticism. Parents now also ask about building safety, fire safety and approvals, so show the safety measures at your premises clearly."
         ]
       },
       {
@@ -6433,7 +6549,7 @@
         "heading": "Google Business Profile for your experience centre",
         "body": [
           "Families visit experience centres to feel finishes and check hardware. Give each centre a Google Business Profile with the exact location and a landmark, categories such as interior designer and kitchen showroom, and a description naming the neighbourhoods you cover, such as HSR Layout, Bellandur and Sarjapur Road, or Hebbal and Yelahanka. Upload completed project photos regularly, with apartment names where clients agree. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "At handover, give clients a thank-you card with the review QR code, and ask them to mention design, quality, timeline and communication, as well as anything that disappointed them. Reply to every review."
+          "At handover, give clients a thank-you card with the review QR code, and ask for their honest view, including anything that disappointed them. Reply to every review."
         ]
       },
       {
@@ -6534,7 +6650,7 @@
         "heading": "Google Business Profile for display centres",
         "body": [
           "Owners search \"UPVC windows near me\", \"UPVC windows Whitefield\" or \"sliding windows with mosquito mesh Bangalore\". Give your display centre a Google Business Profile with an exact location and landmark, the window supplier and installation categories, a description listing the areas you serve, such as Whitefield, Sarjapur, Hebbal, Yelahanka or JP Nagar, and many photographs of finished homes. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "When an installation is complete, hand the owner a card with the review QR code or send the link, and ask what changed for them, whether that is quieter rooms, less dust or no more leaks, and what could have gone better."
+          "When an installation is complete, hand the owner a card with the review QR code or send the link, and ask them to share what changed at home and what could have gone better."
         ]
       },
       {
@@ -6646,7 +6762,7 @@
         "heading": "Google Business Profile for the plant",
         "body": [
           "Customers, transporters and auditors find you on Google Maps. Your profile should show the exact plot in Peenya Phase 1, 2 or 3, Bommasandra or Jigani, the most specific category, a description of your capabilities and industries, and photographs of the shop floor, machines and parts. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask customers you supply regularly for a short Google review about quality, delivery and communication, and how you could improve. Put the review QR code at your visitor area and on delivery documents. Most job shops in Peenya have few or no reviews, so even a handful sets you apart."
+          "Ask the customers you supply for a short, honest Google review, and make it easy by sending the link with your delivery email. Put the review QR code at your visitor area and on delivery documents. If other shops near you have few reviews, even a handful helps you stand out."
         ]
       },
       {
@@ -6753,7 +6869,7 @@
         "heading": "Google Business Profile and directories",
         "body": [
           "Keep a Google Business Profile for your facility with the exact location in Electronic City, Bommasandra or wherever you operate, the electronics manufacturer category, a description of your services and industries, and photographs of the lines and testing areas. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "List free on IndiaMART, TradeIndia, JustDial and electronics industry directories with consistent details, and evaluate paid plans only after measuring results. Ask customers, including startups you have helped reach production, for Google reviews describing quality, responsiveness and what could improve; keep the review QR code at your visitor desk."
+          "List free on IndiaMART, TradeIndia, JustDial and electronics industry directories with consistent details, and evaluate paid plans only after measuring results. Ask customers, including startups you have helped reach production, for honest Google reviews, and keep the review QR code at your visitor desk."
         ]
       },
       {
@@ -6852,7 +6968,7 @@
         "heading": "Google Business Profile and directories",
         "body": [
           "Auditors and procurement teams visiting your plant use Google Maps. Keep your profile accurate, with the exact location in the aerospace park, Peenya, Bommasandra or wherever you operate, the right category, a description of your capabilities, and photographs of the facility that do not reveal customer parts. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "List on IndiaMART, TradeIndia, JustDial and aerospace and defence supplier directories with consistent details, starting with the free tiers. Aerospace buyers rarely source critical parts from marketplaces, but these listings strengthen citations and occasionally bring general engineering enquiries. Ask partners and customers who are comfortable doing so to leave a brief Google review about quality and reliability, and what could improve."
+          "List on IndiaMART, TradeIndia, JustDial and aerospace and defence supplier directories with consistent details, starting with the free tiers. Aerospace buyers rarely source critical parts from marketplaces, but these listings strengthen citations and occasionally bring general engineering enquiries. Ask partners and customers who are comfortable doing so to leave a brief, honest Google review. Many cannot name the programme, so never press them for details."
         ]
       },
       {
@@ -7064,7 +7180,7 @@
         "heading": "Google Business Profile and listings",
         "body": [
           "Brand representatives and auditors verify factories on Google Maps. Keep a profile for each unit and your head office, with the exact address, the clothing manufacturer category, a description of products and capacity, and recent photographs. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Create free listings on IndiaMART, TradeIndia, JustDial and apparel export directories, with consistent details, and only consider paid plans once you have measured the enquiries they produce. Ask long-standing brand partners and agents for a short Google review describing quality, reliability and communication, and where you could improve."
+          "Create free listings on IndiaMART, TradeIndia, JustDial and apparel export directories, with consistent details, and only consider paid plans once you have measured the enquiries they produce. Ask brand partners and agents for a short Google review in their own words, and thank them whether it is flattering or not."
         ]
       },
       {
@@ -7151,7 +7267,7 @@
         "heading": "Google Business Profile for each showroom",
         "body": [
           "Families search \"jewellers near me\", \"gold jewellery shop Jayanagar\" or \"temple jewellery Bangalore\". Each showroom should have its own Google Business Profile with the exact address and a landmark, your categories, a description naming your specialities such as bridal gold, temple and antique jewellery, diamonds or silver articles, product listings, real photographs, and hours that cover festival days. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask customers to scan the review QR code at the billing desk and mention design, purity and hallmarking, clarity on making charges, and service, along with anything that could be better. Reply to each review in a personal tone, in Kannada or English as the customer wrote."
+          "Ask customers to scan the review QR code at the billing desk and write what they honestly think of the shop and the service. Reply to each review in a personal tone, in Kannada or English as the customer wrote."
         ]
       },
       {
@@ -7366,7 +7482,7 @@
         "heading": "Google Business Profile and local visibility",
         "body": [
           "Homeowners and small businesses search \"solar panel installation Bangalore\", \"rooftop solar Whitefield\" or \"solar company near me\". Keep a Google Business Profile with your office address and a landmark, the solar energy company category, a description naming the customer types and areas you serve, and photographs of completed installations on Bangalore rooftops. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "After commissioning, send customers the review link or give them the QR code, and ask them to describe the installation, generation compared with what you promised, and support, as well as anything that could be better. Reviews that mention actual savings are among the most persuasive in this category."
+          "After commissioning, send customers the review link or give them the QR code, and ask for their honest view. A good moment is after a full summer, when they can compare what the system produces with what you promised. Reviews that mention actual savings are among the most persuasive in this category."
         ]
       },
       {
@@ -7476,7 +7592,7 @@
       {
         "heading": "Reviews build trust with cautious buyers",
         "body": [
-          "Kolkata buyers like to be sure before they commit, and they talk to each other. Keep Google's review QR code where customers pay or collect their goods, and share the link on WhatsApp after a sale or service. Ask them what they liked and what disappointed them, and reply to each review, in Bengali or English as they wrote. Honest replies to criticism often persuade new buyers more than praise does."
+          "Kolkata buyers like to be sure before they commit, and they talk to each other. Keep Google's review QR code where customers pay or collect their goods, and share the link on WhatsApp after a sale or service. Ask them what they liked and what disappointed them. Leave the wording to them, and never offer a gift or discount for a review. Reply to each one, in Bengali or English as they wrote. Honest replies to criticism often persuade new buyers more than praise does."
         ]
       },
       {
@@ -7903,7 +8019,7 @@
         "heading": "Google Business Profile and listings",
         "body": [
           "Buyers visiting Kolkata for tastings, as well as transporters and partners, look up your office and warehouse on Google Maps. Keep a profile for each with the exact address, a description of the teas you supply and to whom, and photographs of your tasting room, gardens and packing. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Create free listings on IndiaMART, TradeIndia, JustDial and export directories, keeping details identical. Do not commit to paid plans until you know how many listing enquiries become regular buyers. Ask long-standing customers, from hotels to packers, to leave a Google review about quality and consistency and what you could do better."
+          "Create free listings on IndiaMART, TradeIndia, JustDial and export directories, keeping details identical. Do not commit to paid plans until you know how many listing enquiries become regular buyers. Ask your customers, from hotels to packers, to leave an honest Google review; a buyer abroad may read every one of them."
         ]
       },
       {
@@ -8006,7 +8122,7 @@
         "heading": "Google Business Profile and directories",
         "body": [
           "Importers' agents and domestic buyers visiting Kolkata use Google Maps to find factories. Keep a profile for your mill or factory and office, with the exact location along the Hooghly or in the city, the right category, a description of products and markets, and photographs of production and finished goods. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "List on IndiaMART, TradeIndia, JustDial and export directories with free listings first, keeping details consistent. Jute buyers use these platforms heavily, but many enquiries are small or price checks, so measure orders before paying for premium plans. Ask regular buyers to review you on Google, mentioning quality, printing and delivery, and what could improve."
+          "List on IndiaMART, TradeIndia, JustDial and export directories with free listings first, keeping details consistent. Jute buyers use these platforms heavily, but many enquiries are small or price checks, so measure orders before paying for premium plans. Ask your buyers to review you on Google after each order, in whatever words they like."
         ]
       },
       {
@@ -8107,7 +8223,7 @@
         "heading": "Google Business Profile and listings",
         "body": [
           "Visiting buyers, inspectors and transporters need to find your works, often down narrow roads in Howrah's industrial areas. Keep a Google Business Profile with the exact location and a landmark, the foundry or manufacturer category, a description of your materials, products and industries, and photographs of the shop floor and finished work. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Create free listings on IndiaMART, TradeIndia and JustDial with consistent details and detailed categories, and only consider paid packages after measuring results. Ask long-term customers for a Google review about quality, delivery and communication, and what could improve; put the review QR code on your dispatch documents."
+          "Create free listings on IndiaMART, TradeIndia and JustDial with consistent details and detailed categories, and only consider paid packages after measuring results. Ask customers for an honest Google review, and put the review QR code on your dispatch documents so that nobody has to be chased."
         ]
       },
       {
@@ -8209,7 +8325,7 @@
         "heading": "Google Business Profile for office and yard",
         "body": [
           "Buyers and transporters need to find your office and stockyard. Keep a profile for each with the exact location and a landmark, the steel distributor or supplier category, a description of products, brands and service areas, and photographs of stock and loading. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask regular buyers for Google reviews about material quality, correct weights, delivery and service, and what you could do better. Keep the review QR code at your office counter and on delivery challans. Reviews about honest weights and on-time delivery are persuasive in steel trading."
+          "Ask your buyers for honest Google reviews. Correct weight is a common worry for a new buyer, so weigh in front of the customer and let the reviews follow. Keep the review QR code at your office counter and on delivery challans. Reviews about honest weights and on-time delivery are persuasive in steel trading."
         ]
       },
       {
@@ -8304,7 +8420,7 @@
         "heading": "Google Business Profile for crowded lanes",
         "body": [
           "A buyer standing in Burrabazar's traffic needs exact directions. Your Google Business Profile should give the building name, floor, shop or godown number, the lane and a landmark, categories such as wholesaler or distributor, a description of your product range and the regions you supply, real photographs of your shop and stock, and hours including market holidays. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "Ask retailers who visit to scan the Google review QR code on your counter and describe your range, rates, packing and dispatch, as well as anything you could improve. Reviews from retailers in other towns show newcomers that you deliver reliably outside Kolkata."
+          "Ask retailers who visit to scan the Google review QR code on your counter and say what they honestly think. Reviews from retailers in other towns show newcomers that you deliver reliably outside Kolkata."
         ]
       },
       {
@@ -8523,7 +8639,7 @@
         "heading": "Google Business Profile for showrooms and studios",
         "body": [
           "Families shortlist showrooms on Google Maps before visiting. Give each showroom or studio a profile with the exact address and a landmark, categories such as furniture store or interior designer, a description of what you do best and which neighbourhoods you cover, such as New Town, Salt Lake, South Kolkata or Howrah, product listings and many photographs of real homes you have furnished. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "After delivery or handover, give customers the review QR code or link and ask them to describe the quality, finish, delivery and installation, and anything that disappointed them. Reviews that mention durability through the monsoon are particularly persuasive."
+          "After delivery or handover, give customers the review QR code or link, and invite praise and complaints alike. Reviews that mention durability through the monsoon are particularly persuasive."
         ]
       },
       {
@@ -8641,7 +8757,7 @@
         "heading": "Google Business Profile and listings",
         "body": [
           "Buyers and agents visiting Kolkata, and corporate clients picking up samples, find you on Google Maps. Keep a profile for your factory and showroom with the exact address in Bantala or the city, the leather goods manufacturer category, a description of products and markets, and photographs of production and finished goods. If you would rather not do this yourself, we can set up and optimise the profile for you.",
-          "On IndiaMART, TradeIndia, JustDial and export directories, begin with free pages that match your Google details exactly, and judge any paid plan by the orders it brings. Ask corporate and brand customers for a Google review about quality, finishing and delivery, and what could improve."
+          "On IndiaMART, TradeIndia, JustDial and export directories, begin with free pages that match your Google details exactly, and judge any paid plan by the orders it brings. Ask corporate and brand customers for an honest Google review once the goods have reached them."
         ]
       },
       {
@@ -9202,6 +9318,44 @@
         ]
       },
       {
+        "heading": "Buyers who already own a mould",
+        "body": [
+          "Good enquiries can come from companies that are unhappy with their present moulder and want to move an existing mould. They do not need a new tool. They need to know, quickly, whether their mould will run on your machines.",
+          "Give this service its own page, and list these details for each machine.",
+          {
+            "table": {
+              "head": [
+                "What the buyer must check",
+                "What you should publish"
+              ],
+              "rows": [
+                [
+                  "Will the mould fit between the tie bars?",
+                  "Tie bar spacing, both ways"
+                ],
+                [
+                  "Is the mould too thin or too thick?",
+                  "Minimum and maximum mould height"
+                ],
+                [
+                  "Will it open far enough for the part to fall out?",
+                  "Opening stroke"
+                ],
+                [
+                  "Can the machine fill the part?",
+                  "Shot weight, and for which material"
+                ],
+                [
+                  "Can it hold the mould shut?",
+                  "Clamping force in tonnes"
+                ]
+              ]
+            }
+          },
+          "Then explain what happens next: how you inspect the mould when it arrives, who pays for repairs, how the first trial is done, and which papers you need from the old supplier, such as the setting sheet and the mould drawings. Say that a mould which fits can still need a few trials. Honest pages get the serious buyers."
+        ]
+      },
+      {
         "heading": "Industry pages for the sectors you supply",
         "body": [
           "An appliance buyer and a medical device buyer want different reassurances. Pages for each industry you serve, such as automotive interiors and under-bonnet parts, electrical switchgear and enclosures, home appliances, packaging, or healthcare, show the kinds of parts you mould for that sector, the quality systems and documentation you provide, and relevant certifications. These pages also rank for searches that combine the industry and the process."
@@ -9214,9 +9368,16 @@
         ]
       },
       {
+        "heading": "Be exact with claims like \"V-0\" and \"food grade\"",
+        "body": [
+          "Electrical buyers search for UL 94 V-0. This is a burning test for plastics, and the result belongs to a particular material at a particular thickness. A plastic that passes at 1.5 mm may fail when the wall is thinner. So do not write only \"V-0 material\". Write the grade, and the thickness shown on the material maker's certificate.",
+          "Treat \"food grade\" and \"medical grade\" the same way. Name the document you can hand over. If you have no document, leave the words out."
+        ]
+      },
+      {
         "heading": "Our method: start from your Search Console data",
         "body": [
-          "If your website already gets some impressions, Google Search Console shows the exact searches buyers typed before seeing you, including many long, specific ones that no keyword tool lists. We filter those searches by part, polymer, process and industry to find what buyers want and where you appear on page two or three. Those become the first pages we write or improve, because demand is already proven."
+          "If your website already gets some impressions, Google Search Console shows many of the searches buyers typed before seeing you, including long, specific ones. Google leaves out very rare searches for privacy, so the list is never complete. We filter those searches by part, polymer, process and industry to find what buyers want and where you appear on page two or three. Those become the first pages we write or improve, because demand is already proven."
         ]
       },
       {
@@ -9241,6 +9402,14 @@
         "heading": "Design support and material advice",
         "body": [
           "Many buyers, especially product startups and companies moving parts from metal to plastic, need help before they need a quote: choosing a polymer, adding draft angles, ribs and bosses, reducing wall thickness variation, or deciding where gates and parting lines should go. If your team offers design-for-moulding advice, show it with a page explaining the help you give and examples of parts you improved. Articles answering common questions, such as how to choose between ABS and polycarbonate for an enclosure, or how much a mould's cavity count affects part price, attract these buyers early and bring enquiries from people who already trust your expertise."
+        ]
+      },
+      {
+        "heading": "Explain the cavity question with one sum",
+        "body": [
+          "Buyers often ask why one quotation has a cheap mould and a costly part, and another is the other way round. A short example on your page answers it.",
+          "Suppose one cycle takes 30 seconds. A mould with one cavity makes 120 parts an hour. A mould with four cavities makes 480 in the same hour, if the cycle time stays the same. The machine cost for each part falls to a quarter, but the mould costs more to build. For small quantities one cavity is usually cheaper overall. For large ones it is not.",
+          "Ask for the yearly quantity next to this example. Buyers who understand the sum will fill it in."
         ]
       },
       {
@@ -9276,6 +9445,18 @@
       {
         "q": "How long does SEO take for a moulding company?",
         "a": "Rankings usually start moving within a few months of publishing strong pages, and enquiries build over the following months as more pages rank."
+      },
+      {
+        "q": "Should we have a page for mould transfer?",
+        "a": "Yes, if you accept moulds made elsewhere. List tie bar spacing, mould height range, opening stroke, shot weight and clamping force for each machine, and explain how you inspect and trial a mould that arrives from another supplier."
+      },
+      {
+        "q": "Who owns the mould, and should the website say so?",
+        "a": "Say it clearly. Many buyers fear that a moulder will hold their tool back in a dispute. State who owns a mould the customer has paid for, where it is stored, who pays for its maintenance, and how it is returned."
+      },
+      {
+        "q": "How do we avoid enquiries for very small quantities?",
+        "a": "Publish your smallest order and explain why: a mould has to be paid for and set up each time. If you can offer a cheaper route for small batches, say so. Otherwise a clear minimum saves time for both sides."
       }
     ],
     "links": [
@@ -9283,7 +9464,10 @@
       "/services/industrial-seo/for/die-casting/",
       "/services/industrial-seo/for/auto-components/",
       "/services/google-ads/",
-      "/case-studies/iotaflow/"
+      "/case-studies/iotaflow/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/services/b2b-lead-generation/",
+      "/services/website-design/"
     ]
   },
   "/services/industrial-seo/for/die-casting/": {
@@ -9310,9 +9494,50 @@
         ]
       },
       {
+        "heading": "Write every name of the alloy",
+        "body": [
+          "An alloy changes its name when it crosses a border. A buyer searches with the name on their own drawing. If your page only says ADC12, a German or American engineer may not know that you already cast what they need.",
+          {
+            "table": {
+              "head": [
+                "Common in India",
+                "United States",
+                "Europe"
+              ],
+              "rows": [
+                [
+                  "ADC12",
+                  "383 (A383)",
+                  "EN AC-46100"
+                ],
+                [
+                  "LM24",
+                  "A380",
+                  "EN AC-46500"
+                ],
+                [
+                  "Zamak 3 (zinc)",
+                  "Alloy 3, AG40A",
+                  "ZP0400"
+                ]
+              ]
+            }
+          },
+          "These are near matches. The limits for copper, iron and zinc are not the same in every standard, so add one line: \"We confirm the exact composition against your drawing before casting.\""
+        ]
+      },
+      {
         "heading": "Proving quality and soundness",
         "body": [
           "Porosity, cold shuts, shrinkage and dimensional variation are what buyers fear most in castings. Describe how you prevent and detect them: die design and simulation, process control, X-ray or other inspection, leak testing for pressure-tight parts, spectro analysis of melt chemistry, CMM inspection and the documentation you provide. Certifications and approvals from OEM customers, where you can mention them, add weight."
+        ]
+      },
+      {
+        "heading": "Do not write \"porosity free\"",
+        "body": [
+          "Casting engineers know that every die casting has some porosity. When a website promises zero, they doubt everything else on it. Tell them how you measure it.",
+          "If you X-ray castings to ASTM E505, say so. That standard is a set of reference pictures for aluminium and magnesium die castings. It shows each type of defect in four levels of severity. It does not decide what is acceptable. The buyer's drawing does. So a good sentence is: \"We X-ray to ASTM E505 and work to the level on your drawing.\"",
+          "For parts that must hold pressure, give the leak test: air or water, at what pressure, for how long, and whether you test every piece or a sample."
         ]
       },
       {
@@ -9344,6 +9569,13 @@
         "body": [
           "Buyers comparing die casting with machining from solid, sand casting or forging want to know when die casting makes sense: the annual volumes that justify a die, how die cost is amortised, typical lead times for first samples, and how part price changes with weight, complexity and finishing. You do not need to publish prices to answer these questions well. A page that explains the factors honestly, with examples of parts that moved to die casting and why, attracts engineers at the decision stage and filters out enquiries for volumes you cannot serve economically.",
           "The same page can explain what information you need for a quotation: drawings or 3D models, alloy, annual quantity, finishing and machining requirements, and quality documentation expected. Clear guidance here produces complete RFQs and faster quotations."
+        ]
+      },
+      {
+        "heading": "Show when a die pays for itself",
+        "body": [
+          "Give buyers this sum and let them use their own numbers. Divide the cost of the die by the saving on each part. The answer is how many parts it takes to pay for the die.",
+          "For example, if a die costs ₹6,00,000 and casting saves ₹120 a part compared with machining from solid, the die has paid for itself after 5,000 parts. These are round figures to show the method, not a price guide. A buyer who needs 800 pieces a year can see at once that casting is not for them, and one who needs 20,000 can take your page straight to a manager."
         ]
       },
       {
@@ -9379,6 +9611,18 @@
       {
         "q": "Do we need a page for EV components?",
         "a": "If you cast or want to cast housings, heat sinks or other EV parts, a dedicated page helps you appear for those searches and shows you understand the requirements."
+      },
+      {
+        "q": "Can we say our castings are porosity free?",
+        "a": "Better not. Engineers know that some porosity is normal in die casting. Say how you control it, how you check it, and that you work to the level given on the buyer's drawing."
+      },
+      {
+        "q": "A European buyer asked for our carbon emissions. Why?",
+        "a": "Since 1 January 2026, companies that import certain aluminium and steel goods into the European Union have to account for the carbon released in making them. Your buyer may need figures from you. Whether your part is included depends on its customs code, so ask the buyer which code they use."
+      },
+      {
+        "q": "How long does SEO take for a die casting company?",
+        "a": "Expect months, not weeks. Pages for an exact alloy, process or part usually move before the broad terms do. If you need enquiries sooner, run Google Ads for the same searches while the pages gain ground."
       }
     ],
     "links": [
@@ -9386,7 +9630,10 @@
       "/services/industrial-seo/for/injection-moulding/",
       "/services/industrial-seo/for/forging/",
       "/services/export-marketing/",
-      "/digital-marketing/kolkata/engineering-foundries/"
+      "/digital-marketing/kolkata/engineering-foundries/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/resources/rfq-checklist-industrial-products/",
+      "/case-studies/iotaflow/"
     ]
   },
   "/services/industrial-seo/for/forging/": {
@@ -9413,15 +9660,84 @@
         ]
       },
       {
+        "heading": "Standards are search terms",
+        "body": [
+          "Flange and valve buyers may skip the word \"forging\" and type the standard. If the standard is not written on your page, they may not find you. Explain each one you supply in a line of plain English, because the person searching may be in purchase, not engineering.",
+          {
+            "table": {
+              "head": [
+                "Standard",
+                "What it covers",
+                "Who asks for it"
+              ],
+              "rows": [
+                [
+                  "ASTM A105",
+                  "Carbon steel forgings for piping, at normal and higher temperatures",
+                  "Flange, fitting and valve buyers"
+                ],
+                [
+                  "ASTM A350, such as LF2",
+                  "Carbon and low alloy steel forgings for low temperatures",
+                  "Buyers for cold service"
+                ],
+                [
+                  "ASTM A182, such as F304 and F316",
+                  "Alloy and stainless steel flanges, fittings and valve parts for high temperatures",
+                  "Process plants and valve makers"
+                ]
+              ]
+            }
+          },
+          "List only what you have really supplied. Name the grade as well as the standard, since A182 alone covers many steels."
+        ]
+      },
+      {
         "heading": "Testing, traceability and certifications",
         "body": [
           "Forgings often go into safety-critical applications, so buyers check testing closely: chemical analysis, mechanical testing, impact testing, ultrasonic and magnetic particle inspection, grain flow and macro-etch checks, and full traceability from heat number to finished part. Describe your in-house laboratory and third-party inspection arrangements, the certificates you supply, and approvals from industry bodies or customers where relevant."
         ]
       },
       {
+        "heading": "Say which certificate you give: 3.1 or 3.2",
+        "body": [
+          "Export buyers ask this early, so answer it on the website. Both names come from the European standard EN 10204, and both carry real test results from the goods you deliver.",
+          {
+            "items": [
+              [
+                "Type 3.1",
+                "You test the material, and your own inspection person, who is independent of production, signs the certificate."
+              ],
+              [
+                "Type 3.2",
+                "The same, but the buyer's inspector or an outside inspector signs as well. It takes more time and money, because someone has to come and check."
+              ]
+            ]
+          },
+          "One sentence is enough: \"3.1 certificates with every batch. 3.2 on request, with the inspection agency you choose.\" Add how much longer 3.2 takes, if you know."
+        ]
+      },
+      {
         "heading": "Machining and supply in finished condition",
         "body": [
           "Many buyers prefer forgings delivered rough machined or fully machined. If you machine in-house, a page on your machining capacity, the tolerances you hold and how you inspect finished parts expands the searches you appear for and the value of each order."
+        ]
+      },
+      {
+        "heading": "What your enquiry form should ask",
+        "body": [
+          "A forging enquiry that says \"please quote for flange\" costs you three emails. Ask for these on the form and most of that goes away.",
+          {
+            "list": [
+              "Drawing, and whether the weight given is forged or finished",
+              "Steel grade with the standard",
+              "Heat treatment and the hardness needed",
+              "Tests needed, and certificate type",
+              "Supply as forged, proof machined or fully machined",
+              "Quantity for the first order and for the year"
+            ]
+          },
+          "Do not make every box compulsory. A buyer with only a drawing should still be able to send it."
         ]
       },
       {
@@ -9439,7 +9755,14 @@
       {
         "heading": "Forging clusters and export markets",
         "body": [
-          "India's forging industry is concentrated in clusters such as Pune, Rajkot, Ludhiana and Jalandhar, Chennai and the Delhi NCR belt, and many forgers export a large share of their output. Clear location information helps domestic buyers who prefer nearby suppliers, while export pages covering the standards you supply to, inspection, packing and shipping help overseas OEMs and distributors find and trust you."
+          "India's forging industry is concentrated in clusters such as Pune, Rajkot, Ludhiana and Jalandhar, Chennai and the Delhi NCR belt, and many forgers there also export. Clear location information helps domestic buyers who prefer nearby suppliers, while export pages covering the standards you supply to, inspection, packing and shipping help overseas OEMs and distributors find and trust you."
+        ]
+      },
+      {
+        "heading": "Why European buyers now ask about carbon",
+        "body": [
+          "Since 1 January 2026, companies importing certain steel and aluminium goods into the European Union have had to account for the carbon released in making them. The rule is called CBAM. The duty is on the importer, not on you. But the importer may ask you for figures, and can otherwise be left using the standard values set by the European Commission.",
+          "Not every forging is covered. It depends on the customs code, so ask your buyer first. If you have already worked out your figures, say so on your export page."
         ]
       },
       {
@@ -9490,6 +9813,14 @@
       {
         "q": "How long does SEO take for a forging company?",
         "a": "Rankings for specific parts and materials usually start moving a few months after strong pages go live, and enquiries build as more capability, material and industry pages rank."
+      },
+      {
+        "q": "What is the difference between a 3.1 and a 3.2 certificate?",
+        "a": "Both show test results from the goods supplied. A 3.1 is signed by the manufacturer's own inspection person. A 3.2 is also signed by the buyer's inspector or an independent one. State on your website which of them you provide."
+      },
+      {
+        "q": "Should we write hammer capacity or part weight?",
+        "a": "Write both, with part weight first. A buyer knows what their part weighs, but may not know what a 2-tonne hammer can make. Capacity then supports the claim."
       }
     ],
     "links": [
@@ -9497,7 +9828,10 @@
       "/services/industrial-seo/for/die-casting/",
       "/services/linkedin-abm/",
       "/services/export-marketing/",
-      "/digital-marketing/delhi/auto-components/"
+      "/digital-marketing/delhi/auto-components/",
+      "/resources/rfq-checklist-industrial-products/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/case-studies/sakshi-forge/"
     ]
   },
   "/services/industrial-seo/for/sheet-metal-fabrication/": {
@@ -9518,9 +9852,60 @@
         ]
       },
       {
+        "heading": "Gauge or millimetres? Write both",
+        "body": [
+          "Gauge numbers cause wrong quotations. In India and Britain, gauge often means SWG. In the United States, steel sheet uses a different table. The same number can mean a different thickness.",
+          {
+            "table": {
+              "head": [
+                "Gauge",
+                "SWG",
+                "US gauge for steel sheet"
+              ],
+              "rows": [
+                [
+                  "14",
+                  "2.03 mm",
+                  "1.90 mm"
+                ],
+                [
+                  "16",
+                  "1.63 mm",
+                  "1.52 mm"
+                ],
+                [
+                  "18",
+                  "1.22 mm",
+                  "1.21 mm"
+                ],
+                [
+                  "20",
+                  "0.91 mm",
+                  "0.91 mm"
+                ],
+                [
+                  "22",
+                  "0.71 mm",
+                  "0.76 mm"
+                ]
+              ]
+            }
+          },
+          "In the US system, stainless steel and aluminium have different values again. So write the thickness in millimetres first and the gauge in brackets, for example \"1.6 mm (16 SWG)\". Buyers who search either way can then find you, and nobody quotes for the wrong sheet."
+        ]
+      },
+      {
         "heading": "Product pages for the things you make repeatedly",
         "body": [
           "Most fabricators have a few product types they make well and often: electrical enclosures and panel boxes, server and telecom racks, machine guards and covers, chassis and frames, ducting, kiosks or retail fixtures. A page for each, with sizes, materials, finishes, protection ratings where relevant and photographs of finished work, ranks for product searches and attracts buyers with ongoing requirements rather than one-off jobs."
+        ]
+      },
+      {
+        "heading": "IP65 on an enclosure page: what to write",
+        "body": [
+          "Panel builders search for \"IP55 enclosure\" and \"IP65 enclosure\". The IP number comes from the standard IEC 60529, and it tells how well the box keeps out dust and water. Empty boxes for low voltage panels have a standard of their own, IEC 62208.",
+          "Write an IP number only for a model that has been tested, and say who tested it. \"Designed for IP65\" and \"tested to IP65\" are not the same, and a panel builder knows it. Also say what ends the rating: a new cut-out for a cable or a fan can undo it.",
+          "American buyers use NEMA type numbers. Those cover more than dust and water, such as rust and ice, so an IP number cannot simply be turned into a NEMA type. If you have no NEMA test, tell the buyer before they order."
         ]
       },
       {
@@ -9556,7 +9941,7 @@
       {
         "heading": "Reviews and photographs win local buyers",
         "body": [
-          "Because so many sheet metal buyers choose suppliers nearby, your Google Business Profile often decides who gets the call. Add photographs of your machines, your shop floor and finished products regularly, list your services and the areas you cover, and keep hours and contact details accurate. Ask satisfied customers for a review that mentions what you made for them, such as enclosures, frames or laser cut parts, because those words help you appear for the same searches.",
+          "Because so many sheet metal buyers choose suppliers nearby, your Google Business Profile often decides who gets the call. Add photographs of your machines, your shop floor and finished products regularly, list your services and the areas you cover, and keep hours and contact details accurate. Ask every customer for a review, not only the pleased ones, and let them choose the words. Google does not allow a business to ask for particular content in a review, or to offer anything in return. Put the product names on your own pages and photographs, where the words are yours to choose.",
           "Reply to every review, including critical ones, briefly and professionally. Buyers read replies to judge how a supplier handles problems, which matters a great deal when parts are needed on a tight schedule."
         ]
       },
@@ -9601,6 +9986,18 @@
       {
         "q": "How long before a fabricator sees results from SEO?",
         "a": "Local results from a well-kept Google Business Profile can come within weeks. Rankings for process and product pages usually take a few months and keep growing as more pages rank."
+      },
+      {
+        "q": "Is 16 gauge the same thickness everywhere?",
+        "a": "No. 16 SWG is about 1.63 mm. In the US table for steel sheet, 16 gauge is about 1.52 mm, and stainless steel and aluminium differ again. Always write millimetres on your website and quotations."
+      },
+      {
+        "q": "Can we write IP65 if the enclosure has not been tested?",
+        "a": "No. Say \"designed for IP65, not yet tested\", or get the model tested. A failed box in the field costs far more than the test."
+      },
+      {
+        "q": "Can we ask customers to mention laser cutting in their Google review?",
+        "a": "No. Google does not let a business ask for particular words or content in a review, or ask only happy customers. Send the link to everyone and let them write what they like."
       }
     ],
     "links": [
@@ -9609,7 +10006,9 @@
       "/services/website-design/",
       "/digital-marketing/ranchi/engineering-fabrication/",
       "/digital-marketing/mumbai/engineering-manufacturers/",
-      "/services/b2b-lead-generation/for/jigs-and-fixtures/"
+      "/services/b2b-lead-generation/for/jigs-and-fixtures/",
+      "/resources/product-page-checklist-manufacturers/",
+      "/resources/rfq-checklist-industrial-products/"
     ]
   },
   "/services/industrial-seo/for/auto-components/": {
